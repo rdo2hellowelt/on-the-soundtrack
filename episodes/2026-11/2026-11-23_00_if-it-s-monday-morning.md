@@ -1,14 +1,14 @@
 ---
 title: "If It's Monday Morning · Lee Hazlewood"
 date: "2026-11-23"
-episode: 5
+episode: 0
 song: "If It's Monday Morning"
 artist: "Lee Hazlewood"
 hook: "Some heartbreaks take one day to record."
 question: "What would you say before the song starts?"
 ---
 
-# 🎙️ 05 · If It's Monday Morning
+# 🎙️ 00 · If It's Monday Morning
 
 **Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
 
