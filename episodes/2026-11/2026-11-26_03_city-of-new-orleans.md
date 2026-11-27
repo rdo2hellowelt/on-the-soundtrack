@@ -12,7 +12,7 @@ question: "Who would you wait for on platform 1?"
 
 **Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md)
+[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
 
 > He had one beer's time. That was enough.
 

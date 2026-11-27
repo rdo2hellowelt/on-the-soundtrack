@@ -12,7 +12,7 @@ question: "What would you say before the song starts?"
 
 **Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md)
+[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
 
 > Some heartbreaks take one day to record.
 

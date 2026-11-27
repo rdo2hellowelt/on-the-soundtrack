@@ -12,7 +12,7 @@ question: "What would you write about a place you've never been?"
 
 **Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md)
+[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
 
 > Written in Bavaria, about a prison he never sat in.
 

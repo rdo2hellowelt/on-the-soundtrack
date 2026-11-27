@@ -12,7 +12,7 @@ question: "Would you dance on platform 1?"
 
 **Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md)
+[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
 
 > The babysitter sang it. Then she had to invent the dance.
 
