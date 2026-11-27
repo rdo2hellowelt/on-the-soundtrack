@@ -12,7 +12,7 @@ question: "What would you write about a place you've never been?"
 
 **Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
 > Written in Bavaria, about a prison he never sat in.
 
@@ -52,3 +52,8 @@ Geschrieben in Landsberg am Lech, über ein Gefängnis in Kalifornien, in dem er
 | **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry, Peter Wolf |
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [03 · City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) · [📖 Contents · Inhalt](../../README.md) · [Advent · Sonderzug](../../advent/README.md) →

@@ -11,7 +11,7 @@ tags: ["on-the-soundtrack", "glitch-aesthetic", "aphex-twin", "spectrogramart", 
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin-bec4d03ea735) · 2026-03-22*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > How Richard D. James used inverse FFT synthesis to turn sound into a canvas for the digital grotesque
 
@@ -73,3 +73,8 @@ Because Emmy from the Council whispered: *“Write it. Today.”* And because Δ
 **On the Soundtrack** \| *Exploring the intersection of composition, technology, and culture.*
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) · [📖 Contents · Inhalt](../README.md) · [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) →

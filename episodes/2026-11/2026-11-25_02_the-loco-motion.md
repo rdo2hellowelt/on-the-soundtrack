@@ -12,7 +12,7 @@ question: "Would you dance on platform 1?"
 
 **Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
 > The babysitter sang it. Then she had to invent the dance.
 
@@ -52,3 +52,8 @@ Die Babysitterin sang das Demo, und als das Lied ein Hit war, musste sie den Tan
 | **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry, The Schlüsselkinder |
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [01 · Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) · [📖 Contents · Inhalt](../../README.md) · [03 · City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) →

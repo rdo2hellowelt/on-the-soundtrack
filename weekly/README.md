@@ -1,6 +1,6 @@
 # 📅 Weekly · Wochenübersicht
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](../features/README.md) · [Weekly](README.md) · [Songs](../songs/README.md) · [Advent](../advent/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 **EN:** The songs of each week in one table.
 **DE:** Die Lieder einer Woche in einer Tabelle.

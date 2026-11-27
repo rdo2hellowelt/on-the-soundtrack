@@ -12,7 +12,7 @@ question: "Who in K'Town takes the last train?"
 
 **Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
 > It started as a plane. It ended as a train.
 
@@ -52,3 +52,8 @@ Aus dem Nachtflieger nach Houston wurde ein Nachtzug nach Georgia. Und in K'Town
 | **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [00 · If It's Monday Morning · Lee Hazlewood](2026-11-23_00_if-it-s-monday-morning.md) · [📖 Contents · Inhalt](../../README.md) · [02 · The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) →

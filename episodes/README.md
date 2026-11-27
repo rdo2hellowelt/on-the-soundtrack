@@ -1,6 +1,6 @@
 # 🎙️ All episodes · Alle Folgen
 
-[Home](../README.md) · [All episodes](README.md) · [Features](../features/README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md) · [Advent](../advent/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 ## November 2026
 

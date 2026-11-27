@@ -11,7 +11,7 @@ tags: ["on-the-soundtrack", "the-velvet-underground", "nico", "history-of-rock",
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-velvet-undergrounds-sunday-morning-a-deceptive-sound-68732f207767) · 2026-03-08*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > John Cale’s celesta does not ring. It fractures. The first four seconds build a crystalline ceiling. A ceiling like a nursery mobile hung in a room where no child ever slept. It spins in a vacuum. The decay is short, claustrophobic. It suggests a sealed chamber — a silver‑foiled Manhattan loft where sunlight hits dust but never warms the floor. This is not ambience. It is architecture. Factory architecture.
 
@@ -53,3 +53,8 @@ The song proves this: the most terrifying prisons are made of sugar and light. T
 ### On the Soundtrack
 
 A song, a detail, a story — new every week. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) · [📖 Contents · Inhalt](../README.md) · [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) →

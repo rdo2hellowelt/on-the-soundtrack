@@ -1,6 +1,6 @@
 # 📖 Features · Lange Artikel
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md) · [Advent](../advent/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 **EN:** The long reads: one song, the whole story.
 **DE:** Die langen Artikel: ein Lied, die ganze Geschichte.

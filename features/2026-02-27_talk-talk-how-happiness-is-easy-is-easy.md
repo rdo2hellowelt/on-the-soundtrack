@@ -11,7 +11,7 @@ tags: ["sonicarchitecture", "aesthetic-studio", "talktalk", "postrockorigins", "
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/talk-talk-how-happiness-is-easy-is-easy-68588860d790) · 2026-02-27*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > What if a single song didn’t just hint at the future of music, but laid down the precise blueprint for an entire genre? What if it was a masterclass in tension and space, a daring act of artistic courage that forever altered how we listen? This isn’t just an analysis of a track; it’s a journey into the quiet revolution of a band that dared to prioritize silence over sound, and in doing so, forged a new path for modern music.
 
@@ -59,3 +59,7 @@ In “Happiness is Easy,” Talk Talk constructs a sonic cathedral only to revea
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
 
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) · [📖 Contents · Inhalt](../README.md) · [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) →

@@ -11,7 +11,7 @@ tags: ["nelson-mandela", "tracy-chapman", "revolution", "live-concert", "art-of-
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope-3b77b652e24a) · 2026-01-28*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > Imagine a stadium packed with 72,000 people, buzzing with the electric energy of a global concert. It’s June 11, 1988, the Nelson Mandela 70th Birthday Tribute at Wembley. The stage is set for a rock spectacle, a parade of legends, but then, a technical glitch.
 
@@ -75,3 +75,8 @@ The track doesn’t end with a resolution — it fades out mid-loop. The wou
 What does this *revolutionary loop* stir in you? Does it mirror the world we live in — or the changes we hope for?
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md) · [📖 Contents · Inhalt](../README.md) · [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) →

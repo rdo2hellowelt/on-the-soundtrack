@@ -11,7 +11,7 @@ tags: ["cultural-theory", "conceptual-art", "the-klf", "electronic-music", "90s-
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/why-the-klfs-what-time-is-love-was-engineered-to-disappear-405327784ac7) · 2026-04-19*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 *How two situationist pranksters used a chart‑topping anthem to orchestrate the ultimate act of artistic annihilation.*
 
@@ -56,3 +56,8 @@ Today, the track exists in a legal and cultural limbo: bootlegs, worn vinyl, sec
 The KLF demonstrated that the most radical artistic gesture is not creation, but **self‑erasure**. *What Time Is Love?* is less a song than a countdown — a blast of energy engineered to vanish, leaving only resonance.
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) · [📖 Contents · Inhalt](../README.md) · [The Brilliance of Marvin Gaye’s ‘What’s Going On’](2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) →

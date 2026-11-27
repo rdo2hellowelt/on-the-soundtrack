@@ -11,7 +11,7 @@ tags: ["guitar", "prince-and-the-revolution", "love-songs", "sheila-e", "purple-
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/princes-purple-rain-solo-how-he-made-his-guitar-weep-b45c9d959bae) · 2026-01-18*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > It’s a sound that doesn’t just play; it **bleeds**. A moment of raw, unbridled emotion pouring from six strings that seems to stop time itself. Before a single note of Prince’s iconic ‘**Purple Rain**’ solo even begins, the air around you thickens.
 
@@ -75,3 +75,8 @@ The track concludes not with a cadence (a musical resolution), but with an archi
 > What other solos make you feel this deeply? Share your thoughts on ‘Purple Rain’ or other iconic guitar moments in the comments below!
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) →

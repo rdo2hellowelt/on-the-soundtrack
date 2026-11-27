@@ -12,7 +12,7 @@ question: "Who would you wait for on platform 1?"
 
 **Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
 > He had one beer's time. That was enough.
 
@@ -52,3 +52,8 @@ Ein Bier lang Zeit, mehr bekam Steve Goodman nicht. Es hat gereicht. Und auf Gle
 | **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry, Nele & Novak |
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [02 · The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) · [📖 Contents · Inhalt](../../README.md) · [04 · Folsom Prison Blues · Johnny Cash](2026-11-27_04_folsom-prison-blues.md) →

@@ -11,7 +11,7 @@ tags: ["soul-music", "marvin-gaye", "music-history", "music-lover", "musicology"
 
 *Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-brilliance-of-marvin-gayes-what-s-going-on-80e9ea0f61aa) · 2026-10-04*
 
-[Home](../README.md) · [All episodes](../episodes/README.md) · [Features](README.md) · [Weekly](../weekly/README.md) · [Songs](../songs/README.md)
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 > *How a studio accident and a refusal to follow the Motown rules created the most hauntingly beautiful record in soul history.*
 
@@ -66,3 +66,8 @@ Musicology, Marvin Gaye, Motown, Soul Music, Music History
 ### On the Soundtrack
 
 A song, a detail, a story. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) · [📖 Contents · Inhalt](../README.md) · [00 · If It's Monday Morning · Lee Hazlewood](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) →

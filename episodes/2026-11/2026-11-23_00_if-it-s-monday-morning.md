@@ -12,7 +12,7 @@ question: "What would you say before the song starts?"
 
 **Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-[Home](../../README.md) · [All episodes](../README.md) · [Features](../../features/README.md) · [Weekly](../../weekly/README.md) · [Songs](../../songs/README.md) · [Advent](../../advent/README.md)
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
 > Some heartbreaks take one day to record.
 
@@ -51,3 +51,8 @@ In K'Town it's 6:45, and Henry refuses to believe it's Monday.
 | **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
+
+<!-- weiterlesen -->
+---
+
+**Read on · Weiterlesen:** ← [The Brilliance of Marvin Gaye’s ‘What’s Going On’](../../features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) · [📖 Contents · Inhalt](../../README.md) · [01 · Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) →
