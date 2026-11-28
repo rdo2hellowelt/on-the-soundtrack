@@ -64,7 +64,7 @@
 - **Morning Has Broken** · Cat Stevens (1971) · *The piano was worth ten pounds. He never saw them.*
 - **Sandstorm** · Darude (1999) · *Ask what song this is. The answer is Sandstorm.*
 - **Mr. Blue Sky** · Electric Light Orchestra (1977) · *Two weeks of fog. Then one sunny morning.*
-- **Chattanooga Choo Choo** · Glenn Miller and His Orchestra (1941) · *The first gold record was a can of paint.*
+- **Chattanooga Choo Choo** · Glenn Miller and His Orchestra (1941) · *The first gold record came out of a spray can.*
 - **Trans-Europa Express** · Kraftwerk (1977) · *Real trains were too uneven to dance to.*
 - **Heart of Gold** · Neil Young (1972) · *A rock star built the controls so his son could run a train.*
 - **Into My Arms** · Nick Cave & the Bad Seeds (1997) · *A love song, sung with the cameras off.*
