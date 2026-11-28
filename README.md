@@ -61,6 +61,7 @@
 *Songs on the hook: their stories are written and waiting for a morning. Each one gets its number on the day it airs.*
 *Songs am Haken: die Geschichte ist geschrieben und wartet auf ihren Morgen. Die Nummer gibt es erst am Sendetag.*
 
+- **Barbara Ann** · The Beach Boys (1965) · *A party in a studio. A guest who wasn't allowed in.*
 - **Morning Has Broken** · Cat Stevens (1971) · *The piano was worth ten pounds. He never saw them.*
 - **Sandstorm** · Darude (1999) · *Ask what song this is. The answer is Sandstorm.*
 - **Mr. Blue Sky** · Electric Light Orchestra (1977) · *Two weeks of fog. Then one sunny morning.*
