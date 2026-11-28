@@ -56,6 +56,17 @@
 
 1. [Advent · Sonderzug](advent/README.md) · *from Tuesday 1 December 2026*
 
+### 🎣 Fishin' a song · Am Haken
+
+*Songs on the hook: their stories are written and waiting for a morning. Each one gets its number on the day it airs.*
+*Songs am Haken: die Geschichte ist geschrieben und wartet auf ihren Morgen. Die Nummer gibt es erst am Sendetag.*
+
+- **Trans-Europa Express** · Kraftwerk (1977) · *Real trains were too uneven to dance to.*
+- **Heart of Gold** · Neil Young (1972) · *A rock star built a button so his son could run a train.*
+- **Into My Arms** · Nick Cave & the Bad Seeds (1997) · *A love song, sung with the cameras off.*
+- **Moment** · Nicolas Binder
+- **Downtown Train** · Tom Waits (1985) · *He wrote it first. Someone else had the hit.*
+
 ### 🗂️ Lists · Verzeichnisse
 
 [All episodes by month](episodes/README.md) · [By week](weekly/README.md) · [By artist](songs/README.md) · [Long reads with Medium links](features/README.md)
