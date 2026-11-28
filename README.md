@@ -61,10 +61,16 @@
 *Songs on the hook: their stories are written and waiting for a morning. Each one gets its number on the day it airs.*
 *Songs am Haken: die Geschichte ist geschrieben und wartet auf ihren Morgen. Die Nummer gibt es erst am Sendetag.*
 
+- **Morning Has Broken** · Cat Stevens (1971) · *The piano was worth ten pounds. He never saw them.*
+- **Sandstorm** · Darude (1999) · *Ask what song this is. The answer is Sandstorm.*
+- **Mr. Blue Sky** · Electric Light Orchestra (1977) · *Two weeks of fog. Then one sunny morning.*
+- **Chattanooga Choo Choo** · Glenn Miller and His Orchestra (1941) · *The first gold record was a can of paint.*
 - **Trans-Europa Express** · Kraftwerk (1977) · *Real trains were too uneven to dance to.*
-- **Heart of Gold** · Neil Young (1972) · *A rock star built a button so his son could run a train.*
+- **Heart of Gold** · Neil Young (1972) · *A rock star built the controls so his son could run a train.*
 - **Into My Arms** · Nick Cave & the Bad Seeds (1997) · *A love song, sung with the cameras off.*
 - **Moment** · Nicolas Binder
+- **(Sittin' On) The Dock of the Bay** · Otis Redding (1968) · *The ending wasn't finished. So someone whistled.*
+- **Homeward Bound** · Simon & Garfunkel (1966) · *A hit song, written while waiting for a train.*
 - **Downtown Train** · Tom Waits (1985) · *He wrote it first. Someone else had the hit.*
 
 ### 🗂️ Lists · Verzeichnisse
