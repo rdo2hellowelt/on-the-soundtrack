@@ -47,11 +47,11 @@
 - [Midnight Train to Georgia · Gladys Knight & the Pips](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) · *1973 · Buddah · US #1*
 - [If It's Monday Morning · Lee Hazlewood](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) · *1971*
 - [The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) · *1971 · Tamla · US #2*
-- [Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) · *1988 · KLF Communications · UK #5*
+- [Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) · *1988 · KLF Communications*
 - [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) · *1999 · Warp*
-- [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](features/2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) · *1967 · Verve*
+- [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](features/2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) · *1966 · Verve*
 - [Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) · *1986 · EMI*
-- [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](features/2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) · *1988 · Elektra · US #6*
+- [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](features/2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) · *1988 · Elektra · US #75*
 - [Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md) · *1984 · Warner Bros. · US #2*
 
 - [🚂 Advent · Sonderzug](advent/README.md) · *from Tuesday 1 December 2026*
