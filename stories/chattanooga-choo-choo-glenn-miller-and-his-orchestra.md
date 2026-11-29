@@ -5,6 +5,7 @@ song: "Chattanooga Choo Choo"
 artist: "Glenn Miller and His Orchestra"
 hook: "The first gold record came out of a spray can."
 question: "What would you paint gold?"
+jahr: 1941
 ---
 
 # 🎙️ Chattanooga Choo Choo

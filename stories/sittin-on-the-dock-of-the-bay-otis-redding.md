@@ -5,6 +5,7 @@ song: "(Sittin' On) The Dock of the Bay"
 artist: "Otis Redding"
 hook: "The ending wasn't finished. So someone whistled."
 question: "What would you whistle while you wait?"
+jahr: 1968
 ---
 
 # 🎙️ (Sittin' On) The Dock of the Bay

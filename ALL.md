@@ -2,8 +2,6 @@
 
 [📖 Contents · Inhalt](README.md)
 
-*The newest on top. Search with Ctrl+F / Cmd+F. Das Neueste oben, suchen mit Strg+F / Cmd+F.*
-
 ## 🎙️ Trans-Europa Express
 
 **Kraftwerk** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*

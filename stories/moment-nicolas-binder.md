@@ -5,6 +5,7 @@ song: "Moment"
 artist: "Nicolas Binder"
 hook: "There should always be music."
 question: "Where should there always be music?"
+jahr: 2023
 ---
 
 # 🎙️ Moment

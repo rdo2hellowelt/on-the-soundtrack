@@ -5,6 +5,7 @@ song: "Mrs. Robinson"
 artist: "The Lemonheads"
 hook: "A cover nobody wanted to make, of a song with a borrowed name."
 question: "Which song did you play that you never liked?"
+jahr: 1992
 ---
 
 # 🎙️ Mrs. Robinson

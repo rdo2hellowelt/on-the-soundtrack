@@ -5,6 +5,7 @@ song: "Into My Arms"
 artist: "Nick Cave & the Bad Seeds"
 hook: "A love song, sung with the cameras off."
 question: "Which song would you keep just for the room?"
+jahr: 1997
 ---
 
 # 🎙️ Into My Arms

@@ -5,6 +5,7 @@ song: "Mr. Blue Sky"
 artist: "Electric Light Orchestra"
 hook: "Two weeks of fog. Then one sunny morning."
 question: "What did you write when the sun came out?"
+jahr: 1977
 ---
 
 # 🎙️ Mr. Blue Sky

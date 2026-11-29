@@ -2,8 +2,6 @@
 
 [📖 Contents · Inhalt](README.md)
 
-*Every story by its first letter, like a dictionary. Jede Geschichte nach dem Abc, wie ein Wörterbuch.*
-
 [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [L](#l) · [M](#m) · [P](#p) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## B

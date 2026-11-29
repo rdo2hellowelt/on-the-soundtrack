@@ -5,6 +5,7 @@ song: "Sandstorm"
 artist: "Darude"
 hook: "Ask what song this is. The answer is Sandstorm."
 question: "Which song would you answer every question with?"
+jahr: 1999
 ---
 
 # 🎙️ Sandstorm

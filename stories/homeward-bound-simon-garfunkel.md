@@ -5,6 +5,7 @@ song: "Homeward Bound"
 artist: "Simon & Garfunkel"
 hook: "A hit song, written while waiting for a train."
 question: "Where did you ever wait too long for a train?"
+jahr: 1966
 ---
 
 # 🎙️ Homeward Bound

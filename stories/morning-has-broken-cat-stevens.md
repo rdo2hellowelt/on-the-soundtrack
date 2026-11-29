@@ -5,6 +5,7 @@ song: "Morning Has Broken"
 artist: "Cat Stevens"
 hook: "The piano was worth ten pounds. He never saw them."
 question: "Who played the part nobody credited?"
+jahr: 1971
 ---
 
 # 🎙️ Morning Has Broken

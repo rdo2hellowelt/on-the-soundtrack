@@ -5,6 +5,7 @@ song: "Barbara Ann"
 artist: "The Beach Boys"
 hook: "A party in a studio. A guest who wasn't allowed in."
 question: "Whose party would you drop in on?"
+jahr: 1965
 ---
 
 # 🎙️ Barbara Ann

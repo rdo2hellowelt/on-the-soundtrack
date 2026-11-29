@@ -5,6 +5,7 @@ song: "Downtown Train"
 artist: "Tom Waits"
 hook: "He wrote it first. Someone else had the hit."
 question: "Whose version do you know better?"
+jahr: 1985
 ---
 
 # 🎙️ Downtown Train

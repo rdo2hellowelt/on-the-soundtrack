@@ -5,6 +5,7 @@ song: "Heart of Gold"
 artist: "Neil Young"
 hook: "A rock star built the controls so his son could run a train."
 question: "What would you build for someone you love?"
+jahr: 1972
 ---
 
 # 🎙️ Heart of Gold

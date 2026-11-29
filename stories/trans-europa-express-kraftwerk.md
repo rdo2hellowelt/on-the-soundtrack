@@ -5,6 +5,7 @@ song: "Trans-Europa Express"
 artist: "Kraftwerk"
 hook: "Real trains were too uneven to dance to."
 question: "Which sound would you turn into music?"
+jahr: 1977
 ---
 
 # 🎙️ Trans-Europa Express

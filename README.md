@@ -23,8 +23,6 @@
 
 ## Contents · Inhalt
 
-*The newest on top. Das Neueste oben.*
-
 - [Trans-Europa Express · Kraftwerk](stories/trans-europa-express-kraftwerk.md) · *Sunday 29 November 2026*
 - [(Sittin' On) The Dock of the Bay · Otis Redding](stories/sittin-on-the-dock-of-the-bay-otis-redding.md) · *Sunday 29 November 2026*
 - [Sandstorm · Darude](stories/sandstorm-darude.md) · *Sunday 29 November 2026*
