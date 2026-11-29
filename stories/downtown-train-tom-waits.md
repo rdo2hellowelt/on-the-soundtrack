@@ -57,4 +57,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Heart of Gold · Neil Young](heart-of-gold-neil-young.md) · [📖 Contents · Inhalt](../README.md) · [Chattanooga Choo Choo · Glenn Miller and His Orchestra](chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) →
+**Read on · Weiterlesen:** ← [Good Vibrations · The Beach Boys](good-vibrations-the-beach-boys.md) · [📖 Contents · Inhalt](../README.md) · [Chattanooga Choo Choo · Glenn Miller and His Orchestra](chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) →

@@ -6,7 +6,10 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 29 November 2026 | **[Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md)** | The Buggles | A song about radio opens a television channel. |
 | Sunday 29 November 2026 | **[Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md)** | Kraftwerk | Real trains were too uneven to dance to. |
+| Sunday 29 November 2026 | **[Take Five](../stories/take-five-the-dave-brubeck-quartet.md)** | The Dave Brubeck Quartet | A tune in five. A gift that keeps paying. |
+| Sunday 29 November 2026 | **[Tainted Love](../stories/tainted-love-soft-cell.md)** | Soft Cell | A forgotten B-side gets a second life. |
 | Sunday 29 November 2026 | **[(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** | Otis Redding | The ending wasn't finished. So someone whistled. |
 | Sunday 29 November 2026 | **[Sandstorm](../stories/sandstorm-darude.md)** | Darude | Ask what song this is. The answer is Sandstorm. |
 | Sunday 29 November 2026 | **[Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md)** | The Lemonheads | A cover nobody wanted to make, of a song with a borrowed name. |
@@ -16,8 +19,10 @@
 | Sunday 29 November 2026 | **[Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md)** | Nick Cave & the Bad Seeds | A love song, sung with the cameras off. |
 | Sunday 29 November 2026 | **[Homeward Bound](../stories/homeward-bound-simon-garfunkel.md)** | Simon & Garfunkel | A hit song, written while waiting for a train. |
 | Sunday 29 November 2026 | **[Heart of Gold](../stories/heart-of-gold-neil-young.md)** | Neil Young | A rock star built the controls so his son could run a train. |
+| Sunday 29 November 2026 | **[Good Vibrations](../stories/good-vibrations-the-beach-boys.md)** | The Beach Boys | One single. Four studios. |
 | Sunday 29 November 2026 | **[Downtown Train](../stories/downtown-train-tom-waits.md)** | Tom Waits | He wrote it first. Someone else had the hit. |
 | Sunday 29 November 2026 | **[Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** | Glenn Miller and His Orchestra | The first gold record came out of a spray can. |
+| Sunday 29 November 2026 | **[Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md)** | The Verve | Four seconds of strings. Twenty-two years. |
 | Sunday 29 November 2026 | **[Barbara Ann](../stories/barbara-ann-the-beach-boys.md)** | The Beach Boys | A party in a studio. A guest who wasn't allowed in. |
 | Friday 27 November 2026 | **[Folsom Prison Blues](2026-11/2026-11-27_04_folsom-prison-blues.md)** | Johnny Cash | Written in Bavaria, about a prison he never sat in. |
 | Thursday 26 November 2026 | **[City of New Orleans](2026-11/2026-11-26_03_city-of-new-orleans.md)** | Arlo Guthrie | He had one beer's time. That was enough. |

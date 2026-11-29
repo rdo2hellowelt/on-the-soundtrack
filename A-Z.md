@@ -7,6 +7,7 @@
 ## B
 
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
+- **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -25,6 +26,7 @@
 ## G
 
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
+- **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 
 ## H
 
@@ -59,6 +61,8 @@
 
 ## T
 
+- **[Tainted Love](stories/tainted-love-soft-cell.md)** · Soft Cell · *Emmy's 6:45*
+- **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 
@@ -69,6 +73,7 @@
 ## V
 
 - **[The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](features/2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md)** · *Long read*
+- **[Video Killed the Radio Star](stories/video-killed-the-radio-star-the-buggles.md)** · The Buggles · *Emmy's 6:45*
 
 ## W
 

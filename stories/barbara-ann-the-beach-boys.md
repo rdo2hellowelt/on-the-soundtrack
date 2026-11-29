@@ -56,4 +56,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Chattanooga Choo Choo · Glenn Miller and His Orchestra](chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) · [📖 Contents · Inhalt](../README.md) · [Folsom Prison Blues · Johnny Cash](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) →
+**Read on · Weiterlesen:** ← [Bitter Sweet Symphony · The Verve](bitter-sweet-symphony-the-verve.md) · [📖 Contents · Inhalt](../README.md) · [Folsom Prison Blues · Johnny Cash](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) →

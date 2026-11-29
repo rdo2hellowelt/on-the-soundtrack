@@ -56,4 +56,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Downtown Train · Tom Waits](downtown-train-tom-waits.md) · [📖 Contents · Inhalt](../README.md) · [Barbara Ann · The Beach Boys](barbara-ann-the-beach-boys.md) →
+**Read on · Weiterlesen:** ← [Downtown Train · Tom Waits](downtown-train-tom-waits.md) · [📖 Contents · Inhalt](../README.md) · [Bitter Sweet Symphony · The Verve](bitter-sweet-symphony-the-verve.md) →

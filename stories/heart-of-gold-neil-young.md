@@ -57,4 +57,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Homeward Bound · Simon & Garfunkel](homeward-bound-simon-garfunkel.md) · [📖 Contents · Inhalt](../README.md) · [Downtown Train · Tom Waits](downtown-train-tom-waits.md) →
+**Read on · Weiterlesen:** ← [Homeward Bound · Simon & Garfunkel](homeward-bound-simon-garfunkel.md) · [📖 Contents · Inhalt](../README.md) · [Good Vibrations · The Beach Boys](good-vibrations-the-beach-boys.md) →

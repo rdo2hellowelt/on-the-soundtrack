@@ -23,7 +23,10 @@
 
 ## Contents · Inhalt
 
+- [Video Killed the Radio Star · The Buggles](stories/video-killed-the-radio-star-the-buggles.md) · *1979 · Island · UK #1*
 - [Trans-Europa Express · Kraftwerk](stories/trans-europa-express-kraftwerk.md) · *1977 · Kling Klang*
+- [Take Five · The Dave Brubeck Quartet](stories/take-five-the-dave-brubeck-quartet.md) · *1959 · Columbia · US #25*
+- [Tainted Love · Soft Cell](stories/tainted-love-soft-cell.md) · *1981 · Some Bizzare · UK #1, US #8*
 - [(Sittin' On) The Dock of the Bay · Otis Redding](stories/sittin-on-the-dock-of-the-bay-otis-redding.md) · *1968 · Volt · US #1*
 - [Sandstorm · Darude](stories/sandstorm-darude.md) · *1999 · 16 Inch Records · UK #3*
 - [Mrs. Robinson · The Lemonheads](stories/mrs-robinson-the-lemonheads.md) · *1992 · Atlantic · UK #19*
@@ -33,8 +36,10 @@
 - [Into My Arms · Nick Cave & the Bad Seeds](stories/into-my-arms-nick-cave-the-bad-seeds.md) · *1997 · Mute*
 - [Homeward Bound · Simon & Garfunkel](stories/homeward-bound-simon-garfunkel.md) · *1966 · Columbia · US #5*
 - [Heart of Gold · Neil Young](stories/heart-of-gold-neil-young.md) · *1972 · Reprise · US #1*
+- [Good Vibrations · The Beach Boys](stories/good-vibrations-the-beach-boys.md) · *1966 · Capitol · US #1, UK #1*
 - [Downtown Train · Tom Waits](stories/downtown-train-tom-waits.md) · *1985 · Island*
 - [Chattanooga Choo Choo · Glenn Miller and His Orchestra](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) · *1941 · Bluebird · US #1*
+- [Bitter Sweet Symphony · The Verve](stories/bitter-sweet-symphony-the-verve.md) · *1997 · Hut Recordings · UK #2*
 - [Barbara Ann · The Beach Boys](stories/barbara-ann-the-beach-boys.md) · *1965 · Capitol · US #2*
 - [Folsom Prison Blues · Johnny Cash](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · *1955 · Sun · US Country #4*
 - [City of New Orleans · Arlo Guthrie](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) · *1972 · Reprise · US #18*

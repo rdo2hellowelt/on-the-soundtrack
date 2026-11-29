@@ -57,4 +57,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [(Sittin' On) The Dock of the Bay · Otis Redding](sittin-on-the-dock-of-the-bay-otis-redding.md) →
+**Read on · Weiterlesen:** ← [Video Killed the Radio Star · The Buggles](video-killed-the-radio-star-the-buggles.md) · [📖 Contents · Inhalt](../README.md) · [Take Five · The Dave Brubeck Quartet](take-five-the-dave-brubeck-quartet.md) →

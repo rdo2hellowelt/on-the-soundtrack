@@ -56,4 +56,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Trans-Europa Express · Kraftwerk](trans-europa-express-kraftwerk.md) · [📖 Contents · Inhalt](../README.md) · [Sandstorm · Darude](sandstorm-darude.md) →
+**Read on · Weiterlesen:** ← [Tainted Love · Soft Cell](tainted-love-soft-cell.md) · [📖 Contents · Inhalt](../README.md) · [Sandstorm · Darude](sandstorm-darude.md) →

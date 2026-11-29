@@ -2,6 +2,53 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Video Killed the Radio Star
+
+**The Buggles** · *1979 · Island · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song about radio opens a television channel.
+
+### The story · Die Geschichte
+
+London, 1979. Trevor Horn and Geoff Downes call themselves the Buggles and sign with Island Records. Their single, a song about radio losing out to the screen, goes to number one in Britain that October. Then, at one minute past midnight on 1 August 1981, a new American channel called MTV goes on air: first a rocket launch and the moon landing, then the very first music video. It is this one.
+
+In K'Town the kitchen radio is on, as every morning. Henry sits with his back to the telly.
+
+**Emmy asks:** Which old thing do you still switch on first?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song about radio opens a television channel. |
+| **London · 1979** | Trevor Horn and Geoff Downes call themselves the Buggles. |
+| **October 1979** | Number one in Britain. |
+| **1 August 1981 · 12:01 am** | MTV goes on air. This is the first video. |
+| **K'Town · 6:45** | The kitchen radio stays on. Henry ignores the telly. |
+| **Emmy's question** | Which old thing do you still switch on first? |
+
+### Auf Deutsch
+
+Die Buggles kamen 1979 mit einem Lied über das Ende des Radios auf Platz 1 in Großbritannien. Am 1. August 1981 um 0:01 Uhr ging MTV auf Sendung, und genau dieses Video lief als erstes. In K'Town läuft das Küchenradio, Henry sitzt mit dem Rücken zum Fernseher.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Video Killed the Radio Star |
+| **Band** | The Buggles |
+| **Album** | The Age of Plastic |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | A song about radio opens a television channel. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Trans-Europa Express
 
 **Kraftwerk** · *1977 · Kling Klang*
@@ -45,6 +92,100 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Released · Erschienen** | Album März 1977 · Single April 1977 |
 | **Duration · Dauer** | 6:53 |
 | **In short · Kurz** | Real trains were too uneven to dance to. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Take Five
+
+**The Dave Brubeck Quartet** · *1959 · Columbia · US #25*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A tune in five. A gift that keeps paying.
+
+### The story · Die Geschichte
+
+New York, 1 July 1959. The Dave Brubeck Quartet records „Take Five“ for the album „Time Out“, a tune by their saxophonist Paul Desmond in a time signature nobody danced to: five beats to the bar. Two years later the jazz record turns up in the American pop charts. Desmond dies in 1977, and his will sends the royalties to the American Red Cross. His executor has been passing the money on in instalments ever since, and over the decades it has added up to millions.
+
+In K'Town five people queue at the bakery this morning. Henry waits as number six, very patiently.
+
+**Emmy asks:** What will keep giving after you've left the room?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A tune in five. A gift that keeps paying. |
+| **New York · 1959** | Paul Desmond writes it in an odd five-four. |
+| **1961** | A jazz record slips into the pop charts. |
+| **1977** | Desmond leaves the royalties to the Red Cross. |
+| **K'Town · 6:45** | Five people at the bakery. Henry waits as number six. |
+| **Emmy's question** | What will keep giving after you've left the room? |
+
+### Auf Deutsch
+
+Paul Desmond schrieb „Take Five“ 1959 im ungeraden Fünfvierteltakt. Seit seinem Tod 1977 gehen die Tantiemen an das Amerikanische Rote Kreuz, inzwischen Millionen. In K'Town stehen fünf beim Bäcker an, Henry wartet als Sechster.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Take Five |
+| **Band** | The Dave Brubeck Quartet |
+| **Album** | Time Out |
+| **Released · Erschienen** | 1959 |
+| **In short · Kurz** | A tune in five. A gift that keeps paying. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Tainted Love
+
+**Soft Cell** · *1981 · Some Bizzare · UK #1, US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A forgotten B-side gets a second life.
+
+### The story · Die Geschichte
+
+Los Angeles, 1964. Gloria Jones records „Tainted Love“, written by Ed Cobb, and it comes out as a B-side that hardly anyone buys. In the north of England, though, the northern soul crowd plays it in their clubs for years. In 1981 Marc Almond and Dave Ball of Soft Cell remake it on synthesisers. It goes to number one in Britain, and in America it stays in the Billboard Hot 100 for 43 weeks, a record at the time.
+
+In K'Town there's a flea market by the church this morning, with a box of old singles. Henry noses through it, one sleeve at a time.
+
+**Emmy asks:** What's the best B-side you ever found?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A forgotten B-side gets a second life. |
+| **Los Angeles · 1964** | Gloria Jones sings it first. It ends up on a B-side. |
+| **Northern England** | Soul dancers keep it spinning all night. |
+| **1981** | Soft Cell redo it with synthesisers. Number one. |
+| **K'Town · 6:45** | Flea market, a box of singles. Henry turns them over. |
+| **Emmy's question** | What's the best B-side you ever found? |
+
+### Auf Deutsch
+
+„Tainted Love“ war 1964 eine kaum beachtete B-Seite von Gloria Jones, gerettet von den Northern-Soul-Clubs in Nordengland. 1981 machten Soft Cell daraus mit Synthesizern eine Nummer eins. In K'Town gibt es Flohmarkt, Henry schnüffelt sich durch eine Kiste Singles.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tainted Love |
+| **Band** | Soft Cell |
+| **Album** | Non-Stop Erotic Cabaret |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | A forgotten B-side gets a second life. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 
@@ -479,6 +620,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Good Vibrations
+
+**The Beach Boys** · *1966 · Capitol · US #1, UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One single. Four studios.
+
+### The story · Die Geschichte
+
+Hollywood, February 1966. Brian Wilson begins a single and doesn't finish until September, recording it in fragments at Gold Star, Western, Sunset Sound and Columbia. It is said to have cost around 50,000 dollars, more than any pop single before it. The ghostly whine everyone calls a theremin is in fact an Electro-Theremin, worked with a slider by Paul Tanner, a trombonist who had played in Glenn Miller's orchestra. In October it goes to number one in America, then in Britain.
+
+In K'Town something hums in the house this morning. Henry inspects four rooms, one after the other, and settles by the fridge.
+
+**Emmy asks:** What took you months and lasted three minutes?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One single. Four studios. |
+| **Hollywood · 1966** | Brian Wilson starts in February. |
+| **Studio to studio** | Gold Star, Western, Sunset Sound, Columbia. |
+| **That eerie whine** | Not a theremin. A slider, played by a trombonist. |
+| **K'Town · 6:45** | The fridge hums in four rooms. Henry checks every one. |
+| **Emmy's question** | What took you months and lasted three minutes? |
+
+### Auf Deutsch
+
+Brian Wilson nahm „Good Vibrations“ 1966 in Stücken in vier Studios in Hollywood auf. Das unheimliche Pfeifen ist kein Theremin, sondern ein Electro-Theremin mit Schieber, gespielt vom Posaunisten Paul Tanner, einst bei Glenn Miller. In K'Town brummt etwas im Haus, Henry prüft vier Zimmer und bleibt am Kühlschrank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Good Vibrations |
+| **Band** | The Beach Boys |
+| **Album** | Smiley Smile |
+| **Released · Erschienen** | 1966 |
+| **In short · Kurz** | One single. Four studios. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Downtown Train
 
 **Tom Waits** · *1985 · Island*
@@ -569,6 +757,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | Single (Bluebird) |
 | **Released · Erschienen** | 1941 |
 | **In short · Kurz** | The first gold record came out of a spray can. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Bitter Sweet Symphony
+
+**The Verve** · *1997 · Hut Recordings · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Four seconds of strings. Twenty-two years.
+
+### The story · Die Geschichte
+
+In 1965 the Andrew Oldham Orchestra records an orchestral version of the Rolling Stones' „The Last Time“. In 1997 the Verve loop four seconds of it for „Bitter Sweet Symphony“, which reaches number two in Britain. They had permission for the recording, but not for the song underneath it, so Jagger and Richards were added as writers and the publishing income went elsewhere. On 23 May 2019, at the Ivor Novello Awards in London, Richard Ashcroft announces that Mick Jagger and Keith Richards have given him their share.
+
+In K'Town the neighbour finally brings back the ladder he borrowed in spring. Henry sniffs it thoroughly and seems content.
+
+**Emmy asks:** What did you get back years after you'd given up?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Four seconds of strings. Twenty-two years. |
+| **1965** | An orchestra records a Rolling Stones tune. |
+| **1997** | The Verve loop four seconds of it. UK number two. |
+| **The catch** | The recording was cleared. The song itself wasn't. |
+| **K'Town · 6:45** | A borrowed ladder comes back. Henry sniffs it, satisfied. |
+| **Emmy's question** | What did you get back years after you'd given up? |
+
+### Auf Deutsch
+
+The Verve bauten 1997 „Bitter Sweet Symphony“ auf vier Sekunden Streicher aus einer Orchesterfassung eines Stones-Songs. Die Aufnahme war freigegeben, das Lied nicht. 2019 gaben Jagger und Richards ihren Anteil an Richard Ashcroft zurück. In K'Town kommt die geliehene Leiter wieder, Henry beschnuppert sie zufrieden.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Bitter Sweet Symphony |
+| **Band** | The Verve |
+| **Album** | Urban Hymns |
+| **Released · Erschienen** | 1997 |
+| **In short · Kurz** | Four seconds of strings. Twenty-two years. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 
