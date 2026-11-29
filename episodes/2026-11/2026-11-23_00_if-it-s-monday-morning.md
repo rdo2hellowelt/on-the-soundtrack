@@ -8,7 +8,7 @@ hook: "Some heartbreaks take one day to record."
 question: "What would you say before the song starts?"
 ---
 
-# 🎙️ 00 · If It's Monday Morning
+# 🎙️ If It's Monday Morning
 
 **Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
 
@@ -55,4 +55,4 @@ In K'Town it's 6:45, and Henry refuses to believe it's Monday.
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [The Brilliance of Marvin Gaye’s ‘What’s Going On’](../../features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) · [📖 Contents · Inhalt](../../README.md) · [01 · Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) →
+**Read on · Weiterlesen:** ← [Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) · [📖 Contents · Inhalt](../../README.md) · [The Brilliance of Marvin Gaye’s ‘What’s Going On’](../../features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) →

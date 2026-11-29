@@ -8,7 +8,7 @@ hook: "Written in Bavaria, about a prison he never sat in."
 question: "What would you write about a place you've never been?"
 ---
 
-# 🎙️ 04 · Folsom Prison Blues
+# 🎙️ Folsom Prison Blues
 
 **Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
 
@@ -56,4 +56,4 @@ Geschrieben in Landsberg am Lech, über ein Gefängnis in Kalifornien, in dem er
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [03 · City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) · [📖 Contents · Inhalt](../../README.md) · [Advent · Sonderzug](../../advent/README.md) →
+**Read on · Weiterlesen:** ← [Barbara Ann · The Beach Boys](../../stories/barbara-ann-the-beach-boys.md) · [📖 Contents · Inhalt](../../README.md) · [City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) →

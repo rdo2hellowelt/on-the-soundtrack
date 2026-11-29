@@ -8,7 +8,20 @@
 | Artist | Songs |
 | :-- | :-- |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
+| **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) |
+| **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
+| **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
+| **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
+| **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) |
+| **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
 | **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
+| **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
+| **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
+| **Nick Cave & the Bad Seeds** | [Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md) |
+| **Nicolas Binder** | [Moment](../stories/moment-nicolas-binder.md) |
+| **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
+| **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) |
+| **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |

@@ -62,4 +62,4 @@ In “Happiness is Easy,” Talk Talk constructs a sonic cathedral only to revea
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) · [📖 Contents · Inhalt](../README.md) · [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) →
+**Read on · Weiterlesen:** ← [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) · [📖 Contents · Inhalt](../README.md) · [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) →

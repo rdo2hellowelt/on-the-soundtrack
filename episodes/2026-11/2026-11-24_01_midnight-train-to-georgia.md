@@ -8,7 +8,7 @@ hook: "It started as a plane. It ended as a train."
 question: "Who in K'Town takes the last train?"
 ---
 
-# 🎙️ 01 · Midnight Train to Georgia
+# 🎙️ Midnight Train to Georgia
 
 **Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
 
@@ -56,4 +56,4 @@ Aus dem Nachtflieger nach Houston wurde ein Nachtzug nach Georgia. Und in K'Town
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [00 · If It's Monday Morning · Lee Hazlewood](2026-11-23_00_if-it-s-monday-morning.md) · [📖 Contents · Inhalt](../../README.md) · [02 · The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) →
+**Read on · Weiterlesen:** ← [The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) · [📖 Contents · Inhalt](../../README.md) · [If It's Monday Morning · Lee Hazlewood](2026-11-23_00_if-it-s-monday-morning.md) →

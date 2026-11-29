@@ -79,4 +79,4 @@ What does this *revolutionary loop* stir in you? Does it mirror the world we liv
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md) · [📖 Contents · Inhalt](../README.md) · [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) →
+**Read on · Weiterlesen:** ← [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) · [📖 Contents · Inhalt](../README.md) · [Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md) →

@@ -60,4 +60,4 @@ The KLF demonstrated that the most radical artistic gesture is not creation, but
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) · [📖 Contents · Inhalt](../README.md) · [The Brilliance of Marvin Gaye’s ‘What’s Going On’](2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) →
+**Read on · Weiterlesen:** ← [The Brilliance of Marvin Gaye’s ‘What’s Going On’](2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md) · [📖 Contents · Inhalt](../README.md) · [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) →

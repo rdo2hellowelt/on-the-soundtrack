@@ -8,7 +8,7 @@ hook: "The babysitter sang it. Then she had to invent the dance."
 question: "Would you dance on platform 1?"
 ---
 
-# 🎙️ 02 · The Loco-Motion
+# 🎙️ The Loco-Motion
 
 **Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
 
@@ -56,4 +56,4 @@ Die Babysitterin sang das Demo, und als das Lied ein Hit war, musste sie den Tan
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [01 · Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) · [📖 Contents · Inhalt](../../README.md) · [03 · City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) →
+**Read on · Weiterlesen:** ← [City of New Orleans · Arlo Guthrie](2026-11-26_03_city-of-new-orleans.md) · [📖 Contents · Inhalt](../../README.md) · [Midnight Train to Georgia · Gladys Knight & the Pips](2026-11-24_01_midnight-train-to-georgia.md) →

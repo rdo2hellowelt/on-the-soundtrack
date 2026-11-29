@@ -1,13 +1,26 @@
-# 🎙️ All episodes · Alle Folgen
+# 🎙️ Emmy's 6:45 · All stories · Alle Geschichten
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
 ## November 2026
 
-| # | Date | Song | Artist | The hook |
-| --: | :-- | :-- | :-- | :-- |
-| 4 | Friday 27 November 2026 | **[Folsom Prison Blues](2026-11/2026-11-27_04_folsom-prison-blues.md)** | Johnny Cash | Written in Bavaria, about a prison he never sat in. |
-| 3 | Thursday 26 November 2026 | **[City of New Orleans](2026-11/2026-11-26_03_city-of-new-orleans.md)** | Arlo Guthrie | He had one beer's time. That was enough. |
-| 2 | Wednesday 25 November 2026 | **[The Loco-Motion](2026-11/2026-11-25_02_the-loco-motion.md)** | Little Eva | The babysitter sang it. Then she had to invent the dance. |
-| 1 | Tuesday 24 November 2026 | **[Midnight Train to Georgia](2026-11/2026-11-24_01_midnight-train-to-georgia.md)** | Gladys Knight & the Pips | It started as a plane. It ended as a train. |
-| 0 | Monday 23 November 2026 | **[If It's Monday Morning](2026-11/2026-11-23_00_if-it-s-monday-morning.md)** | Lee Hazlewood | Some heartbreaks take one day to record. |
+| Date | Song | Artist | The hook |
+| :-- | :-- | :-- | :-- |
+| Sunday 29 November 2026 | **[Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md)** | Kraftwerk | Real trains were too uneven to dance to. |
+| Sunday 29 November 2026 | **[(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** | Otis Redding | The ending wasn't finished. So someone whistled. |
+| Sunday 29 November 2026 | **[Sandstorm](../stories/sandstorm-darude.md)** | Darude | Ask what song this is. The answer is Sandstorm. |
+| Sunday 29 November 2026 | **[Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md)** | The Lemonheads | A cover nobody wanted to make, of a song with a borrowed name. |
+| Sunday 29 November 2026 | **[Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md)** | Electric Light Orchestra | Two weeks of fog. Then one sunny morning. |
+| Sunday 29 November 2026 | **[Morning Has Broken](../stories/morning-has-broken-cat-stevens.md)** | Cat Stevens | The piano was worth ten pounds. He never saw them. |
+| Sunday 29 November 2026 | **[Moment](../stories/moment-nicolas-binder.md)** | Nicolas Binder | There should always be music. |
+| Sunday 29 November 2026 | **[Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md)** | Nick Cave & the Bad Seeds | A love song, sung with the cameras off. |
+| Sunday 29 November 2026 | **[Homeward Bound](../stories/homeward-bound-simon-garfunkel.md)** | Simon & Garfunkel | A hit song, written while waiting for a train. |
+| Sunday 29 November 2026 | **[Heart of Gold](../stories/heart-of-gold-neil-young.md)** | Neil Young | A rock star built the controls so his son could run a train. |
+| Sunday 29 November 2026 | **[Downtown Train](../stories/downtown-train-tom-waits.md)** | Tom Waits | He wrote it first. Someone else had the hit. |
+| Sunday 29 November 2026 | **[Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** | Glenn Miller and His Orchestra | The first gold record came out of a spray can. |
+| Sunday 29 November 2026 | **[Barbara Ann](../stories/barbara-ann-the-beach-boys.md)** | The Beach Boys | A party in a studio. A guest who wasn't allowed in. |
+| Friday 27 November 2026 | **[Folsom Prison Blues](2026-11/2026-11-27_04_folsom-prison-blues.md)** | Johnny Cash | Written in Bavaria, about a prison he never sat in. |
+| Thursday 26 November 2026 | **[City of New Orleans](2026-11/2026-11-26_03_city-of-new-orleans.md)** | Arlo Guthrie | He had one beer's time. That was enough. |
+| Wednesday 25 November 2026 | **[The Loco-Motion](2026-11/2026-11-25_02_the-loco-motion.md)** | Little Eva | The babysitter sang it. Then she had to invent the dance. |
+| Tuesday 24 November 2026 | **[Midnight Train to Georgia](2026-11/2026-11-24_01_midnight-train-to-georgia.md)** | Gladys Knight & the Pips | It started as a plane. It ended as a train. |
+| Monday 23 November 2026 | **[If It's Monday Morning](2026-11/2026-11-23_00_if-it-s-monday-morning.md)** | Lee Hazlewood | Some heartbreaks take one day to record. |

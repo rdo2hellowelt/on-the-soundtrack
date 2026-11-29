@@ -2,76 +2,1142 @@
 
 [📖 Contents · Inhalt](README.md)
 
-*Search with Ctrl+F / Cmd+F. Suchen mit Strg+F / Cmd+F.*
+*The newest on top. Search with Ctrl+F / Cmd+F. Das Neueste oben, suchen mit Strg+F / Cmd+F.*
 
-## 📖 Part 1 · The long reads · Die langen Artikel
+## 🎙️ Trans-Europa Express
 
-## Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep
-
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/princes-purple-rain-solo-how-he-made-his-guitar-weep-b45c9d959bae) · 2026-01-18*
+**Kraftwerk** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
-> It’s a sound that doesn’t just play; it **bleeds**. A moment of raw, unbridled emotion pouring from six strings that seems to stop time itself. Before a single note of Prince’s iconic ‘**Purple Rain**’ solo even begins, the air around you thickens.
+> Real trains were too uneven to dance to.
 
-The lingering echo of his final vocal line hangs in the upper frequencies, shimmering like suspended mist. When the guitar finally pierces this stillness, it doesn’t just start playing. It erupts into existence, a high-frequency saturation that feels less like a plucked string and more like the slow, deliberate tearing of a pressurized seal, releasing something profound, deeply human, and utterly unforgettable.
+### The story · Die Geschichte
 
-To truly appreciate this masterpiece, you need to hear it. The solo begins around the **5:00 mark** in the live recording below.
+Düsseldorf, 1976. The story goes that Kraftwerk went to railway bridges to listen to real trains, found the rhythm too uneven to dance to, and built their own out of machines. The result: „Trans-Europa Express“.
 
-##### The Song at a Glance
+In K'Town the special train is back in the shed. Henry still hears the rhythm.
 
-- **Artist:** *Prince and the Revolution*
-- **Album:** *Purple Rain (1984)*  
-  **Key**: *B-flat Major (functionally), with a strong influence from G Aeolian/Pentatonic.*
-- **Tempo:** *A stately 58 BPM (Largo), characterized by heavily delayed phrasing.*
-- **Structure:** *A modified strophic form culminating in an extended, emotionally charged, and cyclic Coda.*
+**Emmy asks:** Which sound would you turn into music?
 
-##### Between the Bars: A Sonic Architecture
+### In frames · In Bildern
 
-The arrangement of “Purple Rain” functions like a colossal, vertical structure resting on a surprisingly sparse foundation.  
-The LinnDrum LM-1 provides a rigid, machine-like rhythm — a brutalist concrete floor of kick and cross-stick snare. Against this unyielding, perfectly timed beat, the lush string arrangements (by Prince and Lisa Coleman) soar as the vaulted ceiling, occupying the bright, shimmering high frequencies with static harmonic pads.
+| | |
+| :-- | :-- |
+| **6:45 am** | Real trains were too uneven to dance to. |
+| **Düsseldorf · 1976** | Four musicians in their own studio. |
+| **The story goes** | They listen to real trains on railway bridges. |
+| **Too uneven** | The real rhythm won't make anyone dance. |
+| **K'Town · after Christmas** | The special train is back in the shed. Henry still hears the rhythm. |
+| **Emmy's question** | Which sound would you turn into music? |
 
-The guitar solo, however, inhabits the **mezzanine**. Prince crafted this distinctive tone using a Boss DS-1 distortion pedal (a bright orange box, instantly recognizable to guitarists) and a slow-rate chorus/flanger, likely a Boss BF-2 (a dark blue pedal that adds a swirling, “smearing” effect). This combination creates a rich, fluid sound that washes across the stereo field — the left-right soundscape of the music. This setup creates a striking textural conflict: the drums are dry and binary, while the guitar is wet and fluid.
+### Auf Deutsch
 
-The solo doesn’t merely sit atop the mix; it actively corrodes the separation between the instruments, acting as a binding agent that pulls the bass guitar (Brown Mark) up from the low frequencies into a melodic counterpoint, making the entire track feel like a single, breathing entity.
+Echte Züge waren zum Tanzen zu unregelmäßig, also baute Kraftwerk sich einen eigenen. In K'Town steht der Sonderzug wieder im Schuppen, und Henry hört den Rhythmus noch.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
 
-##### Echoes of Time: A Genre Redefined
+### The song · Das Lied
 
-Recorded live at First Avenue in Minneapolis (with overdubs added later), the track captures the exact moment the “power ballad” ceased to be a vehicle for sentimental kitsch and became a vessel for avant-garde expressionism. It legitimized the extended coda — a long, drawn-out ending — in pop radio, a structural gamble that defied the three-minute economy of the 1980s music industry. It stands as the terminal point of the “Minneapolis Sound,” bridging the gap between R&B syncopation and the arena-rock grandeur of stadium acoustics.
+| | |
+| :-- | :-- |
+| **Song** | Trans-Europa Express |
+| **Band** | Kraftwerk |
+| **Album** | Trans-Europa Express (Kling Klang / EMI) |
+| **Released · Erschienen** | Album März 1977 · Single April 1977 |
+| **Duration · Dauer** | 6:53 |
+| **In short · Kurz** | Real trains were too uneven to dance to. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
 
-##### The Musical Secret: How the Guitar Weeps
+---
 
-The true genius of this solo lies in two interwoven techniques: **Microtonal Friction via Unison Bends** and **Pentatonic Superposition.**
+## 🎙️ (Sittin' On) The Dock of the Bay
 
-##### Microtonal Friction: The Art of the Imperfect Bend
+**Otis Redding** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
 
-While the backing track cycles a common chord progression (**a diatonic IV-I-V-vi: Eb — Bb — F — Gm**), Prince doesn’t strictly adhere to B-flat Major phrasing. Instead, he imposes the G Minor Pentatonic scale — a bluesier, simpler scale — over the major tonality. Theoretically, this is standard relative minor usage, but Prince’s application is distinct because of his **intonation** — the exact precision (or lack thereof) with which he plays notes.
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
-The “weeping” quality of the solo derives from his aggressive use of unison bends. Imagine holding one note steady on your guitar while bending an adjacent string up to **almost** match that pitch. Prince performs these bends, but here’s the trick: he rarely matches the pitch perfectly. He intentionally holds the bend slightly flat or sharp (often within a tiny fraction of a semitone). This microtonal discrepancy — the minute difference in pitch — creates an acoustic phenomenon known as [**binaural beating**](https://en.wikipedia.org/wiki/Beat_(acoustics)#Binaural_beats).
+> The ending wasn't finished. So someone whistled.
 
-Think of two slightly out-of-tune guitar strings or voices humming together; they don’t blend smoothly. Instead, they create a subtle, rhythmic throbbing or wavering sound. This “beating” effect, visually represented by a waveform where two slightly mismatched frequencies create a distinct wobble, is what makes the solo “throb” or “cry,” giving it an almost human vocal quality.
+### The story · Die Geschichte
 
-##### Rhythmic Friction: Playing Against the Machine
+1967. On a rented houseboat in Sausalito, Otis Redding starts a song about sitting by the water. Late that year he records it in Memphis. The ending isn't finished, and where a last verse might have gone there is whistling. In December 1967 Otis Redding dies in a plane crash. In 1968 the song becomes his first number one in America.
 
-Furthermore, rhythmically, the solo is a masterclass in **rubato** against a click track. **Rubato** means “stolen time,” where a performer subtly speeds up and slows down for expressive effect. Prince consistently plays **behind** the beat, lagging just slightly behind the rigid drum machine. This creates a sensation of immense heaviness or drag, as if the guitar is struggling to lift the song, pulling against the inexorable forward motion of the rhythm. This rhythmic friction generates the profound emotional weight, making the guitar feel like it’s fighting to express itself.
+On platform 1 in K'Town someone whistles. Henry looks up.
 
-The climax of the solo isn’t just about the notes; it’s spectral. Prince drives the signal into such heavy clipping (overloading the sound to the point of distortion) that the fundamental frequency of the notes begins to dissolve into pure white noise. This sonic breakdown mimics the physiological break of a human scream, a raw, unrestrained outpouring of emotion.
+**Emmy asks:** What would you whistle while you wait?
 
-##### A Quote from the Artist
+### In frames · In Bildern
 
-> ”When there’s blood in the sky — red and blue = purple… purple rain pertains to the end of the world and being with the one you love and letting your faith/god guide you through the purple rain.” — Prince
+| | |
+| :-- | :-- |
+| **6:45 am** | The ending wasn't finished. So someone whistled. |
+| **Sausalito · 1967** | A rented houseboat. Otis Redding starts a song. |
+| **Memphis · late 1967** | He records it. The last verse isn't written yet. |
+| **Instead** | whistling, where words might have gone. |
+| **Platform 1 · K'Town** | Someone whistles. Henry looks up. |
+| **Emmy's question** | What would you whistle while you wait? |
 
-##### The Sheet Music: A Challenge to Convention
+### Auf Deutsch
 
-If you were to try and transcribe this solo, you’d quickly find that the notation defies standard quantization. The transcription would require complex, non-standard groupings of notes (like septuplets and quintuplets) to approximate Prince’s fluid phrasing. The staff would be dominated by articulation markings: **glissandi** (slides), wide **vibrato** (indicated by jagged wavelengths above the staff), and specific “rake” notations where muted strings precede the target note.
+Otis Redding nahm „Dock of the Bay“ Ende 1967 auf, das Ende war noch nicht fertig, also wurde gepfiffen. Kurz darauf starb er bei einem Flugzeugabsturz, und das Lied wurde seine erste Nummer eins. Auf Gleis 1 in K'Town pfeift jemand.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
 
-Looking at an annotated snippet of simplified sheet music for the solo, you’d see how these elements combine. The harmonic analysis below the staff would show a static B-flat pedal point (a continuously held bass note) in the bass, while the melody line implies a constant shifting between B-flat Major and G Natural Minor. This creates a modal ambiguity — a feeling of being suspended between two different musical keys — that never fully resolves until the final fade-out. It’s a visual representation of the sonic tension Prince masterfully created.
+### The song · Das Lied
 
-##### Afterglow: When Sound Transcends Structure
+| | |
+| :-- | :-- |
+| **Song** | (Sittin' On) The Dock of the Bay |
+| **Band** | Otis Redding |
+| **Album** | The Dock of the Bay |
+| **Released · Erschienen** | Single Januar 1968 |
+| **In short · Kurz** | The ending wasn't finished. So someone whistled. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
 
-The track concludes not with a cadence (a musical resolution), but with an architectural dissolution, proving that structure is merely a container for resonance until the sound becomes too large for the room. It’s a testament to Prince’s unparalleled artistry, a solo that continues to resonate decades later, still making our hearts ache and our souls weep.
+---
 
-> What other solos make you feel this deeply? Share your thoughts on ‘Purple Rain’ or other iconic guitar moments in the comments below!
+## 🎙️ Sandstorm
+
+**Darude** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Ask what song this is. The answer is Sandstorm.
+
+### The story · Die Geschichte
+
+Finland, 1999. A young producer called Darude makes a track with no words: „Sandstorm“. Years later, whenever someone online asks what song this is, the joke answer is always the same. In 2024 it plays over an action scene in the second episode of „Mr. & Mrs. Smith“. Radio edit, extended mix, remixes, bootlegs: nobody has counted all the versions. In 2026 Darude made his first official remix of it in over twenty years.
+
+In K'Town the Schlüsselkinder play it at 6:45. Henry leaves the room.
+
+**Emmy asks:** Which song would you answer every question with?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Ask what song this is. The answer is Sandstorm. |
+| **Finland · 1999** | A young producer makes a track with no words. |
+| **2024 · Mr. & Mrs. Smith** | Two spies, episode two, one action scene. Sandstorm. |
+| **How many versions?** | Radio edit, extended, remixes, bootlegs. Nobody has counted them all. |
+| **K'Town · 6:45** | The Schlüsselkinder's speaker. Henry leaves the room. |
+| **Emmy's question** | Which song would you answer every question with? |
+
+### Auf Deutsch
+
+„Sandstorm“ von Darude, 1999 in Finnland, ohne ein Wort. Später die Witz-Antwort auf jedes „Welches Lied ist das?“, 2024 in einer Actionszene von „Mr. & Mrs. Smith“, und die Versionen hat nie jemand gezählt. In K'Town drehen es die Schlüsselkinder um 6:45 auf. Henry geht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sandstorm |
+| **Band** | Darude |
+| **Album** | Before the Storm |
+| **Released · Erschienen** | 1999 |
+| **In short · Kurz** | Ask what song this is. The answer is Sandstorm. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, The Schlüsselkinder |
+
+---
+
+## 🎙️ Mrs. Robinson
+
+**The Lemonheads** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A cover nobody wanted to make, of a song with a borrowed name.
+
+### The story · Die Geschichte
+
+1992. The Graduate turns 25 and comes out on video again. Somebody wants a new version of the old song to go with it, and the Lemonheads from Boston are asked to cover „Mrs. Robinson“. Evan Dando never liked the song, and said so more than once. The single did well anyway, and it was added to their album „It's a Shame About Ray“ after the fact.
+
+The song itself had a borrowed name. When Paul Simon was working on it, it was about Mrs. Roosevelt. Mike Nichols needed a song for his film and wanted Mrs. Robinson, same number of syllables. And Joe DiMaggio, who is named in it, was puzzled for years. He hadn't gone anywhere, he said. In March 1999 Simon wrote about it in the New York Times.
+
+On the sofa in K'Town a guitar book lies open at the page with the chords. Henry lies two metres away and keeps his distance.
+
+**Emmy asks:** Which song did you play that you never liked?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A cover nobody wanted to make, of a song with a borrowed name. |
+| **1992 · a video shop** | The Graduate turns 25 and comes out on video again. |
+| **Boston · a young band** | The Lemonheads are asked to cover the old song for it. |
+| **Evan Dando** | He never liked the song. He said so, more than once. |
+| **The sofa · K'Town** | A guitar book lies open. Henry keeps his distance. |
+| **Emmy's question** | Which song did you play that you never liked? |
+
+### Auf Deutsch
+
+1992 wird „Die Reifeprüfung“ 25 und kommt neu auf Video. Die Lemonheads sollen dafür „Mrs. Robinson“ covern. Evan Dando mochte das Lied nie. Ursprünglich hieß die Figur Mrs. Roosevelt, der Regisseur wollte Robinson. Und Joe DiMaggio wunderte sich jahrelang, er sei doch gar nicht weg. Auf dem Sofa in K'Town liegt ein Gitarrenbuch offen. Henry hält Abstand.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mrs. Robinson |
+| **Band** | The Lemonheads |
+| **Album** | It's a Shame About Ray (later pressings) |
+| **Released · Erschienen** | Single 1992 |
+| **In short · Kurz** | A cover nobody wanted to make, of a song with a borrowed name. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mr. Blue Sky
+
+**Electric Light Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two weeks of fog. Then one sunny morning.
+
+### The story · Die Geschichte
+
+Switzerland, 1977. Jeff Lynne rents a chalet to write the next ELO album. For about two weeks it is dark and misty, and he comes up with nothing. Then one morning the sun comes out, and „Mr. Blue Sky“ arrives with it. On the record it closes a side called „Concerto for a Rainy Day“.
+
+In K'Town the fog has sat over platform 1 for days. Today: sun. Henry squints.
+
+**Emmy asks:** What did you write when the sun came out?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two weeks of fog. Then one sunny morning. |
+| **Switzerland · 1977** | Jeff Lynne rents a chalet to write a whole album. |
+| **Two weeks** | Dark and misty. Nothing comes. |
+| **Then** | the sun comes out, and so does the song. |
+| **K'Town · 6:45** | Fog over platform 1 for days. Today: sun. Henry squints. |
+| **Emmy's question** | What did you write when the sun came out? |
+
+### Auf Deutsch
+
+Jeff Lynne saß zwei Wochen im Nebel in einem Schweizer Chalet, dann kam die Sonne und mit ihr „Mr. Blue Sky“. In K'Town hebt sich der Nebel über Gleis 1, Henry blinzelt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mr. Blue Sky |
+| **Band** | Electric Light Orchestra |
+| **Album** | Out of the Blue |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | Two weeks of fog. Then one sunny morning. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Morning Has Broken
+
+**Cat Stevens** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The piano was worth ten pounds. He never saw them.
+
+### The story · Die Geschichte
+
+„Morning Has Broken“ is a hymn from 1931. In 1971 Cat Stevens records it, and the piano is played by a young Rick Wakeman, built on a piece he had written for himself. He agreed to ten pounds. His name was left off the credits, and he later said the money never arrived either. Years later the two played it together on stage.
+
+In K'Town somebody plays the church piano at 6:45. Nobody knows who.
+
+**Emmy asks:** Who played the part nobody credited?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The piano was worth ten pounds. He never saw them. |
+| **1931** | An old hymn for the morning. |
+| **1971** | Cat Stevens wants it for his new album. |
+| **Rick Wakeman** | plays the piano, built on a piece of his own. |
+| **K'Town · 6:45** | Somebody plays the church piano. Nobody knows who. |
+| **Emmy's question** | Who played the part nobody credited? |
+
+### Auf Deutsch
+
+Rick Wakeman spielte das Klavier auf „Morning Has Broken“ für zehn Pfund, ohne Nennung, und das Geld kam laut ihm nie an. In K'Town spielt um 6:45 jemand Kirchenklavier. Keiner weiß, wer.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Morning Has Broken |
+| **Band** | Cat Stevens |
+| **Album** | Teaser and the Firecat |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | The piano was worth ten pounds. He never saw them. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Moment
+
+**Nicolas Binder** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> There should always be music.
+
+### The story · Die Geschichte
+
+A tribute today. On 30 September 1999 „Absolute Giganten“ opens in German cinemas: three friends in Hamburg and one last night before Floyd ships out. Floyd, played by Frank Giering, says the same sentence in the back of the Taunus, in the lift, and lying by the water near the end. „Es müsste immer Musik da sein.“ There should always be music.
+
+Frank Giering died in 2010, aged 38. His voice stayed: Neelix used it in a track, and in 2023 Nicolas Binder built „Moment“ around it. About 45 seconds in, it's Frank Giering himself, from the film. In 2026 the song went gold in Germany.
+
+In Emmy's living room in K'Town the radio is always on. Even when nothing else is.
+
+**Emmy asks:** Where should there always be music?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am · a tribute** | There should always be music. |
+| **Hamburg · 30 September 1999** | „Absolute Giganten“ opens. Three friends, one last night. |
+| **Floyd says it** | in the back of the Taunus, and again in the lift. |
+| **Frank Giering** | played Floyd. He died in 2010, aged 38. |
+| **2023 · Nicolas Binder** | „Moment“: at 0:45, Frank Giering's own voice from the film. |
+| **Emmy's question · K'Town** | Emmy's radio is always on. Where should there always be music? |
+
+### Auf Deutsch
+
+Ein Tribute. In „Absolute Giganten“ (1999) sagt Floyd (Frank Giering) „Es müsste immer Musik da sein“: hinten im Taunus, im Aufzug und am Ufer liegend. Frank Giering starb 2010. Seine Stimme aus dem Film ist in Nicolas Binders „Moment“ (2023) nach etwa 45 Sekunden zu hören, der Song ist seit 2026 Gold. Bei Emmy läuft das Radio immer.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Moment |
+| **Band** | Nicolas Binder |
+| **Album** | Moment (Short Version) |
+| **Released · Erschienen** | 17. Februar 2023 (Single, Visualizer); Short Version 9. Juni 2023 |
+| **In short · Kurz** | There should always be music. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Into My Arms
+
+**Nick Cave & the Bad Seeds** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A love song, sung with the cameras off.
+
+### The story · Die Geschichte
+
+Sydney, November 1997. At the farewell for his friend in a full cathedral, with television cameras broadcasting, Nick Cave stood up to sing „Into My Arms“. He asked for the cameras to be switched off while he sang. Some songs are only for the people in the room.
+
+On platform 1 in K'Town: fog, two on a bench, one pair of headphones.
+
+**Emmy asks:** Which song would you keep just for the room?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A love song, sung with the cameras off. |
+| **Sydney · November 1997** | A cathedral. A farewell to a friend. Television. |
+| **One request** | Switch the cameras off, he asks. Then he sings. |
+| **Some songs** | are only for the people in the room. |
+| **Platform 1 · K'Town** | Fog. Two on a bench. One pair of headphones. |
+| **Emmy's question** | Which song would you keep just for the room? |
+
+### Auf Deutsch
+
+Nick Cave sang „Into My Arms“ und bat, die Kameras abzuschalten. Manche Lieder gehören nur dem Raum. Auf Gleis 1: Nebel, zwei auf der Bank, ein Kopfhörer.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Into My Arms |
+| **Band** | Nick Cave & the Bad Seeds |
+| **Album** | The Boatman's Call (Mute) |
+| **Released · Erschienen** | Single 27. Januar 1997 · Album 3. März 1997 |
+| **Duration · Dauer** | 4:15 |
+| **In short · Kurz** | A love song, sung with the cameras off. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Homeward Bound
+
+**Simon & Garfunkel** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A hit song, written while waiting for a train.
+
+### The story · Die Geschichte
+
+England in the mid-1960s. A young Paul Simon plays small folk clubs and spends a lot of time on cold platforms. Waiting for a train, so the story goes, he writes a song about going home: „Homeward Bound“. Widnes station has a plaque on the platform that says it happened there. Others say it was Ditton. Nobody knows for sure.
+
+On platform 1 in K'Town it's 6:45. Henry waits. The timetable says nothing.
+
+**Emmy asks:** Where did you ever wait too long for a train?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A hit song, written while waiting for a train. |
+| **England · mid-1960s** | A young American plays small folk clubs. |
+| **A cold platform** | He waits for the train and writes a song about home. |
+| **Widnes station** | A plaque on the platform says: it happened here. |
+| **Platform 1 · K'Town · 6:45** | Henry waits. The timetable says nothing. |
+| **Emmy's question** | Where did you ever wait too long for a train? |
+
+### Auf Deutsch
+
+Paul Simon soll „Homeward Bound“ beim Warten auf einen Zug in Nordengland geschrieben haben. In Widnes hängt eine Tafel am Bahnsteig, andere sagen Ditton. Auf Gleis 1 in K'Town wartet Henry.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Homeward Bound |
+| **Band** | Simon & Garfunkel |
+| **Album** | Parsley, Sage, Rosemary and Thyme |
+| **Released · Erschienen** | Single Januar 1966 |
+| **In short · Kurz** | A hit song, written while waiting for a train. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Heart of Gold
+
+**Neil Young** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A rock star built the controls so his son could run a train.
+
+### The story · Die Geschichte
+
+In his barn Neil Young has a model railroad the size of a room. His son Ben couldn't work the small controls, so his father set out to build ones he could use. The work grew into TrainMaster, a control system for toy trains, and in 1995 Neil Young was part of the group that bought Lionel.
+
+In K'Town, Hans Müller is building a track from Karlsruhe to Konstanz in his cellar. Scale H0.
+
+**Emmy asks:** What would you build for someone you love?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A rock star built the controls so his son could run a train. |
+| **Neil Young's barn** | A model railroad as big as a room. |
+| **His son Ben** | can't work the tiny switches. So his father builds new ones. |
+| **It grows** | into a control system for toy trains: TrainMaster. |
+| **Hans Müller's cellar · K'Town** | A track from Karlsruhe to Konstanz. Scale H0. |
+| **Emmy's question** | What would you build for someone you love? |
+
+### Auf Deutsch
+
+Neil Young baute Steuerungen, mit denen sein Sohn die Modellzüge fahren kann. Daraus wurde TrainMaster, und 1995 stieg er bei Lionel ein. Hans Müller baut im Keller die Strecke Karlsruhe–Konstanz.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Heart of Gold |
+| **Band** | Neil Young |
+| **Album** | Harvest (Reprise) |
+| **Released · Erschienen** | Single Januar 1972 · Album Februar 1972 |
+| **Duration · Dauer** | 3:07 |
+| **In short · Kurz** | A rock star built the controls so his son could run a train. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Hans Müller |
+
+---
+
+## 🎙️ Downtown Train
+
+**Tom Waits** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He wrote it first. Someone else had the hit.
+
+### The story · Die Geschichte
+
+1985. Tom Waits puts „Downtown Train“ on his album „Rain Dogs“. His version never charts. In 1989 Rod Stewart records it for a box set, and in 1990 his version goes to number three in America.
+
+In K'Town the last train into town leaves on Saturday night. Henry stays.
+
+**Emmy asks:** Whose version do you know better?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He wrote it first. Someone else had the hit. |
+| **1985** | Tom Waits puts it on an album. It never charts. |
+| **1990** | His version goes to number three in America. |
+| **Tom Waits** | has never had a hit single of his own. |
+| **K'Town · Saturday night** | The last train into town. Henry stays. |
+| **Emmy's question** | Whose version do you know better? |
+
+### Auf Deutsch
+
+Tom Waits schrieb es zuerst, Rod Stewart hatte den Hit. In K'Town fährt der letzte Zug in die Stadt. Henry bleibt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Downtown Train |
+| **Band** | Tom Waits |
+| **Album** | Rain Dogs (Island) |
+| **Released · Erschienen** | Album 30. September 1985 |
+| **Duration · Dauer** | 3:53 |
+| **In short · Kurz** | He wrote it first. Someone else had the hit. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Chattanooga Choo Choo
+
+**Glenn Miller and His Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The first gold record came out of a spray can.
+
+### The story · Die Geschichte
+
+May 1941. Glenn Miller and His Orchestra record a song about a train to Chattanooga. By February 1942 it has sold more than 1.2 million copies, and during a live radio broadcast the record company presents Miller with a disc sprayed with gold paint. It is remembered as the first gold record. Official gold awards only started in 1958.
+
+In K'Town, Henry's first ticket hangs framed in the hallway. Painted gold.
+
+**Emmy asks:** What would you paint gold?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The first gold record came out of a spray can. |
+| **May 1941** | A big band records a song about a train. |
+| **February 1942** | More than 1.2 million copies sold. |
+| **Live on the radio** | The record company hands over a disc sprayed with gold paint. |
+| **K'Town · hallway** | Henry's first ticket, framed. Painted gold. |
+| **Emmy's question** | What would you paint gold? |
+
+### Auf Deutsch
+
+1942 bekam Glenn Miller für über 1,2 Millionen verkaufte Platten eine goldbesprühte Schallplatte, live im Radio: die erste goldene Schallplatte. In K'Town hängt Henrys erstes Ticket gerahmt im Flur, golden angemalt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Chattanooga Choo Choo |
+| **Band** | Glenn Miller and His Orchestra |
+| **Album** | Single (Bluebird) |
+| **Released · Erschienen** | 1941 |
+| **In short · Kurz** | The first gold record came out of a spray can. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Barbara Ann
+
+**The Beach Boys** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A party in a studio. A guest who wasn't allowed in.
+
+### The story · Die Geschichte
+
+New York, 1961. Fred Fassert writes a song and names it after his little sister, Barbara Ann. The Regents take it into the charts. Hollywood, 1965: the Beach Boys record it for an album made to sound like a party in the studio. Dean Torrence of Jan and Dean drops by and sings lead with Brian Wilson. He is signed to another label, so his name stays off the record. In early 1966 it goes to number two in America.
+
+In K'Town there's a party on Frau Schmidt's record player. She is the only guest.
+
+**Emmy asks:** Whose party would you drop in on?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A party in a studio. A guest who wasn't allowed in. |
+| **New York · 1961** | Fred Fassert names a song after his little sister. |
+| **Hollywood · 1965** | The Beach Boys record it in a studio made to sound like a party. |
+| **A guest drops by** | Dean Torrence of Jan and Dean sings lead with Brian Wilson. |
+| **K'Town · Frau Schmidt's living room** | A party on the record player. Frau Schmidt is the only guest. |
+| **Emmy's question** | Whose party would you drop in on? |
+
+### Auf Deutsch
+
+„Barbara Ann“ ist nach der kleinen Schwester des Autors benannt. 1965 nahmen die Beach Boys es als Studio-Party auf, Dean Torrence von Jan and Dean sang mit, durfte aber wegen seines Plattenvertrags nicht genannt werden. Bei Frau Schmidt läuft die Party auf dem Plattenspieler, sie ist der einzige Gast.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Barbara Ann |
+| **Band** | The Beach Boys |
+| **Album** | Beach Boys' Party! |
+| **Released · Erschienen** | 1965 (Single Dezember 1965) |
+| **In short · Kurz** | A party in a studio. A guest who wasn't allowed in. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Frau Schmidt |
+
+---
+
+## 🎙️ Folsom Prison Blues
+
+**Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
+
+> Written in Bavaria, about a prison he never sat in.
+
+### The story · Die Geschichte
+
+Early 1950s, Landsberg am Lech, Bavaria. A young US airman watches a film about a prison in California. He writes a song about it. He was never an inmate there, not for a single day. Years later he paid a composer whose older song sounded a lot like his. The airman was Johnny Cash.
+
+In K'Town, Peter Wolf has packed his guitar, and somewhere a train whistle blows.
+
+**Emmy asks:** What would you write about a place you've never been?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Written in Bavaria, about a prison he never sat in. |
+| **Landsberg · early 1950s** | A young US airman, far from home. |
+| **After a film night on base** | A movie about a prison in California. He writes a song. |
+| **He was never an inmate** | Not for one day. Years later he pays a composer whose older tune sounded alike. |
+| **Peter Wolf · K'Town** | A packed guitar. A train in the mist. |
+| **Emmy's question** | What would you write about a place you've never been? |
+
+### Auf Deutsch
+
+Geschrieben in Landsberg am Lech, über ein Gefängnis in Kalifornien, in dem er nie saß. Und Peter Wolf hat seine Gitarre gepackt. Worüber würdest du schreiben, ohne je dort gewesen zu sein?
+
+### Episode · Sendung
+
+| | |
+| :-- | :-- |
+| **Song** | Folsom Prison Blues |
+| **Band** | Johnny Cash |
+| **Album** | Johnny Cash with His Hot and Blue Guitar! (Sun) |
+| **Released · Erschienen** | Single 15. Dezember 1955 · Album 11. Oktober 1957 |
+| **Duration · Dauer** | 2:50 |
+| **In short · Kurz** | Written in Bavaria, about a prison he never sat in. |
+| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Peter Wolf |
+
+---
+
+## 🎙️ City of New Orleans
+
+**Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
+
+> He had one beer's time. That was enough.
+
+### The story · Die Geschichte
+
+Chicago, 1971. Arlo Guthrie is headlining a small folk club. A young songwriter, Steve Goodman, asks if he can play him a song. Arlo isn't keen. The deal: buy me a beer, and I'll listen for as long as it takes to drink it. By the time the beer was gone, Arlo wanted the song. „City of New Orleans“ became his hit in 1972.
+
+On platform 1 in K'Town, Nele and Novak are still waiting. Two cups. No train.
+
+**Emmy asks:** Who would you wait for on platform 1?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He had one beer's time. That was enough. |
+| **Chicago · 1971** | A small folk club. Arlo Guthrie is headlining. |
+| **The deal** | Buy me a beer, I'll listen while I drink it. |
+| **The beer is gone** | Arlo wants the song. In 1972 it's on the radio. |
+| **Platform 1 · K'Town** | Nele and Novak, still waiting. Two cups. No train. |
+| **Emmy's question** | Who would you wait for on platform 1? |
+
+### Auf Deutsch
+
+Ein Bier lang Zeit, mehr bekam Steve Goodman nicht. Es hat gereicht. Und auf Gleis 1 warten Nele und Novak immer noch. Auf wen würdest du warten?
+
+### Episode · Sendung
+
+| | |
+| :-- | :-- |
+| **Song** | City of New Orleans |
+| **Band** | Arlo Guthrie |
+| **Album** | Hobo's Lullaby (Reprise) |
+| **Released · Erschienen** | Album April 1972 · Single Juli 1972 |
+| **Duration · Dauer** | 4:31 |
+| **In short · Kurz** | He had one beer's time. That was enough. |
+| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Nele & Novak |
+
+---
+
+## 🎙️ The Loco-Motion
+
+**Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
+
+> The babysitter sang it. Then she had to invent the dance.
+
+### The story · Die Geschichte
+
+Eva Boyd was the babysitter. The two songwriters she worked for wrote a song that told everyone to do a brand-new dance, and Eva sang the demo. There was no dance. When „The Loco-Motion“ went to number one in the summer of 1962, everyone wanted to see it, so Eva made up the moves.
+
+On platform 1 in K'Town the Schlüsselkinder are dancing again. Henry is not.
+
+**Emmy asks:** Would you dance on platform 1?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The babysitter sang it. Then she had to invent the dance. |
+| **New York · 1962** | Two songwriters, a piano, a baby asleep upstairs. |
+| **The babysitter** | Eva Boyd minds the baby. And sings the demo. |
+| **A song about a dance** | The dance didn't exist. After the hit, Eva made it up. |
+| **Platform 1 · K'Town** | The Schlüsselkinder dance. Henry does not. |
+| **Emmy's question** | Would you dance on platform 1? Henry won't. |
+
+### Auf Deutsch
+
+Die Babysitterin sang das Demo, und als das Lied ein Hit war, musste sie den Tanz erst erfinden. Auf Gleis 1 tanzen die Schlüsselkinder. Henry nicht.
+
+### Episode · Sendung
+
+| | |
+| :-- | :-- |
+| **Song** | The Loco-Motion |
+| **Band** | Little Eva |
+| **Album** | Llllloco-Motion (Dimension) |
+| **Released · Erschienen** | Single Juni 1962 |
+| **Duration · Dauer** | 2:27 |
+| **In short · Kurz** | The babysitter sang it. Then she had to invent the dance. |
+| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, The Schlüsselkinder |
+
+---
+
+## 🎙️ Midnight Train to Georgia
+
+**Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
+
+> It started as a plane. It ended as a train.
+
+### The story · Die Geschichte
+
+„Midnight Train to Georgia“ began as a midnight plane to Houston. In 1970 Jim Weatherly called a friend, someone else answered and said she was taking the midnight plane to Houston. He wrote the song in under an hour. A singer whose family came from Georgia wanted it, but her people didn't take planes. So the plane became a train, and in 1973 Gladys Knight & the Pips took it to number one.
+
+In K'Town a timetable is taped to a lamppost on Main Street. One train. No time.
+
+**Emmy asks:** Who in K'Town takes the last train?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It started as a plane. It ended as a train. |
+| **1970 · a phone call** | Jim Weatherly calls a friend. Someone else picks up. |
+| **Under an hour** | She's taking the midnight plane to Houston, she says. He writes a song about it. |
+| **Then a singer from Georgia** | Her people don't take planes. So the plane becomes a train. |
+| **Main Street · K'Town** | A timetable on the lamppost. One train. No time. |
+| **Emmy's question** | Who in K'Town takes the last train? |
+
+### Auf Deutsch
+
+Aus dem Nachtflieger nach Houston wurde ein Nachtzug nach Georgia. Und in K'Town hängt plötzlich ein Fahrplan am Laternenpfahl. Wer nimmt den letzten Zug?
+
+### Episode · Sendung
+
+| | |
+| :-- | :-- |
+| **Song** | Midnight Train to Georgia |
+| **Band** | Gladys Knight & the Pips |
+| **Album** | Imagination (Buddah) |
+| **Released · Erschienen** | Single August 1973 · Album 9. Oktober 1973 |
+| **Duration · Dauer** | 4:38 |
+| **In short · Kurz** | It started as a plane. It ended as a train. |
+| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ If It's Monday Morning
+
+**Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
+
+[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
+
+> Some heartbreaks take one day to record.
+
+### The story · Die Geschichte
+
+1970. Lee Hazlewood, the man who wrote „These Boots Are Made for Walkin'“ for Nancy Sinatra, leaves Hollywood and moves to Sweden. In May 1971 he records „Requiem for an Almost Lady“, a break-up album, in a single day. Before every song he says a few words, then he sings. „If It's Monday Morning“ is one of them. The record came out in Sweden first.
+
+In K'Town it's 6:45, and Henry refuses to believe it's Monday.
+
+**Emmy asks:** What would you say before the song starts?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Some heartbreaks take one day to record. |
+| **Los Angeles · 1970** | A cowboy from Oklahoma packs up and moves to Sweden. |
+| **Requiem for an Almost Lady** | A break-up album. Every song opens with a few spoken words. |
+| **11 May 1971** | The whole record, recorded in a single day. |
+| **K'Town · Monday** | 6:45. Henry refuses to believe it's Monday. |
+| **Emmy's question** | What would you say before the song starts? |
+
+### Auf Deutsch
+
+1970 zieht Lee Hazlewood von Hollywood nach Schweden. Im Mai 1971 nimmt er ein ganzes Trennungsalbum an einem Tag auf, vor jedem Lied ein paar gesprochene Sätze. In K'Town will Henry nicht glauben, dass Montag ist.
+
+### Episode · Sendung
+
+| | |
+| :-- | :-- |
+| **Song** | If It's Monday Morning |
+| **Band** | Lee Hazlewood |
+| **Album** | Requiem for an Almost Lady |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | Some heartbreaks take one day to record. |
+| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## The Brilliance of Marvin Gaye’s ‘What’s Going On’
+
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-brilliance-of-marvin-gayes-what-s-going-on-80e9ea0f61aa) · 2026-10-04*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> *How a studio accident and a refusal to follow the Motown rules created the most hauntingly beautiful record in soul history.*
+
+Within the initial six seconds of *What’s Going On*, the composition refuses the sterility of the traditional studio booth. Instead, it captures a living, breathing social geography.
+
+The clinking of glass and the localized chatter of Detroit Lions players Lem Barney and Mel Farr function as more than just “background noise.” They serve as a spatial anchor, a low-pass filtered ambient bed that prevents the ethereal Emaj7(add9) opening chord from drifting into pure abstraction.
+
+As Eli Fontaine’s saxophone skims across this social surface — captured in a single, spontaneous warm-up take — its reedy, uncompressed grit punctures the lushness of the Funk Brothers’ arrangement. This is the sound of a masterpiece finding its footing in real time.
+
+#### The Song at a Glance
+
+- **Artist:** Marvin Gaye
+- **Album:** *What’s Going On* (1971)
+- **Key:** E Major / C# Minor (utilizing significant Dorian and Mixolydian inflections)
+- **Tempo:** 101 BPM
+- **Structure:** Iterative through-composed rondo with an extended atmospheric vamp
+
+#### Structural Excavation: The Gravity of the Groove
+
+The harmonic foundation of the track rests on a sophisticated interplay between James Jamerson’s syncopated bass motility and the Detroit Symphony Orchestra’s suspended string voicing.
+
+Jamerson, a titan of the low end, famously avoids the tonic downbeat here. Instead, he opts for a chromatic approach that skirts the edges of the Emaj7 and C#m9 chords. This creates a “suspended” architecture; the song never truly sits on its heels, maintaining a constant sense of forward lean.
+
+The rhythmic friction arises from the conga patterns of Eddie “Bongo” Brown. These operate in a subdivided triplet feel against the straight sixteenth-note hi-hat pulse, creating a microscopic polyrhythmic tension — a “swing” that feels heavy, like mercury moving through a glass tube.
+
+#### Echoes of Time and the Fractured Machine
+
+*What’s Going On* marks the precise moment where the Motown “Assembly Line” fractured, allowing the auteur to emerge from the machine. It is a sonic response to the escalating friction of the Vietnam War and the domestic erosion of the American Dream. The track functions as a funeral oration for the 1960s, delivered not from a pulpit, but from the street corner.
+
+#### The Musical Secret: The Myth of the “Self-Sample”
+
+The prevailing myth suggests that Gaye’s haunting, multi-layered vocal was a calculated “sampling” of his own voice to create a choir. The musicological reality is far more chaotic and brilliant: it was an accidental heterophony.
+
+During the mix-down, engineer Ken Sands played two separate lead vocal takes simultaneously — one “soulful” and one “refined” — intending for Gaye to choose between them. The resulting phase-interference and micro-temporal offsets created a “third voice.”
+
+This wasn’t a sample; it was a temporal collision. Because the two takes possessed slight pitch variances (within 5–10 cents), they generated a natural “chorusing” effect that electronic oscillators simply cannot replicate. The song’s power lies in Gaye’s refusal to resolve his own internal duality. He is literally arguing with himself across the stereo field, creating a spectral frequency mask that gives the vocal its ghostly translucence.
+
+> “Marvin had a way of just… leaning against the mic. He wasn’t singing to the balcony; he was whispering to the person standing right behind your eyes.” — *Anonymous Motown Session Hand*
+
+#### Notation of the Invisible
+
+If you were to look at the lead sheet for this track, it would be a forest of accidentals. The transition from the A-section to the bridge involves a shift to an F#7(13) that refuses to resolve to B7, instead sliding back into the Emaj7.
+
+This harmonic circularity mimics the lyrical themes of cycles and systemic stagnation. Meanwhile, the strings are scored in high-register clusters, creating a “shimmer” that sits above the 5 kHz range. This leaves the midrange entirely open for the vocal combat taking place between Gaye’s two personas.
+
+#### Afterglow
+
+The track does not end so much as it evaporates. It leaves the listener to inhabit the silence it leaves behind — a silence now heavy with the weight of the questions it posed over fifty years ago. In the world of *What’s Going On*, the music doesn’t provide the answers; it simply provides the space to ask them.
+
+Musicology, Marvin Gaye, Motown, Soul Music, Music History
+
+#### On the Soundtrack
+
+A song, a detail, a story. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
+
+---
+
+## Why The KLF’s What Time Is Love? Was Engineered to Disappear
+
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/why-the-klfs-what-time-is-love-was-engineered-to-disappear-405327784ac7) · 2026-04-19*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+*How two situationist pranksters used a chart‑topping anthem to orchestrate the ultimate act of artistic annihilation.*
+
+#### A Sonic Breach
+
+The first ten seconds of *What Time Is Love?* don’t introduce the track — they **rupture** it into existence. A jagged, high‑passed sawtooth line slices through simulated crowd noise and the iconic MC5 sample. It’s not a fade‑in; it’s a **structural intrusion**, a frequency tear that announces a track designed to overwhelm the British airwaves and redraw the geometry of the global dance floor.
+
+#### The Anatomy of Stadium House
+
+The KLF — Bill Drummond and Jimmy Cauty — didn’t write songs so much as **construct environments**.
+
+The 1991 “Stadium House” version of *What Time Is Love?* is built on a TR‑909 kick, but its identity comes from spatial engineering. The four‑bar ostinato, restless and unresolved, rides on the Oberheim OB‑8’s slightly detuned oscillators, creating a thickened, chorused presence without muddying the mid‑range.
+
+Where the 1988 Pure Trance original was claustrophobic and subterranean, this version expands outward. Artificial reverb simulates a concrete arena. The bassline doesn’t support the mix — it **erodes** it, side‑chained to let the kick punch through the sub‑floor with physical force.
+
+This is dance music scaled to architectural proportions.
+
+#### Echoes of a Situationist Prank
+
+The KLF operated as a **situationist intervention disguised as a pop act**. *What Time Is Love?* marks their pivot from underground trance minimalism to hyper‑commercial Stadium House maximalism.
+
+Their sampling practice — MC5, Gary Glitter, and a constellation of cultural fragments — wasn’t just musical collage. It was a philosophical stance: in the sampler age, history becomes a **texture library**. Punk’s DIY ethos meets digital-era appropriation. The KLF stood precisely at that hinge.
+
+#### The Secret: Planned Obsolescence
+
+The real innovation wasn’t technical. It was conceptual.
+
+In 1994, at the height of their influence, Drummond and Cauty burned £1 million on the island of Jura. Then they deleted their entire catalog. This wasn’t a stunt; it was the final act of composition.
+
+> *“We didn’t want to leave a trail. We wanted to see what happened if you just stopped.” — Bill Drummond*
+
+Their discography was never meant to be a monument. It was a **temporary installation**. The music was engineered for maximum impact and **zero permanence**. By erasing themselves, they ensured their work could never calcify into nostalgia or advertising fodder.
+
+In an era obsessed with archiving, they chose **annihilation**.
+
+#### The Ghost in the Machine
+
+The lead riff — a relentless sixteenth‑note figure built around B–D–E–F# — anchors itself to a pedal B while the MC5 sample snaps rigidly into a 16‑step grid. Underneath, breakbeats with subtle swing destabilize the mechanical precision.
+
+Today, the track exists in a legal and cultural limbo: bootlegs, worn vinyl, second‑hand echoes. Its disappearance is part of its design.
+
+The KLF demonstrated that the most radical artistic gesture is not creation, but **self‑erasure**. *What Time Is Love?* is less a song than a countdown — a blast of energy engineered to vanish, leaving only resonance.
+
+*This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+---
+
+## The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin
+
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin-bec4d03ea735) · 2026-03-22*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> How Richard D. James used inverse FFT synthesis to turn sound into a canvas for the digital grotesque
+
+ΔMi−1 — better known as *Equation* — is now **25+ years old**, released in **1999** as a B‑side to *Windowlicker*. Yes, the internet existed back then, but it was the dial‑up era: 56k modems, Winamp skins, and RealPlayer buffering like a dying animal. The idea that someone would hide a demonic self‑portrait inside a spectrogram felt less like a meme and more like a transmission from a parallel dimension.
+
+> And honestly? The track itself is… not “beautiful.” It’s a hostile architecture experiment rendered in audio. But that’s the point.
+
+#### The Architecture of Collapse
+
+The opening seconds don’t start a beat — they **delete the idea of a beat**. A high‑pass filter strips the square wave until only a frantic, dehydrated signal remains. It jitters like a corrupted physics simulation trying to converge on a solution that mathematically cannot exist.
+
+The percussion behaves like a building falling sideways in slow motion. The hi‑hats smear across the stereo field as if someone applied Doppler physics inside a vacuum chamber. FM synthesis is pushed past the Nyquist limit, generating inharmonic shards that behave more like algebra than melody.
+
+#### The Machine as Auteur
+
+In 1999, most electronic musicians were chasing warmth — tape hiss, analog drift, human imperfection. Richard D. James instead chose **sterility, jaggedness, and computational cruelty**.
+
+He anticipated the aesthetics of GANs, adversarial noise, and algorithmic excess long before “AI art” became a phrase people argue about on the internet.
+
+He once said he liked the idea of people *looking* at his music. ΔMi−1 is the literalization of that idea.
+
+#### The Ghost in the Spectrogram
+
+The infamous part: James used **inverse FFT synthesis** to embed a grayscale bitmap of his own grinning face into the frequency domain.
+
+Play the track normally and it sounds like a swarm of metallic insects fighting over a broken modem. Open the spectrogram and suddenly: **there he is** — a digital poltergeist smirking from inside the frequency bins.
+
+It’s not an Easter egg. It’s a flex. A declaration that the audio is merely a side effect of a visual joke.
+
+#### Transcribing the Untranscribable
+
+A real score for ΔMi−1 would look like:
+
+- percussion as Dirac delta spikes
+- FM squiggles instead of notes
+- vertical noise clusters encoding the hidden bitmap
+
+It’s not a composition — it’s a **mathematical prank** executed with malicious precision.
+
+#### Featured Videos on “Equation” and Spectrogram Art
+
+#### Bonus: FFT & Spectrogram Tutorials
+
+If you want to understand the math and tech behind the spectrogram trick:
+
+- **Radix-2 FFT Explained** — Rich Radke
+- **Fast Fourier Transform Algorithm** — Barry Van Veen
+- **Spectroscopy via Jupyter Notebook** — ESRFsynchrotron
+
+These videos cover how images can be encoded into sound using inverse FFT and how spectrograms visualize frequency data.
+
+#### Why revisit it now?
+
+Because the track feels strangely contemporary. Because the internet is once again full of spectral faces, algorithmic ghosts, and machine‑generated weirdness.
+
+Because Emmy from the Council whispered: *“Write it. Today.”* And because ΔMi−1 still sounds like a computer having a panic attack in a haunted server room.
+
+**Aphex Twin, Musicology, Electronic Music, Sound Design, Technology**  
+**On the Soundtrack** \| *Exploring the intersection of composition, technology, and culture.*
+
+*This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
+
+---
+
+## The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound
+
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-velvet-undergrounds-sunday-morning-a-deceptive-sound-68732f207767) · 2026-03-08*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> John Cale’s celesta does not ring. It fractures. The first four seconds build a crystalline ceiling. A ceiling like a nursery mobile hung in a room where no child ever slept. It spins in a vacuum. The decay is short, claustrophobic. It suggests a sealed chamber — a silver‑foiled Manhattan loft where sunlight hits dust but never warms the floor. This is not ambience. It is architecture. Factory architecture.
+
+#### The Song at a Glance
+
+- **Artist:** The Velvet Underground & Nico
+- **Album:** The Velvet Underground & Nico (1967)
+- **Key:** F Major (Diatonic, strict adherence to I‑vi‑IV‑V)
+- **Tempo:** 106 BPM (Andante moderato)
+- **Structure:** Modified Strophic with AABA tendencies
+- **Timbral Dominance:** Celesta (idiophone) against Viola (frictional strings)
+
+#### Between the Bars
+
+The arrangement is a trick. Reed and Cale borrow the “Ice Cream Change” (I‑vi‑IV‑V), a doo‑wop relic, and lace it with paranoia. The bass walks a rigid line, grounding the track like a factory conveyor belt. The celesta occupies the high‑mid spectrum (2kHz–5kHz), forming a glass canopy over the mix. Reed’s vocal is unusually distant — no proximity effect, no street‑corner snarl. Nico was meant to sing it; Reed’s upper register thins the frequencies, making him sound like someone singing through a pane of glass. The viola enters not as harmony but as abrasion. It saws through the sweetness, threatening the pop façade.
+
+#### Echoes of Time
+
+The track is the Factory’s morning-after. Not the party — the residue. Tom Wilson produced it; Warhol “produced” the myth. The song is the banana peel: bright, smooth, commercial. Beneath it lies the bruised fruit of *Heroin* and *Venus in Furs*. Warhol’s philosophy of surface is everywhere. His musical influence is nowhere. The song is a diatonic decoy. A shiny surface that lets you swallow the paranoia without blinking. A silk‑screened car crash.
+
+> **The 50th‑anniversary reissue tried to canonize the album. That was almost ten years ago. Even the celebration has aged. The paranoia didn’t.**
+
+#### The Musical Secret
+
+The song hides its tension in plain sight. The rhythm section stays in strict 4/4, but Cale’s celesta anticipates the beat by milliseconds. This micro‑rush creates a subtle anxiety — the feeling of being nudged forward by an invisible hand. The harmonic cycle (I‑vi‑IV‑V) never modulates. It loops. It refuses release. This circularity mirrors obsessive thought patterns. The so‑called “bridge” only changes texture, not harmony. There is no escape hatch. The song is a cage in F Major. A sweet one. A velvet one.
+
+#### A Quote
+
+> “**Andy said, ‘Why don’t you just make it a song about paranoia?’ I thought that was great so I came up with, ‘Watch out, the world’s behind you, there’s always someone watching you.’ which I feel is the ultimate paranoid statement.**” — Lou Reed
+
+#### The Sheet Music
+
+The notation reveals the split: The bass clef anchors the physical world with quarter‑note **F‑Dm‑Bb‑C**. The treble clef carries the celesta’s eighth‑note shimmer — upper neighbor tones that flicker like fluorescent tubes. The vocal line avoids the root (F) at phrase endings, preferring the third (A) or fifth. It never resolves. It hangs like smoke in a sealed room.
+
+#### Afterglow
+
+The song proves this: the most terrifying prisons are made of sugar and light. The Factory knew that. Warhol knew that. Reed and Cale weaponized it.
+
+#### On the Soundtrack
+
+A song, a detail, a story — new every week. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
+
+---
+
+## Talk Talk: How “Happiness is Easy” is Easy
+
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/talk-talk-how-happiness-is-easy-is-easy-68588860d790) · 2026-02-27*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> What if a single song didn’t just hint at the future of music, but laid down the precise blueprint for an entire genre? What if it was a masterclass in tension and space, a daring act of artistic courage that forever altered how we listen? This isn’t just an analysis of a track; it’s a journey into the quiet revolution of a band that dared to prioritize silence over sound, and in doing so, forged a new path for modern music.
+
+The needle drops, and for a fleeting moment, there’s no melody, just a rhythmic vacuum. Lee Harris’s snare thuds like a fist against a hollow door — dry, airless, devoid of reverb. This isn’t an invitation; it’s a stark structural framing. When the synth pad finally exhales, it doesn’t warm the space; it freezes it, creating a static backdrop for the track’s true protagonist: the organic decay of a plucked string. This isn’t just music; it’s a meticulously crafted emotional landscape, a sonic blueprint for regret, and a pivotal moment for a band on the cusp of revolutionizing modern music.
+
+For those unfamiliar, Talk Talk, led by the enigmatic Mark Hollis, began as New Wave darlings before embarking on a radical artistic journey. Their 1986 album, *The Colour of Spring*, marks their crucial transition — a bold step away from synth-pop’s sheen towards the experimental, atmospheric sound that would later define post-rock. “Happiness is Easy” is the very archway between these two worlds, a masterclass in tension and deliberate space.
+
+To truly grasp its genius, it helps to **listen to “Happiness is Easy” now.** Don’t just hear it; *listen*. Pay close attention to the deliberate space, the subtle interplay of instruments, and the almost skeletal quality of the production. Let it wash over you before we dive into its hidden depths.
+
+#### Between the Bars: The Architecture of Sound
+
+This isn’t just a song; it’s an architectural marvel built from sound. At its core, the arrangement of “Happiness is Easy” operates on a principle of **spectral stratification**. Imagine a sonic skyscraper where each instrument occupies its own distinct floor, rather than being mashed together in a dense, muddy mass. Unlike the saturated “Wall of Sound” prevalent in mid-80s pop production, producer Tim Friese-Greene constructs a mix that emphasizes vertical separation, making each element stand out with stark clarity.
+
+The drums, particularly Lee Harris’s hyper-dry snare, occupy a mono-compatible center channel, functioning less as traditional percussion and more as a metronomic grid. Against this rigid, almost mechanical pulse (around 86 BPM), acoustic guitars employ a **polyrhythmic strumming pattern** — meaning they play multiple rhythms simultaneously. This constant sixteenth-note motor creates a subtle, almost unsettling friction against the laid-back swing of the rhythm section, adding a restless energy beneath the surface calm.
+
+Crucially, the arrangement avoids the “mid-range bloat” typical of the era — that common muddy sound where too many instruments compete for the same sonic space. Mark Hollis’s vocal sits in a carefully carved-out EQ valley, a frequency sweet spot where he can truly breathe. The instrumentation refuses to compete with him. Instead, the track relies on what can be called **timbral hocketing** — imagine instruments playing a game of musical tag, where the piano, synthesizer, and percussion trade space in the stereo field, never truly overlapping. This creates a skeletal lattice that feels fragile, as if the removal of a single element would cause the entire composition to collapse.
+
+#### Echoes of Time: A Band’s Apostasy
+
+By 1986, Talk Talk had begun their apostasy from the church of Synth-Pop. “Happiness is Easy” stands as the archway between the commercial gloss of *It’s My Life* and the post-rock abyss of *Spirit of Eden*. It documents the precise moment the band stopped looking at the synthesizer as a lead instrument and started viewing the recording studio as a tool for capturing “room tone” and silence. This wasn’t just a change in sound; it was a philosophical shift that would alter the course of modern music.
+
+#### The Musical Secret: The Choir and the Double Bass
+
+Here’s where the song’s true genius — and its profound emotional core — lies. It’s in the dialectic struggle between two seemingly disparate elements: the **Vatican Children’s Choir** and **Danny Thompson’s Double Bass**. This isn’t merely an arrangement choice; it’s a battle of frequency, philosophy, and raw human experience that creates the song’s undeniable power. This is *why* the track resonates so deeply, even for those without a music theory background — it’s a primal conflict expressed through sound.
+
+Thompson’s double bass performance is a masterclass in **pentatonic freedom** — a blues-inflected approach where he uses a five-note scale (think of the simple, soulful notes often found in blues or folk music) to create a fluid, earthy feel, avoiding the strict, root-locking function of a typical pop bassline. This makes his playing sound improvised, natural, and deeply grounded. He utilizes the instrument’s massive resonant body to generate a low-end bloom that feels soil-bound and messy. His playing drags subtly behind the beat, introducing a “human error” that generates a groove based on **micro-timing discrepancies** — those tiny, almost imperceptible delays or anticipations that give music its organic, living feel. He treats the bass as a melodic counterpoint, sliding between notes, emphasizing the wood and the friction of skin on wire. *(Listen closely to the bassline from 0:45 onwards; you can feel its weight and natural ebb and flow).*
+
+Conversely, the Vatican Children’s Choir occupies the very upper reaches of the sound spectrum. Their contribution is precise, almost religiously static, and harmonically simple. They represent the “Easy” in the title — a rigid, simplistic, major-key dogma, a kind of innocent, unquestioning faith.
+
+The **theoretical friction** arises here: Thompson’s bass is **modal** (more fluid, blues-inflected, and rhythmically loose — think Earth, Guilt, human fallibility), while the Choir is strictly **diatonic** (following traditional, strict scales and rhythmically stiff — think Heaven, Denial, simplistic purity). The listener’s brain is forced to reconcile these two opposing textures. The space between the gritty, low-frequency transient of the bass and the airy, formant-heavy sustain of the choir creates a **frequency chasm** — a deliberate, empty middle ground in the sound spectrum. It’s like an open sonic wound, a void where nothing else exists. It is within this empty middle frequency that Mark Hollis articulates his despair. The track’s emotional weight comes from the fact that the bass and the choir never truly touch; they exist in parallel, irreconcilable realities, forcing the listener to confront the tension between them.
+
+#### Subversive Pulses and Sonic Innocence
+
+The underlying structure of “Happiness is Easy” further underscores its subversive genius. Danny Thompson’s bassline rarely lands hard on the ‘One’ beat, instead employing **syncopated figures** that often anticipate the downbeat or slide into the main note. This means the emphasis is placed on the off-beats, creating a constant sense of rhythmic push and pull, a subtle instability that mirrors the lyrical themes of searching and unease. (You can hear this best in the verse sections).
+
+Conversely, the choral voicings are simple, **triadic harmonies moving in parallel motion** — a technique reminiscent of medieval **organum** (an ancient form of church music where voices move together in simple, pure intervals). This strips away harmonic complexity, creating an effect of almost artificial innocence, a stark contrast to the bass’s earthy complexity and rhythmic instability.
+
+#### Mark Hollis’s Wisdom
+
+> *“It’s not about playing the right note. It’s about not playing the wrong one. And the only wrong note is the one that you don’t mean.”* — **Mark Hollis**
+
+#### Afterglow
+
+In “Happiness is Easy,” Talk Talk constructs a sonic cathedral only to reveal that its foundation is subtly cracking. It’s a profound statement that while happiness may be superficially easy, the architecture required to sustain it — emotionally, spiritually, and musically — is agonizingly complex. This track isn’t just a song; it’s a blueprint for an entire genre, a testament to the quiet power of space, tension, and the profound honesty of a band unwilling to compromise. It’s an invitation to listen differently, to find depth in the deliberate voids, and to appreciate the revolutionary act of simply *not*playing.
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
 
@@ -148,539 +1214,71 @@ What does this *revolutionary loop* stir in you? Does it mirror the world we liv
 
 ---
 
-## Talk Talk: How “Happiness is Easy” is Easy
+## Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep
 
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/talk-talk-how-happiness-is-easy-is-easy-68588860d790) · 2026-02-27*
+*Originally published on [Medium](https://emmyfromthecouncil.medium.com/princes-purple-rain-solo-how-he-made-his-guitar-weep-b45c9d959bae) · 2026-01-18*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
-> What if a single song didn’t just hint at the future of music, but laid down the precise blueprint for an entire genre? What if it was a masterclass in tension and space, a daring act of artistic courage that forever altered how we listen? This isn’t just an analysis of a track; it’s a journey into the quiet revolution of a band that dared to prioritize silence over sound, and in doing so, forged a new path for modern music.
+> It’s a sound that doesn’t just play; it **bleeds**. A moment of raw, unbridled emotion pouring from six strings that seems to stop time itself. Before a single note of Prince’s iconic ‘**Purple Rain**’ solo even begins, the air around you thickens.
 
-The needle drops, and for a fleeting moment, there’s no melody, just a rhythmic vacuum. Lee Harris’s snare thuds like a fist against a hollow door — dry, airless, devoid of reverb. This isn’t an invitation; it’s a stark structural framing. When the synth pad finally exhales, it doesn’t warm the space; it freezes it, creating a static backdrop for the track’s true protagonist: the organic decay of a plucked string. This isn’t just music; it’s a meticulously crafted emotional landscape, a sonic blueprint for regret, and a pivotal moment for a band on the cusp of revolutionizing modern music.
+The lingering echo of his final vocal line hangs in the upper frequencies, shimmering like suspended mist. When the guitar finally pierces this stillness, it doesn’t just start playing. It erupts into existence, a high-frequency saturation that feels less like a plucked string and more like the slow, deliberate tearing of a pressurized seal, releasing something profound, deeply human, and utterly unforgettable.
 
-For those unfamiliar, Talk Talk, led by the enigmatic Mark Hollis, began as New Wave darlings before embarking on a radical artistic journey. Their 1986 album, *The Colour of Spring*, marks their crucial transition — a bold step away from synth-pop’s sheen towards the experimental, atmospheric sound that would later define post-rock. “Happiness is Easy” is the very archway between these two worlds, a masterclass in tension and deliberate space.
+To truly appreciate this masterpiece, you need to hear it. The solo begins around the **5:00 mark** in the live recording below.
 
-To truly grasp its genius, it helps to **listen to “Happiness is Easy” now.** Don’t just hear it; *listen*. Pay close attention to the deliberate space, the subtle interplay of instruments, and the almost skeletal quality of the production. Let it wash over you before we dive into its hidden depths.
+##### The Song at a Glance
 
-#### Between the Bars: The Architecture of Sound
+- **Artist:** *Prince and the Revolution*
+- **Album:** *Purple Rain (1984)*  
+  **Key**: *B-flat Major (functionally), with a strong influence from G Aeolian/Pentatonic.*
+- **Tempo:** *A stately 58 BPM (Largo), characterized by heavily delayed phrasing.*
+- **Structure:** *A modified strophic form culminating in an extended, emotionally charged, and cyclic Coda.*
 
-This isn’t just a song; it’s an architectural marvel built from sound. At its core, the arrangement of “Happiness is Easy” operates on a principle of **spectral stratification**. Imagine a sonic skyscraper where each instrument occupies its own distinct floor, rather than being mashed together in a dense, muddy mass. Unlike the saturated “Wall of Sound” prevalent in mid-80s pop production, producer Tim Friese-Greene constructs a mix that emphasizes vertical separation, making each element stand out with stark clarity.
+##### Between the Bars: A Sonic Architecture
 
-The drums, particularly Lee Harris’s hyper-dry snare, occupy a mono-compatible center channel, functioning less as traditional percussion and more as a metronomic grid. Against this rigid, almost mechanical pulse (around 86 BPM), acoustic guitars employ a **polyrhythmic strumming pattern** — meaning they play multiple rhythms simultaneously. This constant sixteenth-note motor creates a subtle, almost unsettling friction against the laid-back swing of the rhythm section, adding a restless energy beneath the surface calm.
+The arrangement of “Purple Rain” functions like a colossal, vertical structure resting on a surprisingly sparse foundation.  
+The LinnDrum LM-1 provides a rigid, machine-like rhythm — a brutalist concrete floor of kick and cross-stick snare. Against this unyielding, perfectly timed beat, the lush string arrangements (by Prince and Lisa Coleman) soar as the vaulted ceiling, occupying the bright, shimmering high frequencies with static harmonic pads.
 
-Crucially, the arrangement avoids the “mid-range bloat” typical of the era — that common muddy sound where too many instruments compete for the same sonic space. Mark Hollis’s vocal sits in a carefully carved-out EQ valley, a frequency sweet spot where he can truly breathe. The instrumentation refuses to compete with him. Instead, the track relies on what can be called **timbral hocketing** — imagine instruments playing a game of musical tag, where the piano, synthesizer, and percussion trade space in the stereo field, never truly overlapping. This creates a skeletal lattice that feels fragile, as if the removal of a single element would cause the entire composition to collapse.
+The guitar solo, however, inhabits the **mezzanine**. Prince crafted this distinctive tone using a Boss DS-1 distortion pedal (a bright orange box, instantly recognizable to guitarists) and a slow-rate chorus/flanger, likely a Boss BF-2 (a dark blue pedal that adds a swirling, “smearing” effect). This combination creates a rich, fluid sound that washes across the stereo field — the left-right soundscape of the music. This setup creates a striking textural conflict: the drums are dry and binary, while the guitar is wet and fluid.
 
-#### Echoes of Time: A Band’s Apostasy
+The solo doesn’t merely sit atop the mix; it actively corrodes the separation between the instruments, acting as a binding agent that pulls the bass guitar (Brown Mark) up from the low frequencies into a melodic counterpoint, making the entire track feel like a single, breathing entity.
 
-By 1986, Talk Talk had begun their apostasy from the church of Synth-Pop. “Happiness is Easy” stands as the archway between the commercial gloss of *It’s My Life* and the post-rock abyss of *Spirit of Eden*. It documents the precise moment the band stopped looking at the synthesizer as a lead instrument and started viewing the recording studio as a tool for capturing “room tone” and silence. This wasn’t just a change in sound; it was a philosophical shift that would alter the course of modern music.
+##### Echoes of Time: A Genre Redefined
 
-#### The Musical Secret: The Choir and the Double Bass
+Recorded live at First Avenue in Minneapolis (with overdubs added later), the track captures the exact moment the “power ballad” ceased to be a vehicle for sentimental kitsch and became a vessel for avant-garde expressionism. It legitimized the extended coda — a long, drawn-out ending — in pop radio, a structural gamble that defied the three-minute economy of the 1980s music industry. It stands as the terminal point of the “Minneapolis Sound,” bridging the gap between R&B syncopation and the arena-rock grandeur of stadium acoustics.
 
-Here’s where the song’s true genius — and its profound emotional core — lies. It’s in the dialectic struggle between two seemingly disparate elements: the **Vatican Children’s Choir** and **Danny Thompson’s Double Bass**. This isn’t merely an arrangement choice; it’s a battle of frequency, philosophy, and raw human experience that creates the song’s undeniable power. This is *why* the track resonates so deeply, even for those without a music theory background — it’s a primal conflict expressed through sound.
+##### The Musical Secret: How the Guitar Weeps
 
-Thompson’s double bass performance is a masterclass in **pentatonic freedom** — a blues-inflected approach where he uses a five-note scale (think of the simple, soulful notes often found in blues or folk music) to create a fluid, earthy feel, avoiding the strict, root-locking function of a typical pop bassline. This makes his playing sound improvised, natural, and deeply grounded. He utilizes the instrument’s massive resonant body to generate a low-end bloom that feels soil-bound and messy. His playing drags subtly behind the beat, introducing a “human error” that generates a groove based on **micro-timing discrepancies** — those tiny, almost imperceptible delays or anticipations that give music its organic, living feel. He treats the bass as a melodic counterpoint, sliding between notes, emphasizing the wood and the friction of skin on wire. *(Listen closely to the bassline from 0:45 onwards; you can feel its weight and natural ebb and flow).*
+The true genius of this solo lies in two interwoven techniques: **Microtonal Friction via Unison Bends** and **Pentatonic Superposition.**
 
-Conversely, the Vatican Children’s Choir occupies the very upper reaches of the sound spectrum. Their contribution is precise, almost religiously static, and harmonically simple. They represent the “Easy” in the title — a rigid, simplistic, major-key dogma, a kind of innocent, unquestioning faith.
+##### Microtonal Friction: The Art of the Imperfect Bend
 
-The **theoretical friction** arises here: Thompson’s bass is **modal** (more fluid, blues-inflected, and rhythmically loose — think Earth, Guilt, human fallibility), while the Choir is strictly **diatonic** (following traditional, strict scales and rhythmically stiff — think Heaven, Denial, simplistic purity). The listener’s brain is forced to reconcile these two opposing textures. The space between the gritty, low-frequency transient of the bass and the airy, formant-heavy sustain of the choir creates a **frequency chasm** — a deliberate, empty middle ground in the sound spectrum. It’s like an open sonic wound, a void where nothing else exists. It is within this empty middle frequency that Mark Hollis articulates his despair. The track’s emotional weight comes from the fact that the bass and the choir never truly touch; they exist in parallel, irreconcilable realities, forcing the listener to confront the tension between them.
+While the backing track cycles a common chord progression (**a diatonic IV-I-V-vi: Eb — Bb — F — Gm**), Prince doesn’t strictly adhere to B-flat Major phrasing. Instead, he imposes the G Minor Pentatonic scale — a bluesier, simpler scale — over the major tonality. Theoretically, this is standard relative minor usage, but Prince’s application is distinct because of his **intonation** — the exact precision (or lack thereof) with which he plays notes.
 
-#### Subversive Pulses and Sonic Innocence
+The “weeping” quality of the solo derives from his aggressive use of unison bends. Imagine holding one note steady on your guitar while bending an adjacent string up to **almost** match that pitch. Prince performs these bends, but here’s the trick: he rarely matches the pitch perfectly. He intentionally holds the bend slightly flat or sharp (often within a tiny fraction of a semitone). This microtonal discrepancy — the minute difference in pitch — creates an acoustic phenomenon known as [**binaural beating**](https://en.wikipedia.org/wiki/Beat_(acoustics)#Binaural_beats).
 
-The underlying structure of “Happiness is Easy” further underscores its subversive genius. Danny Thompson’s bassline rarely lands hard on the ‘One’ beat, instead employing **syncopated figures** that often anticipate the downbeat or slide into the main note. This means the emphasis is placed on the off-beats, creating a constant sense of rhythmic push and pull, a subtle instability that mirrors the lyrical themes of searching and unease. (You can hear this best in the verse sections).
+Think of two slightly out-of-tune guitar strings or voices humming together; they don’t blend smoothly. Instead, they create a subtle, rhythmic throbbing or wavering sound. This “beating” effect, visually represented by a waveform where two slightly mismatched frequencies create a distinct wobble, is what makes the solo “throb” or “cry,” giving it an almost human vocal quality.
 
-Conversely, the choral voicings are simple, **triadic harmonies moving in parallel motion** — a technique reminiscent of medieval **organum** (an ancient form of church music where voices move together in simple, pure intervals). This strips away harmonic complexity, creating an effect of almost artificial innocence, a stark contrast to the bass’s earthy complexity and rhythmic instability.
+##### Rhythmic Friction: Playing Against the Machine
 
-#### Mark Hollis’s Wisdom
+Furthermore, rhythmically, the solo is a masterclass in **rubato** against a click track. **Rubato** means “stolen time,” where a performer subtly speeds up and slows down for expressive effect. Prince consistently plays **behind** the beat, lagging just slightly behind the rigid drum machine. This creates a sensation of immense heaviness or drag, as if the guitar is struggling to lift the song, pulling against the inexorable forward motion of the rhythm. This rhythmic friction generates the profound emotional weight, making the guitar feel like it’s fighting to express itself.
 
-> *“It’s not about playing the right note. It’s about not playing the wrong one. And the only wrong note is the one that you don’t mean.”* — **Mark Hollis**
+The climax of the solo isn’t just about the notes; it’s spectral. Prince drives the signal into such heavy clipping (overloading the sound to the point of distortion) that the fundamental frequency of the notes begins to dissolve into pure white noise. This sonic breakdown mimics the physiological break of a human scream, a raw, unrestrained outpouring of emotion.
 
-#### Afterglow
+##### A Quote from the Artist
 
-In “Happiness is Easy,” Talk Talk constructs a sonic cathedral only to reveal that its foundation is subtly cracking. It’s a profound statement that while happiness may be superficially easy, the architecture required to sustain it — emotionally, spiritually, and musically — is agonizingly complex. This track isn’t just a song; it’s a blueprint for an entire genre, a testament to the quiet power of space, tension, and the profound honesty of a band unwilling to compromise. It’s an invitation to listen differently, to find depth in the deliberate voids, and to appreciate the revolutionary act of simply *not*playing.
+> ”When there’s blood in the sky — red and blue = purple… purple rain pertains to the end of the world and being with the one you love and letting your faith/god guide you through the purple rain.” — Prince
+
+##### The Sheet Music: A Challenge to Convention
+
+If you were to try and transcribe this solo, you’d quickly find that the notation defies standard quantization. The transcription would require complex, non-standard groupings of notes (like septuplets and quintuplets) to approximate Prince’s fluid phrasing. The staff would be dominated by articulation markings: **glissandi** (slides), wide **vibrato** (indicated by jagged wavelengths above the staff), and specific “rake” notations where muted strings precede the target note.
+
+Looking at an annotated snippet of simplified sheet music for the solo, you’d see how these elements combine. The harmonic analysis below the staff would show a static B-flat pedal point (a continuously held bass note) in the bass, while the melody line implies a constant shifting between B-flat Major and G Natural Minor. This creates a modal ambiguity — a feeling of being suspended between two different musical keys — that never fully resolves until the final fade-out. It’s a visual representation of the sonic tension Prince masterfully created.
+
+##### Afterglow: When Sound Transcends Structure
+
+The track concludes not with a cadence (a musical resolution), but with an architectural dissolution, proving that structure is merely a container for resonance until the sound becomes too large for the room. It’s a testament to Prince’s unparalleled artistry, a solo that continues to resonate decades later, still making our hearts ache and our souls weep.
+
+> What other solos make you feel this deeply? Share your thoughts on ‘Purple Rain’ or other iconic guitar moments in the comments below!
 
 *This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
-
----
-
-## The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound
-
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-velvet-undergrounds-sunday-morning-a-deceptive-sound-68732f207767) · 2026-03-08*
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-> John Cale’s celesta does not ring. It fractures. The first four seconds build a crystalline ceiling. A ceiling like a nursery mobile hung in a room where no child ever slept. It spins in a vacuum. The decay is short, claustrophobic. It suggests a sealed chamber — a silver‑foiled Manhattan loft where sunlight hits dust but never warms the floor. This is not ambience. It is architecture. Factory architecture.
-
-#### The Song at a Glance
-
-- **Artist:** The Velvet Underground & Nico
-- **Album:** The Velvet Underground & Nico (1967)
-- **Key:** F Major (Diatonic, strict adherence to I‑vi‑IV‑V)
-- **Tempo:** 106 BPM (Andante moderato)
-- **Structure:** Modified Strophic with AABA tendencies
-- **Timbral Dominance:** Celesta (idiophone) against Viola (frictional strings)
-
-#### Between the Bars
-
-The arrangement is a trick. Reed and Cale borrow the “Ice Cream Change” (I‑vi‑IV‑V), a doo‑wop relic, and lace it with paranoia. The bass walks a rigid line, grounding the track like a factory conveyor belt. The celesta occupies the high‑mid spectrum (2kHz–5kHz), forming a glass canopy over the mix. Reed’s vocal is unusually distant — no proximity effect, no street‑corner snarl. Nico was meant to sing it; Reed’s upper register thins the frequencies, making him sound like someone singing through a pane of glass. The viola enters not as harmony but as abrasion. It saws through the sweetness, threatening the pop façade.
-
-#### Echoes of Time
-
-The track is the Factory’s morning-after. Not the party — the residue. Tom Wilson produced it; Warhol “produced” the myth. The song is the banana peel: bright, smooth, commercial. Beneath it lies the bruised fruit of *Heroin* and *Venus in Furs*. Warhol’s philosophy of surface is everywhere. His musical influence is nowhere. The song is a diatonic decoy. A shiny surface that lets you swallow the paranoia without blinking. A silk‑screened car crash.
-
-> **The 50th‑anniversary reissue tried to canonize the album. That was almost ten years ago. Even the celebration has aged. The paranoia didn’t.**
-
-#### The Musical Secret
-
-The song hides its tension in plain sight. The rhythm section stays in strict 4/4, but Cale’s celesta anticipates the beat by milliseconds. This micro‑rush creates a subtle anxiety — the feeling of being nudged forward by an invisible hand. The harmonic cycle (I‑vi‑IV‑V) never modulates. It loops. It refuses release. This circularity mirrors obsessive thought patterns. The so‑called “bridge” only changes texture, not harmony. There is no escape hatch. The song is a cage in F Major. A sweet one. A velvet one.
-
-#### A Quote
-
-> “**Andy said, ‘Why don’t you just make it a song about paranoia?’ I thought that was great so I came up with, ‘Watch out, the world’s behind you, there’s always someone watching you.’ which I feel is the ultimate paranoid statement.**” — Lou Reed
-
-#### The Sheet Music
-
-The notation reveals the split: The bass clef anchors the physical world with quarter‑note **F‑Dm‑Bb‑C**. The treble clef carries the celesta’s eighth‑note shimmer — upper neighbor tones that flicker like fluorescent tubes. The vocal line avoids the root (F) at phrase endings, preferring the third (A) or fifth. It never resolves. It hangs like smoke in a sealed room.
-
-#### Afterglow
-
-The song proves this: the most terrifying prisons are made of sugar and light. The Factory knew that. Warhol knew that. Reed and Cale weaponized it.
-
-#### On the Soundtrack
-
-A song, a detail, a story — new every week. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
-
----
-
-## The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin
-
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin-bec4d03ea735) · 2026-03-22*
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-> How Richard D. James used inverse FFT synthesis to turn sound into a canvas for the digital grotesque
-
-ΔMi−1 — better known as *Equation* — is now **25+ years old**, released in **1999** as a B‑side to *Windowlicker*. Yes, the internet existed back then, but it was the dial‑up era: 56k modems, Winamp skins, and RealPlayer buffering like a dying animal. The idea that someone would hide a demonic self‑portrait inside a spectrogram felt less like a meme and more like a transmission from a parallel dimension.
-
-> And honestly? The track itself is… not “beautiful.” It’s a hostile architecture experiment rendered in audio. But that’s the point.
-
-#### The Architecture of Collapse
-
-The opening seconds don’t start a beat — they **delete the idea of a beat**. A high‑pass filter strips the square wave until only a frantic, dehydrated signal remains. It jitters like a corrupted physics simulation trying to converge on a solution that mathematically cannot exist.
-
-The percussion behaves like a building falling sideways in slow motion. The hi‑hats smear across the stereo field as if someone applied Doppler physics inside a vacuum chamber. FM synthesis is pushed past the Nyquist limit, generating inharmonic shards that behave more like algebra than melody.
-
-#### The Machine as Auteur
-
-In 1999, most electronic musicians were chasing warmth — tape hiss, analog drift, human imperfection. Richard D. James instead chose **sterility, jaggedness, and computational cruelty**.
-
-He anticipated the aesthetics of GANs, adversarial noise, and algorithmic excess long before “AI art” became a phrase people argue about on the internet.
-
-He once said he liked the idea of people *looking* at his music. ΔMi−1 is the literalization of that idea.
-
-#### The Ghost in the Spectrogram
-
-The infamous part: James used **inverse FFT synthesis** to embed a grayscale bitmap of his own grinning face into the frequency domain.
-
-Play the track normally and it sounds like a swarm of metallic insects fighting over a broken modem. Open the spectrogram and suddenly: **there he is** — a digital poltergeist smirking from inside the frequency bins.
-
-It’s not an Easter egg. It’s a flex. A declaration that the audio is merely a side effect of a visual joke.
-
-#### Transcribing the Untranscribable
-
-A real score for ΔMi−1 would look like:
-
-- percussion as Dirac delta spikes
-- FM squiggles instead of notes
-- vertical noise clusters encoding the hidden bitmap
-
-It’s not a composition — it’s a **mathematical prank** executed with malicious precision.
-
-#### Featured Videos on “Equation” and Spectrogram Art
-
-#### Bonus: FFT & Spectrogram Tutorials
-
-If you want to understand the math and tech behind the spectrogram trick:
-
-- **Radix-2 FFT Explained** — Rich Radke
-- **Fast Fourier Transform Algorithm** — Barry Van Veen
-- **Spectroscopy via Jupyter Notebook** — ESRFsynchrotron
-
-These videos cover how images can be encoded into sound using inverse FFT and how spectrograms visualize frequency data.
-
-#### Why revisit it now?
-
-Because the track feels strangely contemporary. Because the internet is once again full of spectral faces, algorithmic ghosts, and machine‑generated weirdness.
-
-Because Emmy from the Council whispered: *“Write it. Today.”* And because ΔMi−1 still sounds like a computer having a panic attack in a haunted server room.
-
-**Aphex Twin, Musicology, Electronic Music, Sound Design, Technology**  
-**On the Soundtrack** \| *Exploring the intersection of composition, technology, and culture.*
-
-*This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
-
----
-
-## Why The KLF’s What Time Is Love? Was Engineered to Disappear
-
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/why-the-klfs-what-time-is-love-was-engineered-to-disappear-405327784ac7) · 2026-04-19*
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-*How two situationist pranksters used a chart‑topping anthem to orchestrate the ultimate act of artistic annihilation.*
-
-#### A Sonic Breach
-
-The first ten seconds of *What Time Is Love?* don’t introduce the track — they **rupture** it into existence. A jagged, high‑passed sawtooth line slices through simulated crowd noise and the iconic MC5 sample. It’s not a fade‑in; it’s a **structural intrusion**, a frequency tear that announces a track designed to overwhelm the British airwaves and redraw the geometry of the global dance floor.
-
-#### The Anatomy of Stadium House
-
-The KLF — Bill Drummond and Jimmy Cauty — didn’t write songs so much as **construct environments**.
-
-The 1991 “Stadium House” version of *What Time Is Love?* is built on a TR‑909 kick, but its identity comes from spatial engineering. The four‑bar ostinato, restless and unresolved, rides on the Oberheim OB‑8’s slightly detuned oscillators, creating a thickened, chorused presence without muddying the mid‑range.
-
-Where the 1988 Pure Trance original was claustrophobic and subterranean, this version expands outward. Artificial reverb simulates a concrete arena. The bassline doesn’t support the mix — it **erodes** it, side‑chained to let the kick punch through the sub‑floor with physical force.
-
-This is dance music scaled to architectural proportions.
-
-#### Echoes of a Situationist Prank
-
-The KLF operated as a **situationist intervention disguised as a pop act**. *What Time Is Love?* marks their pivot from underground trance minimalism to hyper‑commercial Stadium House maximalism.
-
-Their sampling practice — MC5, Gary Glitter, and a constellation of cultural fragments — wasn’t just musical collage. It was a philosophical stance: in the sampler age, history becomes a **texture library**. Punk’s DIY ethos meets digital-era appropriation. The KLF stood precisely at that hinge.
-
-#### The Secret: Planned Obsolescence
-
-The real innovation wasn’t technical. It was conceptual.
-
-In 1994, at the height of their influence, Drummond and Cauty burned £1 million on the island of Jura. Then they deleted their entire catalog. This wasn’t a stunt; it was the final act of composition.
-
-> *“We didn’t want to leave a trail. We wanted to see what happened if you just stopped.” — Bill Drummond*
-
-Their discography was never meant to be a monument. It was a **temporary installation**. The music was engineered for maximum impact and **zero permanence**. By erasing themselves, they ensured their work could never calcify into nostalgia or advertising fodder.
-
-In an era obsessed with archiving, they chose **annihilation**.
-
-#### The Ghost in the Machine
-
-The lead riff — a relentless sixteenth‑note figure built around B–D–E–F# — anchors itself to a pedal B while the MC5 sample snaps rigidly into a 16‑step grid. Underneath, breakbeats with subtle swing destabilize the mechanical precision.
-
-Today, the track exists in a legal and cultural limbo: bootlegs, worn vinyl, second‑hand echoes. Its disappearance is part of its design.
-
-The KLF demonstrated that the most radical artistic gesture is not creation, but **self‑erasure**. *What Time Is Love?* is less a song than a countdown — a blast of energy engineered to vanish, leaving only resonance.
-
-*This piece is part of* ***Emmy from the Council’s*** *ongoing work of tracing how sound becomes memory, movement, and meaning.*
-
----
-
-## The Brilliance of Marvin Gaye’s ‘What’s Going On’
-
-*Originally published on [Medium](https://emmyfromthecouncil.medium.com/the-brilliance-of-marvin-gayes-what-s-going-on-80e9ea0f61aa) · 2026-10-04*
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-> *How a studio accident and a refusal to follow the Motown rules created the most hauntingly beautiful record in soul history.*
-
-Within the initial six seconds of *What’s Going On*, the composition refuses the sterility of the traditional studio booth. Instead, it captures a living, breathing social geography.
-
-The clinking of glass and the localized chatter of Detroit Lions players Lem Barney and Mel Farr function as more than just “background noise.” They serve as a spatial anchor, a low-pass filtered ambient bed that prevents the ethereal Emaj7(add9) opening chord from drifting into pure abstraction.
-
-As Eli Fontaine’s saxophone skims across this social surface — captured in a single, spontaneous warm-up take — its reedy, uncompressed grit punctures the lushness of the Funk Brothers’ arrangement. This is the sound of a masterpiece finding its footing in real time.
-
-#### The Song at a Glance
-
-- **Artist:** Marvin Gaye
-- **Album:** *What’s Going On* (1971)
-- **Key:** E Major / C# Minor (utilizing significant Dorian and Mixolydian inflections)
-- **Tempo:** 101 BPM
-- **Structure:** Iterative through-composed rondo with an extended atmospheric vamp
-
-#### Structural Excavation: The Gravity of the Groove
-
-The harmonic foundation of the track rests on a sophisticated interplay between James Jamerson’s syncopated bass motility and the Detroit Symphony Orchestra’s suspended string voicing.
-
-Jamerson, a titan of the low end, famously avoids the tonic downbeat here. Instead, he opts for a chromatic approach that skirts the edges of the Emaj7 and C#m9 chords. This creates a “suspended” architecture; the song never truly sits on its heels, maintaining a constant sense of forward lean.
-
-The rhythmic friction arises from the conga patterns of Eddie “Bongo” Brown. These operate in a subdivided triplet feel against the straight sixteenth-note hi-hat pulse, creating a microscopic polyrhythmic tension — a “swing” that feels heavy, like mercury moving through a glass tube.
-
-#### Echoes of Time and the Fractured Machine
-
-*What’s Going On* marks the precise moment where the Motown “Assembly Line” fractured, allowing the auteur to emerge from the machine. It is a sonic response to the escalating friction of the Vietnam War and the domestic erosion of the American Dream. The track functions as a funeral oration for the 1960s, delivered not from a pulpit, but from the street corner.
-
-#### The Musical Secret: The Myth of the “Self-Sample”
-
-The prevailing myth suggests that Gaye’s haunting, multi-layered vocal was a calculated “sampling” of his own voice to create a choir. The musicological reality is far more chaotic and brilliant: it was an accidental heterophony.
-
-During the mix-down, engineer Ken Sands played two separate lead vocal takes simultaneously — one “soulful” and one “refined” — intending for Gaye to choose between them. The resulting phase-interference and micro-temporal offsets created a “third voice.”
-
-This wasn’t a sample; it was a temporal collision. Because the two takes possessed slight pitch variances (within 5–10 cents), they generated a natural “chorusing” effect that electronic oscillators simply cannot replicate. The song’s power lies in Gaye’s refusal to resolve his own internal duality. He is literally arguing with himself across the stereo field, creating a spectral frequency mask that gives the vocal its ghostly translucence.
-
-> “Marvin had a way of just… leaning against the mic. He wasn’t singing to the balcony; he was whispering to the person standing right behind your eyes.” — *Anonymous Motown Session Hand*
-
-#### Notation of the Invisible
-
-If you were to look at the lead sheet for this track, it would be a forest of accidentals. The transition from the A-section to the bridge involves a shift to an F#7(13) that refuses to resolve to B7, instead sliding back into the Emaj7.
-
-This harmonic circularity mimics the lyrical themes of cycles and systemic stagnation. Meanwhile, the strings are scored in high-register clusters, creating a “shimmer” that sits above the 5 kHz range. This leaves the midrange entirely open for the vocal combat taking place between Gaye’s two personas.
-
-#### Afterglow
-
-The track does not end so much as it evaporates. It leaves the listener to inhabit the silence it leaves behind — a silence now heavy with the weight of the questions it posed over fifty years ago. In the world of *What’s Going On*, the music doesn’t provide the answers; it simply provides the space to ask them.
-
-Musicology, Marvin Gaye, Motown, Soul Music, Music History
-
-#### On the Soundtrack
-
-A song, a detail, a story. This piece is part of Emmy from the Council’s ongoing work of tracing how sound becomes memory, movement, and meaning.
-
----
-
-## 🎙️ Part 2 · Emmy's 6:45 · The Record Is Round
-
-## 🎙️ 00 · If It's Monday Morning
-
-**Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
-
-[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
-
-> Some heartbreaks take one day to record.
-
-### The story · Die Geschichte
-
-1970. Lee Hazlewood, the man who wrote „These Boots Are Made for Walkin'“ for Nancy Sinatra, leaves Hollywood and moves to Sweden. In May 1971 he records „Requiem for an Almost Lady“, a break-up album, in a single day. Before every song he says a few words, then he sings. „If It's Monday Morning“ is one of them. The record came out in Sweden first.
-
-In K'Town it's 6:45, and Henry refuses to believe it's Monday.
-
-**Emmy asks:** What would you say before the song starts?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | Some heartbreaks take one day to record. |
-| **Los Angeles · 1970** | A cowboy from Oklahoma packs up and moves to Sweden. |
-| **Requiem for an Almost Lady** | A break-up album. Every song opens with a few spoken words. |
-| **11 May 1971** | The whole record, recorded in a single day. |
-| **K'Town · Monday** | 6:45. Henry refuses to believe it's Monday. |
-| **Emmy's question** | What would you say before the song starts? |
-
-### Auf Deutsch
-
-1970 zieht Lee Hazlewood von Hollywood nach Schweden. Im Mai 1971 nimmt er ein ganzes Trennungsalbum an einem Tag auf, vor jedem Lied ein paar gesprochene Sätze. In K'Town will Henry nicht glauben, dass Montag ist.
-
-### Episode · Sendung
-
-| | |
-| :-- | :-- |
-| **Song** | If It's Monday Morning |
-| **Band** | Lee Hazlewood |
-| **Album** | Requiem for an Almost Lady |
-| **Released · Erschienen** | 1971 |
-| **In short · Kurz** | Some heartbreaks take one day to record. |
-| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry |
-
----
-
-## 🎙️ 01 · Midnight Train to Georgia
-
-**Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
-
-[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
-
-> It started as a plane. It ended as a train.
-
-### The story · Die Geschichte
-
-„Midnight Train to Georgia“ began as a midnight plane to Houston. In 1970 Jim Weatherly called a friend, someone else answered and said she was taking the midnight plane to Houston. He wrote the song in under an hour. A singer whose family came from Georgia wanted it, but her people didn't take planes. So the plane became a train, and in 1973 Gladys Knight & the Pips took it to number one.
-
-In K'Town a timetable is taped to a lamppost on Main Street. One train. No time.
-
-**Emmy asks:** Who in K'Town takes the last train?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | It started as a plane. It ended as a train. |
-| **1970 · a phone call** | Jim Weatherly calls a friend. Someone else picks up. |
-| **Under an hour** | She's taking the midnight plane to Houston, she says. He writes a song about it. |
-| **Then a singer from Georgia** | Her people don't take planes. So the plane becomes a train. |
-| **Main Street · K'Town** | A timetable on the lamppost. One train. No time. |
-| **Emmy's question** | Who in K'Town takes the last train? |
-
-### Auf Deutsch
-
-Aus dem Nachtflieger nach Houston wurde ein Nachtzug nach Georgia. Und in K'Town hängt plötzlich ein Fahrplan am Laternenpfahl. Wer nimmt den letzten Zug?
-
-### Episode · Sendung
-
-| | |
-| :-- | :-- |
-| **Song** | Midnight Train to Georgia |
-| **Band** | Gladys Knight & the Pips |
-| **Album** | Imagination (Buddah) |
-| **Released · Erschienen** | Single August 1973 · Album 9. Oktober 1973 |
-| **Duration · Dauer** | 4:38 |
-| **In short · Kurz** | It started as a plane. It ended as a train. |
-| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry |
-
----
-
-## 🎙️ 02 · The Loco-Motion
-
-**Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
-
-[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
-
-> The babysitter sang it. Then she had to invent the dance.
-
-### The story · Die Geschichte
-
-Eva Boyd was the babysitter. The two songwriters she worked for wrote a song that told everyone to do a brand-new dance, and Eva sang the demo. There was no dance. When „The Loco-Motion“ went to number one in the summer of 1962, everyone wanted to see it, so Eva made up the moves.
-
-On platform 1 in K'Town the Schlüsselkinder are dancing again. Henry is not.
-
-**Emmy asks:** Would you dance on platform 1?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | The babysitter sang it. Then she had to invent the dance. |
-| **New York · 1962** | Two songwriters, a piano, a baby asleep upstairs. |
-| **The babysitter** | Eva Boyd minds the baby. And sings the demo. |
-| **A song about a dance** | The dance didn't exist. After the hit, Eva made it up. |
-| **Platform 1 · K'Town** | The Schlüsselkinder dance. Henry does not. |
-| **Emmy's question** | Would you dance on platform 1? Henry won't. |
-
-### Auf Deutsch
-
-Die Babysitterin sang das Demo, und als das Lied ein Hit war, musste sie den Tanz erst erfinden. Auf Gleis 1 tanzen die Schlüsselkinder. Henry nicht.
-
-### Episode · Sendung
-
-| | |
-| :-- | :-- |
-| **Song** | The Loco-Motion |
-| **Band** | Little Eva |
-| **Album** | Llllloco-Motion (Dimension) |
-| **Released · Erschienen** | Single Juni 1962 |
-| **Duration · Dauer** | 2:27 |
-| **In short · Kurz** | The babysitter sang it. Then she had to invent the dance. |
-| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry, The Schlüsselkinder |
-
----
-
-## 🎙️ 03 · City of New Orleans
-
-**Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
-
-[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
-
-> He had one beer's time. That was enough.
-
-### The story · Die Geschichte
-
-Chicago, 1971. Arlo Guthrie is headlining a small folk club. A young songwriter, Steve Goodman, asks if he can play him a song. Arlo isn't keen. The deal: buy me a beer, and I'll listen for as long as it takes to drink it. By the time the beer was gone, Arlo wanted the song. „City of New Orleans“ became his hit in 1972.
-
-On platform 1 in K'Town, Nele and Novak are still waiting. Two cups. No train.
-
-**Emmy asks:** Who would you wait for on platform 1?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | He had one beer's time. That was enough. |
-| **Chicago · 1971** | A small folk club. Arlo Guthrie is headlining. |
-| **The deal** | Buy me a beer, I'll listen while I drink it. |
-| **The beer is gone** | Arlo wants the song. In 1972 it's on the radio. |
-| **Platform 1 · K'Town** | Nele and Novak, still waiting. Two cups. No train. |
-| **Emmy's question** | Who would you wait for on platform 1? |
-
-### Auf Deutsch
-
-Ein Bier lang Zeit, mehr bekam Steve Goodman nicht. Es hat gereicht. Und auf Gleis 1 warten Nele und Novak immer noch. Auf wen würdest du warten?
-
-### Episode · Sendung
-
-| | |
-| :-- | :-- |
-| **Song** | City of New Orleans |
-| **Band** | Arlo Guthrie |
-| **Album** | Hobo's Lullaby (Reprise) |
-| **Released · Erschienen** | Album April 1972 · Single Juli 1972 |
-| **Duration · Dauer** | 4:31 |
-| **In short · Kurz** | He had one beer's time. That was enough. |
-| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry, Nele & Novak |
-
----
-
-## 🎙️ 04 · Folsom Prison Blues
-
-**Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
-
-[📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
-
-> Written in Bavaria, about a prison he never sat in.
-
-### The story · Die Geschichte
-
-Early 1950s, Landsberg am Lech, Bavaria. A young US airman watches a film about a prison in California. He writes a song about it. He was never an inmate there, not for a single day. Years later he paid a composer whose older song sounded a lot like his. The airman was Johnny Cash.
-
-In K'Town, Peter Wolf has packed his guitar, and somewhere a train whistle blows.
-
-**Emmy asks:** What would you write about a place you've never been?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | Written in Bavaria, about a prison he never sat in. |
-| **Landsberg · early 1950s** | A young US airman, far from home. |
-| **After a film night on base** | A movie about a prison in California. He writes a song. |
-| **He was never an inmate** | Not for one day. Years later he pays a composer whose older tune sounded alike. |
-| **Peter Wolf · K'Town** | A packed guitar. A train in the mist. |
-| **Emmy's question** | What would you write about a place you've never been? |
-
-### Auf Deutsch
-
-Geschrieben in Landsberg am Lech, über ein Gefängnis in Kalifornien, in dem er nie saß. Und Peter Wolf hat seine Gitarre gepackt. Worüber würdest du schreiben, ohne je dort gewesen zu sein?
-
-### Episode · Sendung
-
-| | |
-| :-- | :-- |
-| **Song** | Folsom Prison Blues |
-| **Band** | Johnny Cash |
-| **Album** | Johnny Cash with His Hot and Blue Guitar! (Sun) |
-| **Released · Erschienen** | Single 15. Dezember 1955 · Album 11. Oktober 1957 |
-| **Duration · Dauer** | 2:50 |
-| **In short · Kurz** | Written in Bavaria, about a prison he never sat in. |
-| **Format** | Carousel · 6 images · 9:16 · TikTok & Instagram |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry, Peter Wolf |
-
----
-
-## 🚂 Part 3 · Advent · Sonderzug
-
-## 🚂 Advent · Sonderzug
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-**Emmy's 6:45 in Advent: a special train from Karlsruhe to Konstanz. 24 stops, one door every morning.**
-*Emmy's 6:45 im Advent: ein Sonderzug von Karlsruhe nach Konstanz. 24 Halte, jeden Morgen ein Türchen.*
-
-Songs: Hans Müller feat. The 7 Harmonies · *Schwarzwaldbähnle · Sonderzug* (LP 1–3, one record each Advent Sunday).
-Henry has seat 42. Who has seat 43?
-
-> The first door opens on Tuesday 1 December 2026 at 06:45.
-> *Das erste Türchen geht am Dienstag, 1. Dezember 2026, um 06:45 auf.*

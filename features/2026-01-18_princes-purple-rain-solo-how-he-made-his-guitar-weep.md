@@ -79,4 +79,4 @@ The track concludes not with a cadence (a musical resolution), but with an archi
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) →
+**Read on · Weiterlesen:** ← [The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md) · [📖 Contents · Inhalt](../README.md)

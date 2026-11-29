@@ -57,4 +57,4 @@ A song, a detail, a story — new every week. This piece is part of Emmy fro
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) · [📖 Contents · Inhalt](../README.md) · [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) →
+**Read on · Weiterlesen:** ← [The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md) · [📖 Contents · Inhalt](../README.md) · [Talk Talk: How “Happiness is Easy” is Easy](2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md) →

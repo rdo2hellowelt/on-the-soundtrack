@@ -77,4 +77,4 @@ Because Emmy from the Council whispered: *“Write it. Today.”* And because Δ
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) · [📖 Contents · Inhalt](../README.md) · [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) →
+**Read on · Weiterlesen:** ← [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) · [📖 Contents · Inhalt](../README.md) · [The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md) →

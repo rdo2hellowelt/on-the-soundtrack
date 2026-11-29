@@ -8,7 +8,7 @@ hook: "He had one beer's time. That was enough."
 question: "Who would you wait for on platform 1?"
 ---
 
-# 🎙️ 03 · City of New Orleans
+# 🎙️ City of New Orleans
 
 **Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
 
@@ -56,4 +56,4 @@ Ein Bier lang Zeit, mehr bekam Steve Goodman nicht. Es hat gereicht. Und auf Gle
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [02 · The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) · [📖 Contents · Inhalt](../../README.md) · [04 · Folsom Prison Blues · Johnny Cash](2026-11-27_04_folsom-prison-blues.md) →
+**Read on · Weiterlesen:** ← [Folsom Prison Blues · Johnny Cash](2026-11-27_04_folsom-prison-blues.md) · [📖 Contents · Inhalt](../../README.md) · [The Loco-Motion · Little Eva](2026-11-25_02_the-loco-motion.md) →
