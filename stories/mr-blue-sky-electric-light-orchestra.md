@@ -10,7 +10,7 @@ jahr: 1977
 
 # 🎙️ Mr. Blue Sky
 
-**Electric Light Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Electric Light Orchestra** · *1977 · Jet · UK #6*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

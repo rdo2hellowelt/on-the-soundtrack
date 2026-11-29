@@ -10,7 +10,7 @@ question: "Who would you wait for on platform 1?"
 
 # 🎙️ City of New Orleans
 
-**Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Arlo Guthrie** · *1972 · Reprise · US #18*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 

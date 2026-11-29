@@ -10,7 +10,7 @@ question: "What would you write about a place you've never been?"
 
 # 🎙️ Folsom Prison Blues
 
-**Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Johnny Cash** · *1955 · Sun · US Country #4*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 

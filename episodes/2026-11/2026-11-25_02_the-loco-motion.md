@@ -10,7 +10,7 @@ question: "Would you dance on platform 1?"
 
 # 🎙️ The Loco-Motion
 
-**Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Little Eva** · *1962 · Dimension · US #1*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 

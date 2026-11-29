@@ -10,7 +10,7 @@ jahr: 1968
 
 # 🎙️ (Sittin' On) The Dock of the Bay
 
-**Otis Redding** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Otis Redding** · *1968 · Volt · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

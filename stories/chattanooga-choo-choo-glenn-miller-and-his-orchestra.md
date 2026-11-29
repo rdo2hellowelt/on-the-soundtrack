@@ -10,7 +10,7 @@ jahr: 1941
 
 # 🎙️ Chattanooga Choo Choo
 
-**Glenn Miller and His Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Glenn Miller and His Orchestra** · *1941 · Bluebird · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

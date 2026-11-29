@@ -10,7 +10,7 @@ question: "What would you say before the song starts?"
 
 # 🎙️ If It's Monday Morning
 
-**Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Lee Hazlewood** · *1971*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 

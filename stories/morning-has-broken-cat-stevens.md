@@ -10,7 +10,7 @@ jahr: 1971
 
 # 🎙️ Morning Has Broken
 
-**Cat Stevens** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Cat Stevens** · *1971 · Island · US #6*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

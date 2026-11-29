@@ -10,7 +10,7 @@ jahr: 1997
 
 # 🎙️ Into My Arms
 
-**Nick Cave & the Bad Seeds** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Nick Cave & the Bad Seeds** · *1997 · Mute*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

@@ -10,7 +10,7 @@ jahr: 1965
 
 # 🎙️ Barbara Ann
 
-**The Beach Boys** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**The Beach Boys** · *1965 · Capitol · US #2*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

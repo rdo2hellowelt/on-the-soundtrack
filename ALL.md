@@ -4,7 +4,7 @@
 
 ## 🎙️ Trans-Europa Express
 
-**Kraftwerk** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Kraftwerk** · *1977 · Kling Klang*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -52,7 +52,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ (Sittin' On) The Dock of the Bay
 
-**Otis Redding** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Otis Redding** · *1968 · Volt · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -99,7 +99,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Sandstorm
 
-**Darude** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Darude** · *1999 · 16 Inch Records · UK #3*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -146,7 +146,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Mrs. Robinson
 
-**The Lemonheads** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**The Lemonheads** · *1992 · Atlantic · UK #19*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -195,7 +195,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Mr. Blue Sky
 
-**Electric Light Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Electric Light Orchestra** · *1977 · Jet · UK #6*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -242,7 +242,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Morning Has Broken
 
-**Cat Stevens** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Cat Stevens** · *1971 · Island · US #6*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -289,7 +289,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Moment
 
-**Nicolas Binder** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Nicolas Binder** · *2023*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -338,7 +338,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Into My Arms
 
-**Nick Cave & the Bad Seeds** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Nick Cave & the Bad Seeds** · *1997 · Mute*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -386,7 +386,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Homeward Bound
 
-**Simon & Garfunkel** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Simon & Garfunkel** · *1966 · Columbia · US #5*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -433,7 +433,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Heart of Gold
 
-**Neil Young** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Neil Young** · *1972 · Reprise · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -481,7 +481,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Downtown Train
 
-**Tom Waits** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Tom Waits** · *1985 · Island*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -529,7 +529,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Chattanooga Choo Choo
 
-**Glenn Miller and His Orchestra** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Glenn Miller and His Orchestra** · *1941 · Bluebird · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -576,7 +576,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Barbara Ann
 
-**The Beach Boys** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**The Beach Boys** · *1965 · Capitol · US #2*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
@@ -623,7 +623,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Folsom Prison Blues
 
-**Johnny Cash** · *Friday 27 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Johnny Cash** · *1955 · Sun · US Country #4*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
@@ -670,7 +670,7 @@ Geschrieben in Landsberg am Lech, über ein Gefängnis in Kalifornien, in dem er
 
 ## 🎙️ City of New Orleans
 
-**Arlo Guthrie** · *Thursday 26 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Arlo Guthrie** · *1972 · Reprise · US #18*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
@@ -717,7 +717,7 @@ Ein Bier lang Zeit, mehr bekam Steve Goodman nicht. Es hat gereicht. Und auf Gle
 
 ## 🎙️ The Loco-Motion
 
-**Little Eva** · *Wednesday 25 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Little Eva** · *1962 · Dimension · US #1*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
@@ -764,7 +764,7 @@ Die Babysitterin sang das Demo, und als das Lied ein Hit war, musste sie den Tan
 
 ## 🎙️ Midnight Train to Georgia
 
-**Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Gladys Knight & the Pips** · *1973 · Buddah · US #1*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
@@ -811,7 +811,7 @@ Aus dem Nachtflieger nach Houston wurde ein Nachtzug nach Georgia. Und in K'Town
 
 ## 🎙️ If It's Monday Morning
 
-**Lee Hazlewood** · *Monday 23 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Lee Hazlewood** · *1971*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 

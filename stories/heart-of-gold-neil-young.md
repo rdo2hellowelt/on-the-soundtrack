@@ -10,7 +10,7 @@ jahr: 1972
 
 # 🎙️ Heart of Gold
 
-**Neil Young** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Neil Young** · *1972 · Reprise · US #1*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

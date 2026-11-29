@@ -10,7 +10,7 @@ jahr: 1966
 
 # 🎙️ Homeward Bound
 
-**Simon & Garfunkel** · *Sunday 29 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Simon & Garfunkel** · *1966 · Columbia · US #5*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

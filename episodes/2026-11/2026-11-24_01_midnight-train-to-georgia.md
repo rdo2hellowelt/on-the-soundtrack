@@ -10,7 +10,7 @@ question: "Who in K'Town takes the last train?"
 
 # 🎙️ Midnight Train to Georgia
 
-**Gladys Knight & the Pips** · *Tuesday 24 November 2026 · Emmy's 6:45 · The Record Is Round*
+**Gladys Knight & the Pips** · *1973 · Buddah · US #1*
 
 [📖 Contents · Inhalt](../../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../../ALL.md)
 
