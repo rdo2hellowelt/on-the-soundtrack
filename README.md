@@ -23,6 +23,11 @@
 
 ## Contents · Inhalt
 
+- [Unchained Melody · The Righteous Brothers](stories/unchained-melody-the-righteous-brothers.md) · *1965 · Philles Records · US #4*
+- [Spirit in the Sky · Norman Greenbaum](stories/spirit-in-the-sky-norman-greenbaum.md) · *1969 · Reprise Records · UK #1*
+- [Smoke on the Water · Deep Purple](stories/smoke-on-the-water-deep-purple.md) · *1972 · Purple Records · US #4*
+- [Louie Louie · The Kingsmen](stories/louie-louie-the-kingsmen.md) · *1963 · Jerden Records · US #2*
+- [Hallelujah · Leonard Cohen](stories/hallelujah-leonard-cohen.md) · *1984 · Columbia*
 - [Video Killed the Radio Star · The Buggles](stories/video-killed-the-radio-star-the-buggles.md) · *1979 · Island · UK #1*
 - [Trans-Europa Express · Kraftwerk](stories/trans-europa-express-kraftwerk.md) · *1977 · Kling Klang*
 - [Take Five · The Dave Brubeck Quartet](stories/take-five-the-dave-brubeck-quartet.md) · *1959 · Columbia · US #25*

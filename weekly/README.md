@@ -7,4 +7,5 @@
 
 | Week | Dates | Songs |
 | :-- | :-- | :-- |
+| [2026-W49](2026-W49.md) | Monday 30 November 2026 – Monday 30 November 2026 | Hallelujah · Louie Louie · Smoke on the Water · Spirit in the Sky · Unchained Melody |
 | [2026-W48](2026-W48.md) | Monday 23 November 2026 – Sunday 29 November 2026 | If It's Monday Morning · Midnight Train to Georgia · The Loco-Motion · City of New Orleans · Folsom Prison Blues · Barbara Ann · Bitter Sweet Symphony · Chattanooga Choo Choo · Downtown Train · Good Vibrations · Heart of Gold · Homeward Bound · Into My Arms · Moment · Morning Has Broken · Mr. Blue Sky · Mrs. Robinson · Sandstorm · (Sittin' On) The Dock of the Bay · Tainted Love · Take Five · Trans-Europa Express · Video Killed the Radio Star |

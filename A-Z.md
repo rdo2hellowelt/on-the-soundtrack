@@ -30,6 +30,7 @@
 
 ## H
 
+- **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 
@@ -41,6 +42,7 @@
 ## L
 
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
+- **[Louie Louie](stories/louie-louie-the-kingsmen.md)** · The Kingsmen · *Emmy's 6:45*
 
 ## M
 
@@ -58,6 +60,8 @@
 
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
+- **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
+- **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
 
 ## T
 
@@ -68,6 +72,7 @@
 
 ## U
 
+- **[Unchained Melody](stories/unchained-melody-the-righteous-brothers.md)** · The Righteous Brothers · *Emmy's 6:45*
 - **[The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](features/2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md)** · *Long read*
 
 ## V

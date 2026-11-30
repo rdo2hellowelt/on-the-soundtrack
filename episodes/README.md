@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Monday 30 November 2026 | **[Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md)** | The Righteous Brothers | A prison film. A love song nobody planned. |
+| Monday 30 November 2026 | **[Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md)** | Norman Greenbaum | One evening on the sofa. One hit for a lifetime. |
+| Monday 30 November 2026 | **[Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md)** | Deep Purple | A band comes to record. The studio burns down. |
+| Monday 30 November 2026 | **[Louie Louie](../stories/louie-louie-the-kingsmen.md)** | The Kingsmen | Nobody could understand the words. So the FBI tried. |
+| Monday 30 November 2026 | **[Hallelujah](../stories/hallelujah-leonard-cohen.md)** | Leonard Cohen | The label said no. The song went the long way. |
 | Sunday 29 November 2026 | **[Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md)** | The Buggles | A song about radio opens a television channel. |
 | Sunday 29 November 2026 | **[Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md)** | Kraftwerk | Real trains were too uneven to dance to. |
 | Sunday 29 November 2026 | **[Take Five](../stories/take-five-the-dave-brubeck-quartet.md)** | The Dave Brubeck Quartet | A tune in five. A gift that keeps paying. |

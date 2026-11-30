@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Trans-Europa Express · Kraftwerk](trans-europa-express-kraftwerk.md) →
+**Read on · Weiterlesen:** ← [Hallelujah · Leonard Cohen](hallelujah-leonard-cohen.md) · [📖 Contents · Inhalt](../README.md) · [Trans-Europa Express · Kraftwerk](trans-europa-express-kraftwerk.md) →

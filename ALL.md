@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Unchained Melody
+
+**The Righteous Brothers** · *1965 · Philles Records · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A prison film. A love song nobody planned.
+
+### The story · Die Geschichte
+
+1955. Alex North writes the theme for a small prison film called „Unchained“, Hy Zaret adds the words, and the song is nominated for an Oscar. Ten years later the Righteous Brothers record it, with Bobby Hatfield singing alone, as the B-side of „Hung On You“. Radio DJs prefer the flip side and it climbs to number four. In 1990 the film „Ghost“ uses it and the old single charts all over again.
+
+In K'Town the café by the station plays the flip side first, as a rule. Henry, under the table, approves.
+
+**Emmy asks:** Which B-side do you love more?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A prison film. A love song nobody planned. |
+| **1955** | Alex North writes the theme for a prison film, „Unchained“. |
+| **1965** | The Righteous Brothers put it on a B-side. |
+| **Radio** | DJs turn the record over. The B-side wins. |
+| **K'Town · 6:45** | Someone plays the flip side first. Henry approves. |
+| **Emmy's question** | Which B-side do you love more? |
+
+### Auf Deutsch
+
+„Unchained Melody“ war 1955 die Musik zu einem Gefängnisfilm. 1965 landete es bei den Righteous Brothers auf der B-Seite, die DJs drehten die Platte um. 1990 holte der Film „Ghost“ es zurück in die Charts. Im Bahnhofscafé läuft zuerst die B-Seite, Henry ist einverstanden.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Unchained Melody |
+| **Band** | The Righteous Brothers |
+| **Album** | Just Once in My Life |
+| **Released · Erschienen** | 1965 |
+| **In short · Kurz** | A prison film. A love song nobody planned. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Spirit in the Sky
+
+**Norman Greenbaum** · *1969 · Reprise Records · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One evening on the sofa. One hit for a lifetime.
+
+### The story · Die Geschichte
+
+Late 1960s. Norman Greenbaum, who knows nothing about gospel music, watches the country singer Porter Wagoner sing one on his television show and thinks: I could do that. He writes the words in about fifteen minutes; the music takes a little longer. In 1970 „Spirit in the Sky“ goes to number one in Britain and top three in America. It remains the only hit he ever has.
+
+In K'Town the telly in the flat above the kiosk is still on from last night. Henry is watching, very seriously.
+
+**Emmy asks:** What did you make in fifteen minutes?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One evening on the sofa. One hit for a lifetime. |
+| **Late 1960s** | Norman Greenbaum watches Porter Wagoner on TV. |
+| **A gospel song** | He thinks: I could do that. |
+| **15 minutes** | That is how long the words take. |
+| **K'Town · 6:45** | The TV is still on from last night. Henry is watching. |
+| **Emmy's question** | What did you make in fifteen minutes? |
+
+### Auf Deutsch
+
+Norman Greenbaum sah Porter Wagoner im Fernsehen ein Gospellied singen und dachte: Das kann ich auch. Den Text schrieb er in etwa fünfzehn Minuten, es wurde Nummer eins in England und sein einziger Hit. In K'Town läuft der Fernseher noch von gestern, Henry schaut zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Spirit in the Sky |
+| **Band** | Norman Greenbaum |
+| **Album** | Spirit in the Sky |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | One evening on the sofa. One hit for a lifetime. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Smoke on the Water
+
+**Deep Purple** · *1972 · Purple Records · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A band comes to record. The studio burns down.
+
+### The story · Die Geschichte
+
+Montreux, 4 December 1971. Deep Purple have come to record in the casino. During a concert by Frank Zappa and the Mothers, someone in the crowd fires a flare, and the whole building burns down, Zappa's equipment included. From their hotel the band watch the smoke spread over Lake Geneva, and Roger Glover has a title. They finish the album in the empty, cold Grand Hotel down the road.
+
+In K'Town someone burns the toast at the bakery by platform 1. Henry sits very still and watches the smoke.
+
+**Emmy asks:** What did you make out of a plan that burned?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A band comes to record. The studio burns down. |
+| **Montreux · 4 Dec 1971** | Frank Zappa plays the casino. Someone fires a flare. |
+| **Across the lake** | Deep Purple watch it burn from their hotel. |
+| **The title** | Roger Glover sees the smoke drifting over Lake Geneva. |
+| **K'Town · 6:45** | Someone burns the toast. Henry watches the smoke. |
+| **Emmy's question** | What did you make out of a plan that burned? |
+
+### Auf Deutsch
+
+Deep Purple wollten 1971 im Casino von Montreux aufnehmen, dann schoss bei Frank Zappa jemand eine Leuchtrakete und alles brannte ab. Den Rauch über dem Genfer See sahen sie vom Hotel aus, so kam der Titel. In K'Town brennt beim Bäcker der Toast an, Henry schaut zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Smoke on the Water |
+| **Band** | Deep Purple |
+| **Album** | Machine Head |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | A band comes to record. The studio burns down. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Louie Louie
+
+**The Kingsmen** · *1963 · Jerden Records · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Nobody could understand the words. So the FBI tried.
+
+### The story · Die Geschichte
+
+Portland, April 1963. The Kingsmen record Richard Berry's „Louie Louie“ in a single session, and Jack Ely's vocal comes out as a glorious blur. The record goes to number two. Parents become convinced the words are filthy, the governor of Indiana asks stations to ban it, and the FBI opens a file. After about two years, its laboratory concludes the lyrics are unintelligible.
+
+In K'Town the platform announcement mumbles something about the 6:52. Henry tilts his head, first left, then right.
+
+**Emmy asks:** Which song did you sing with the wrong words for years?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Nobody could understand the words. So the FBI tried. |
+| **Portland · 1963** | The Kingsmen record it in a single session. |
+| **Jack Ely sings** | Nobody can make out a single word. |
+| **1964** | Worried parents write in. The FBI starts listening. |
+| **K'Town · 6:45** | The platform announcement mumbles. Henry tilts his head. |
+| **Emmy's question** | Which song did you sing with the wrong words for years? |
+
+### Auf Deutsch
+
+Die Kingsmen nahmen „Louie Louie“ 1963 in Portland auf, kein Wort war zu verstehen. Besorgte Eltern schrieben ans FBI, das die Platte rund zwei Jahre untersuchte. Ergebnis des Labors: unverständlich. In K'Town nuschelt die Bahnsteigdurchsage, Henry legt den Kopf schief.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Louie Louie |
+| **Band** | The Kingsmen |
+| **Album** | The Kingsmen in Person |
+| **Released · Erschienen** | 1963 |
+| **In short · Kurz** | Nobody could understand the words. So the FBI tried. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hallelujah
+
+**Leonard Cohen** · *1984 · Columbia*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The label said no. The song went the long way.
+
+### The story · Die Geschichte
+
+1984. Leonard Cohen delivers „Various Positions“, with „Hallelujah“ opening side two, and Columbia decline to release it in the United States. American shops have to import it from Canada. In 1991 John Cale records the song for a tribute album, and Jeff Buckley learns it from Cale's version, not from Cohen's. His version comes out on „Grace“ in 1994.
+
+In K'Town a record goes round the street, sleeve a bit softer each time. Henry sniffs it at every door.
+
+**Emmy asks:** Which song reached you second-hand?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The label said no. The song went the long way. |
+| **1984** | Columbia won't release Cohen's album in the US. |
+| **Import only** | American shops order it from Canada. |
+| **1991** | John Cale records it for a tribute album. |
+| **K'Town · 6:45** | A record passed hand to hand. Henry sniffs every sleeve. |
+| **Emmy's question** | Which song reached you second-hand? |
+
+### Auf Deutsch
+
+Columbia wollte Leonard Cohens Album mit „Hallelujah“ 1984 in den USA nicht herausbringen. John Cale nahm das Lied 1991 für ein Tribute-Album auf, und Jeff Buckley lernte es von Cales Fassung. In K'Town wandert eine Platte von Tür zu Tür, Henry schnüffelt an jeder Hülle.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hallelujah |
+| **Band** | Leonard Cohen |
+| **Album** | Various Positions |
+| **Released · Erschienen** | 1984 |
+| **In short · Kurz** | The label said no. The song went the long way. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Video Killed the Radio Star
 
 **The Buggles** · *1979 · Island · UK #1*
