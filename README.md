@@ -23,6 +23,22 @@
 
 ## Contents · Inhalt
 
+- [🚂 Advent · Door 1 · Abfahrt (Gleisegeister)](advent/README.md#door-1--abfahrt-gleisegeister) · *Tuesday 1 December 2026*
+- [Yesterday · The Beatles](stories/yesterday-the-beatles.md) · *1965 · Parlophone · US #1*
+- [What a Wonderful World · Louis Armstrong](stories/what-a-wonderful-world-louis-armstrong.md) · *1967 · ABC Records · UK #1*
+- [Tom's Diner · Suzanne Vega](stories/tom-s-diner-suzanne-vega.md) · *1987 · A&M*
+- [Superstition · Stevie Wonder](stories/superstition-stevie-wonder.md) · *1972 · Tamla · US #1*
+- [Stuck in the Middle with You · Stealers Wheel](stories/stuck-in-the-middle-with-you-stealers-wheel.md) · *1972 · A&M · US #6*
+- [Seven Nation Army · The White Stripes](stories/seven-nation-army-the-white-stripes.md) · *2003 · XL Recordings*
+- [Respect · Aretha Franklin](stories/respect-aretha-franklin.md) · *1967 · Atlantic · US #1*
+- [Mad World · Gary Jules](stories/mad-world-gary-jules.md) · *2002 · Enjoy Records · UK #1*
+- [Lola · The Kinks](stories/lola-the-kinks.md) · *1970 · Pye · UK #2*
+- [Jolene · Dolly Parton](stories/jolene-dolly-parton.md) · *1973 · RCA Victor · US Country #1*
+- [I Will Survive · Gloria Gaynor](stories/i-will-survive-gloria-gaynor.md) · *1978 · Polydor · US #1*
+- [I Will Always Love You · Dolly Parton](stories/i-will-always-love-you-dolly-parton.md) · *1974 · RCA Victor · US Country #1*
+- [Hound Dog · Big Mama Thornton](stories/hound-dog-big-mama-thornton.md) · *1953 · Peacock · US R&B #1*
+- [Don't You (Forget About Me) · Simple Minds](stories/don-t-you-forget-about-me-simple-minds.md) · *1985 · A&M · US #1*
+- [99 Luftballons · Nena](stories/99-luftballons-nena.md) · *1983 · CBS · DE #1, US #2*
 - [Unchained Melody · The Righteous Brothers](stories/unchained-melody-the-righteous-brothers.md) · *1965 · Philles Records · US #4*
 - [Spirit in the Sky · Norman Greenbaum](stories/spirit-in-the-sky-norman-greenbaum.md) · *1969 · Reprise Records · UK #1*
 - [Smoke on the Water · Deep Purple](stories/smoke-on-the-water-deep-purple.md) · *1972 · Purple Records · US #4*

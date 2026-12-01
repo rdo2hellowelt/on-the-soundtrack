@@ -2,6 +2,26 @@
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
+## December 2026
+
+| Date | Song | Artist | The hook |
+| :-- | :-- | :-- | :-- |
+| Tuesday 1 December 2026 | **[Yesterday](../stories/yesterday-the-beatles.md)** | The Beatles | He woke up with a finished tune. |
+| Tuesday 1 December 2026 | **[What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md)** | Louis Armstrong | The boss hated it. Britain didn't. |
+| Tuesday 1 December 2026 | **[Tom's Diner](../stories/tom-s-diner-suzanne-vega.md)** | Suzanne Vega | One voice, no band. And an engineer in Erlangen listening very closely. |
+| Tuesday 1 December 2026 | **[Superstition](../stories/superstition-stevie-wonder.md)** | Stevie Wonder | A drum beat in an empty studio. A song that was meant for someone else. |
+| Tuesday 1 December 2026 | **[Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md)** | Stealers Wheel | A cheerful song from 1972. Twenty years later, a very dark film. |
+| Tuesday 1 December 2026 | **[Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md)** | The White Stripes | A soundcheck. A riff for James Bond. |
+| Tuesday 1 December 2026 | **[Respect](../stories/respect-aretha-franklin.md)** | Aretha Franklin | A song that changed owners. |
+| Tuesday 1 December 2026 | **[Mad World](../stories/mad-world-gary-jules.md)** | Gary Jules | A microphone in a hallway. |
+| Tuesday 1 December 2026 | **[Lola](../stories/lola-the-kinks.md)** | The Kinks | One word. One very long flight. |
+| Tuesday 1 December 2026 | **[Jolene](../stories/jolene-dolly-parton.md)** | Dolly Parton | Two different redheads, one song. |
+| Tuesday 1 December 2026 | **[I Will Survive](../stories/i-will-survive-gloria-gaynor.md)** | Gloria Gaynor | The song on the back. The one nobody was meant to play. |
+| Tuesday 1 December 2026 | **[I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md)** | Dolly Parton | A goodbye song. And a very big no. |
+| Tuesday 1 December 2026 | **[Hound Dog](../stories/hound-dog-big-mama-thornton.md)** | Big Mama Thornton | Everyone knows the cover. Fewer know who sang it first. |
+| Tuesday 1 December 2026 | **[Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md)** | Simple Minds | A film song nobody wanted. |
+| Tuesday 1 December 2026 | **[99 Luftballons](../stories/99-luftballons-nena.md)** | Nena | A handful of balloons over West Berlin. |
+
 ## November 2026
 
 | Date | Song | Artist | The hook |

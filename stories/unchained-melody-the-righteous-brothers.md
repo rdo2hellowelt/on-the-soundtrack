@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Spirit in the Sky · Norman Greenbaum](spirit-in-the-sky-norman-greenbaum.md) →
+**Read on · Weiterlesen:** ← [99 Luftballons · Nena](99-luftballons-nena.md) · [📖 Contents · Inhalt](../README.md) · [Spirit in the Sky · Norman Greenbaum](spirit-in-the-sky-norman-greenbaum.md) →

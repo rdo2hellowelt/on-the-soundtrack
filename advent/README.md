@@ -8,5 +8,10 @@
 Songs: Hans Müller feat. The 7 Harmonies · *Schwarzwaldbähnle · Sonderzug* (LP 1–3, one record each Advent Sunday).
 Henry has seat 42. Who has seat 43?
 
-> The first door opens on Tuesday 1 December 2026 at 06:45.
-> *Das erste Türchen geht am Dienstag, 1. Dezember 2026, um 06:45 auf.*
+## Door 1 · Abfahrt (Gleisegeister)
+
+*Tuesday 1 December 2026 · 06:45* · Song: **Abfahrt (Gleisegeister) (RE2)**
+
+Good morning from Emmy. Door 1. Platform one, special train to Konstanz. The fog hasn't decided yet whether to stay. 24 stops, one door every morning. Henry has seat 42. Who has seat 43? 👇🚂
+
+> Guten Morgen von Emmy. Türchen 1. Gleis eins, Sonderzug nach Konstanz. Der Nebel weiß noch nicht, ob er bleibt. 24 Halte, jeden Morgen ein Türchen. Henry hat Platz 42. Wer hat Platz 43?

@@ -2,7 +2,11 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [L](#l) · [M](#m) · [P](#p) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
+[#](##) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+
+## #
+
+- **[99 Luftballons](stories/99-luftballons-nena.md)** · Nena · *Emmy's 6:45*
 
 ## B
 
@@ -17,6 +21,7 @@
 
 ## D
 
+- **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
 
 ## F
@@ -33,19 +38,28 @@
 - **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
+- **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
 
 ## I
 
+- **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
+- **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
 - **[If It's Monday Morning](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md)** · Lee Hazlewood · *Emmy's 6:45*
 - **[Into My Arms](stories/into-my-arms-nick-cave-the-bad-seeds.md)** · Nick Cave & the Bad Seeds · *Emmy's 6:45*
+
+## J
+
+- **[Jolene](stories/jolene-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 
 ## L
 
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
+- **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
 - **[Louie Louie](stories/louie-louie-the-kingsmen.md)** · The Kingsmen · *Emmy's 6:45*
 
 ## M
 
+- **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
@@ -56,18 +70,26 @@
 
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
 
+## R
+
+- **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
+
 ## S
 
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
+- **[Seven Nation Army](stories/seven-nation-army-the-white-stripes.md)** · The White Stripes · *Emmy's 6:45*
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
 - **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
+- **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
+- **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 
 ## T
 
 - **[Tainted Love](stories/tainted-love-soft-cell.md)** · Soft Cell · *Emmy's 6:45*
 - **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
+- **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 
 ## U
@@ -82,4 +104,9 @@
 
 ## W
 
+- **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
+
+## Y
+
+- **[Yesterday](stories/yesterday-the-beatles.md)** · The Beatles · *Emmy's 6:45*

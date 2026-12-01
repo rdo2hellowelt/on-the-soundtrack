@@ -2,6 +2,710 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Yesterday
+
+**The Beatles** · *1965 · Parlophone · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He woke up with a finished tune.
+
+### The story · Die Geschichte
+
+London, the end of 1964. Paul McCartney lodges with his girlfriend's family on Wimpole Street, with a piano squeezed into his attic room. One morning he wakes up with a complete melody in his head, goes straight to the keys and gives it a silly working title so it won't slip away: „Scrambled Eggs“. Then, for weeks, he plays it to people in the business and asks whose song it is. Nobody claims it. In 1965 it comes out as „Yesterday“.
+
+In K'Town there are scrambled eggs on the stove. Henry watches the pan with great seriousness.
+
+**Emmy asks:** What did you wake up with this morning?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He woke up with a finished tune. |
+| **London · Wimpole Street** | Paul McCartney sleeps in an attic, next to a piano. |
+| **One morning** | The melody is already there. He plays it before it fades. |
+| **Working title** | „Scrambled Eggs“. Just so he won't forget. |
+| **K'Town · 6:45** | Scrambled eggs on the stove. Henry watches the pan. |
+| **Emmy's question** | What did you wake up with this morning? |
+
+### Auf Deutsch
+
+Paul McCartney wachte in einer Londoner Dachkammer mit einer fertigen Melodie auf und nannte sie erst „Scrambled Eggs“. Wochenlang fragte er herum, ob sie jemand anderem gehört. Niemand meldete sich, es wurde „Yesterday“. In K'Town stehen Rühreier auf dem Herd, Henry bewacht die Pfanne.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Yesterday |
+| **Band** | The Beatles |
+| **Album** | Help! |
+| **Released · Erschienen** | 1965 |
+| **In short · Kurz** | He woke up with a finished tune. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ What a Wonderful World
+
+**Louis Armstrong** · *1967 · ABC Records · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The boss hated it. Britain didn't.
+
+### The story · Die Geschichte
+
+Las Vegas, August 1967. Louis Armstrong records „What a Wonderful World“, written by Bob Thiele and George David Weiss. Larry Newton, the president of ABC Records, dislikes the slow song and does almost nothing to promote it. In America it goes nowhere. In Britain it goes to number one in 1968. Only after the film „Good Morning, Vietnam“ uses it in 1988 does it enter the American Top 40.
+
+In K'Town there's frost on the allotments this morning. Henry stops at the fence and looks for a long time.
+
+**Emmy asks:** Which song needed twenty years to be heard?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The boss hated it. Britain didn't. |
+| **Las Vegas · 1967** | Louis Armstrong records a slow, quiet song. |
+| **The label** | Its president wants it stopped and barely promotes it. |
+| **Britain · 1968** | Number one all the same. |
+| **K'Town · 6:45** | Frost on the allotments. Henry stops to look anyway. |
+| **Emmy's question** | Which song needed twenty years to be heard? |
+
+### Auf Deutsch
+
+Der Chef von Armstrongs Plattenfirma mochte das langsame Lied nicht und ließ es liegen. In Großbritannien wurde es 1968 trotzdem Nummer eins, in Amerika erst zwanzig Jahre später durch einen Film bekannt. In K'Town liegt Reif auf den Schrebergärten, Henry schaut lange hin.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | What a Wonderful World |
+| **Band** | Louis Armstrong |
+| **Album** | What a Wonderful World |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | The boss hated it. Britain didn't. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Tom's Diner
+
+**Suzanne Vega** · *1987 · A&M*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One voice, no band. And an engineer in Erlangen listening very closely.
+
+### The story · Die Geschichte
+
+Suzanne Vega writes „Tom's Diner“ about a small diner on Broadway in New York, and in 1987 it appears on her album „Solitude Standing“: her voice, no instruments. Over in Erlangen, Karlheinz Brandenburg at the Fraunhofer institute is working on a way to shrink music files. A bare human voice is the hardest test there is, so he plays her song through his format again and again until it sounds right. That format becomes the MP3, and engineers have called her its mother ever since. In 1990 the British duo DNA put a beat underneath, and the song became a hit a second time.
+
+In K'Town the bakery radio is turned down a bit too low. Henry hears every crumb anyway.
+
+**Emmy asks:** Which voice would you test the world with?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One voice, no band. And an engineer in Erlangen listening very closely. |
+| **New York** | A small diner on Broadway. Suzanne Vega writes down what she sees. |
+| **1987** | On the album it is her voice and nothing else. |
+| **Erlangen, Bavaria** | Karlheinz Brandenburg tests his new sound format on it. |
+| **K'Town · 6:45** | The bakery radio, a bit too quiet. Henry hears every crumb anyway. |
+| **Emmy's question** | Which voice would you test the world with? |
+
+### Auf Deutsch
+
+Suzanne Vegas „Tom's Diner“ ist nur eine Stimme ohne Band. Genau damit testete Karlheinz Brandenburg in Erlangen immer wieder das Format, aus dem das MP3 wurde, deshalb heißt sie „Mutter des MP3“. In K'Town läuft das Bäckerradio zu leise, Henry hört trotzdem jeden Krümel.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tom's Diner |
+| **Band** | Suzanne Vega |
+| **Album** | Solitude Standing |
+| **Released · Erschienen** | 1987 |
+| **In short · Kurz** | One voice, no band. And an engineer in Erlangen listening very closely. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Superstition
+
+**Stevie Wonder** · *1972 · Tamla · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A drum beat in an empty studio. A song that was meant for someone else.
+
+### The story · Die Geschichte
+
+1972, during the sessions for „Talking Book“. Jeff Beck sits down at the drum kit while nobody is looking and plays a beat. Stevie Wonder hears it and writes „Superstition“ on top of it, meant as a song for Beck. Motown hears the result and decides it is far too good to give away: Stevie's version comes out first, in autumn 1972, and goes to number one in America. Beck records his own a few months later.
+
+In K'Town someone drums on the bus shelter while waiting for the 6:52. Henry keeps time with one ear.
+
+**Emmy asks:** What did you promise away and then keep after all?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A drum beat in an empty studio. A song that was meant for someone else. |
+| **Studio · 1972** | Jeff Beck sits at the drum kit when nobody is around. |
+| **Stevie hears it** | and builds a whole song on top of that beat. |
+| **The promise** | The song is for Beck. Motown says: too good to give away. |
+| **K'Town · 6:45** | Someone drums on the bus shelter. Henry keeps time with one ear. |
+| **Emmy's question** | What did you promise away and then keep after all? |
+
+### Auf Deutsch
+
+Jeff Beck spielte 1972 einen Schlagzeug-Groove, Stevie Wonder schrieb darauf „Superstition“ für ihn. Motown fand das Lied zu gut zum Verschenken, Stevies Fassung kam zuerst und wurde eine Nummer eins. In K'Town trommelt jemand aufs Wartehäuschen, Henry hält mit einem Ohr den Takt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Superstition |
+| **Band** | Stevie Wonder |
+| **Album** | Talking Book |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | A drum beat in an empty studio. A song that was meant for someone else. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Stuck in the Middle with You
+
+**Stealers Wheel** · *1972 · A&M · US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A cheerful song from 1972. Twenty years later, a very dark film.
+
+### The story · Die Geschichte
+
+1972. Gerry Rafferty and Joe Egan put „Stuck in the Middle with You“ on the first Stealers Wheel album. It is bright and bouncy and climbs into the American top ten. Twenty years later Quentin Tarantino writes the song by name into the script of his first film, „Reservoir Dogs“, for its grimmest scene. Since 1992 a whole generation knows the tune from the cinema first.
+
+In K'Town two neighbours argue over a hedge at 6:45. Henry sits right in the middle and waits for whoever has the biscuits.
+
+**Emmy asks:** Which song did a film change for you forever?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A cheerful song from 1972. Twenty years later, a very dark film. |
+| **Scotland · 1972** | Gerry Rafferty and Joe Egan write it for their first album. |
+| **The hit** | A bouncy single. Top ten in America. |
+| **1992** | A young director writes the song straight into his script. |
+| **K'Town · 6:45** | Two neighbours argue over a hedge. Henry sits right in the middle. |
+| **Emmy's question** | Which song did a film change for you forever? |
+
+### Auf Deutsch
+
+Ein fröhlicher Hit von Stealers Wheel aus dem Jahr 1972, zwanzig Jahre später von Quentin Tarantino ins Drehbuch von „Reservoir Dogs“ geschrieben, seitdem klingt er nie wieder harmlos. In K'Town streiten zwei Nachbarn über eine Hecke, Henry sitzt genau dazwischen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Stuck in the Middle with You |
+| **Band** | Stealers Wheel |
+| **Album** | Stealers Wheel |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | A cheerful song from 1972. Twenty years later, a very dark film. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Seven Nation Army
+
+**The White Stripes** · *2003 · XL Recordings*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A soundcheck. A riff for James Bond.
+
+### The story · Die Geschichte
+
+Melbourne, January 2002. The White Stripes soundcheck at the Corner Hotel, and Jack White plays a short riff that sticks. He thinks of it as a possible James Bond theme and keeps it back. Since nobody is likely to ask, it opens their album „Elephant“ in 2003. The title had been a placeholder: as a child he called the Salvation Army the „Seven Nation Army“. A few years later he did write a Bond song after all.
+
+In K'Town the brass band tunes up outside the bakery. Henry sits in the front row and says nothing, as always.
+
+**Emmy asks:** What are you saving for a call that may never come?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A soundcheck. A riff for James Bond. |
+| **Melbourne · 2002** | Soundcheck at the Corner Hotel. Jack White plays a short riff. |
+| **Saved for later** | He keeps it for a possible Bond theme. |
+| **Nobody calls** | So it becomes a White Stripes song. |
+| **K'Town · 6:45** | The brass band tunes up at the bakery. Henry hums along. Silently. |
+| **Emmy's question** | What are you saving for a call that may never come? |
+
+### Auf Deutsch
+
+Jack White fand das Riff 2002 beim Soundcheck in Melbourne und hob es für einen James-Bond-Song auf. Weil keiner fragte, wurde es ein White-Stripes-Lied. Der Titel kommt daher, wie er als Kind „Salvation Army“ aussprach. In K'Town stimmt die Blaskapelle vor der Bäckerei, Henry sitzt in der ersten Reihe.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Seven Nation Army |
+| **Band** | The White Stripes |
+| **Album** | Elephant |
+| **Released · Erschienen** | 2003 |
+| **In short · Kurz** | A soundcheck. A riff for James Bond. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Respect
+
+**Aretha Franklin** · *1967 · Atlantic · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song that changed owners.
+
+### The story · Die Geschichte
+
+Otis Redding writes „Respect“ and puts it out in 1965. On 14 February 1967 Aretha Franklin records it in New York for Atlantic, with producer Jerry Wexler, musicians from Muscle Shoals and her sisters Carolyn and Erma on backing vocals. In June it is number one in America. That same month Otis plays the Monterey Pop Festival and introduces it as a song a girl took away from him. He sings it anyway.
+
+In K'Town Henry has moved onto the neighbour's garden cushion again. It is his cushion now. Nobody asks for it back.
+
+**Emmy asks:** Which cover beat the original for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song that changed owners. |
+| **1965** | Otis Redding writes it and records it first. |
+| **New York · 14 Feb 1967** | Aretha takes it into the studio with her sisters on backing vocals. |
+| **Summer 1967** | Her version goes to number one. |
+| **K'Town · 6:45** | Henry takes the neighbour's cushion. Nobody asks for it back. |
+| **Emmy's question** | Which cover beat the original for you? |
+
+### Auf Deutsch
+
+Otis Redding schrieb „Respect“ 1965, Aretha Franklin nahm es am Valentinstag 1967 mit ihren Schwestern auf und landete auf Platz eins. In Monterey sagte Otis, ein Mädchen habe ihm das Lied weggenommen. In K'Town gehört das Gartenkissen der Nachbarn jetzt Henry.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Respect |
+| **Band** | Aretha Franklin |
+| **Album** | I Never Loved a Man the Way I Love You |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | A song that changed owners. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mad World
+
+**Gary Jules** · *2002 · Enjoy Records · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A microphone in a hallway.
+
+### The story · Die Geschichte
+
+Los Angeles, 2000. Michael Andrews is scoring a low-budget film called „Donnie Darko“. He asks his childhood friend Gary Jules to sing „Mad World“, a Tears for Fears song they both grew up with, and records it slow, over piano, with a microphone set up in the hallway of his flat. The film comes out in 2001 and finds its audience late. At Christmas 2003 the single goes to number one in Britain, ahead of The Darkness, and stays there for three weeks.
+
+In K'Town the stairwell at the station echoes on a grey morning. Henry sits on the bottom step and listens.
+
+**Emmy asks:** What's the best thing you ever made at home?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A microphone in a hallway. |
+| **Los Angeles · 2000** | Michael Andrews scores a small film. |
+| **Old friends** | Gary Jules sings an old Tears for Fears song, slow. |
+| **The flat** | One microphone, piano, done. |
+| **K'Town · 6:45** | Stairwell echo, grey morning. Henry sits and listens. |
+| **Emmy's question** | What's the best thing you ever made at home? |
+
+### Auf Deutsch
+
+Für „Donnie Darko“ nahm Michael Andrews mit seinem Jugendfreund Gary Jules eine langsame Fassung von „Mad World“ im Flur seiner Wohnung auf. Weihnachten 2003 war sie in Großbritannien Nummer eins. In K'Town hallt das Treppenhaus am Bahnhof, Henry sitzt unten und hört zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mad World |
+| **Band** | Gary Jules |
+| **Album** | Donnie Darko (Original Soundtrack) |
+| **Released · Erschienen** | 2002 |
+| **In short · Kurz** | A microphone in a hallway. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Lola
+
+**The Kinks** · *1970 · Pye · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One word. One very long flight.
+
+### The story · Die Geschichte
+
+Spring 1970. The BBC has a firm rule against advertising, and the new Kinks single mentions a famous cola by name. Ray Davies is on tour in America. He interrupts the tour, flies across the Atlantic to a London studio, sings „cherry cola“ over the offending word and flies back. „Lola“ goes to number 2 in the UK.
+
+In K'Town someone has left a bottle of lemonade on the bench at platform 1. No label. Henry approves.
+
+**Emmy asks:** How far would you travel for one word?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One word. One very long flight. |
+| **BBC · 1970** | No brand names on the radio. The new Kinks single has one. |
+| **The problem** | A famous cola, mentioned by name. |
+| **The fix** | Ray Davies leaves the US tour and flies to London. |
+| **K'Town · 6:45** | A lemonade with no label on the bench. Henry approves. |
+| **Emmy's question** | How far would you travel for one word? |
+
+### Auf Deutsch
+
+Die BBC spielte „Lola“ 1970 nicht, weil darin eine echte Cola-Marke vorkam. Ray Davies unterbrach die US-Tour, flog nach London, sang „cherry cola“ und flog zurück. In K'Town steht eine Limo ohne Etikett auf der Bank, Henry ist einverstanden.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Lola |
+| **Band** | The Kinks |
+| **Album** | Lola Versus Powerman and the Moneygoround, Part One |
+| **Released · Erschienen** | 1970 |
+| **In short · Kurz** | One word. One very long flight. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Jolene
+
+**Dolly Parton** · *1973 · RCA Victor · US Country #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two different redheads, one song.
+
+### The story · Die Geschichte
+
+After a show, a little red-haired girl asks Dolly Parton for an autograph. Dolly asks her name. It's Jolene. Dolly likes it so much she keeps repeating it so she won't forget. The story of the song comes from somewhere else: early in her marriage, a red-haired bank clerk paid her husband Carl Dean so much attention that he loved going to the bank. In 1973 „Jolene“ comes out on RCA and goes to number one on the American country chart.
+
+In K'Town the girl at the bakery knows Henry's name by now. He insists on going there every single morning.
+
+**Emmy asks:** Which name stuck in your head?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two different redheads, one song. |
+| **After a show** | A little girl asks Dolly for an autograph. |
+| **Her name** | Jolene. Dolly repeats it all the way home. |
+| **Nashville** | The story: a bank clerk who liked Dolly's husband. |
+| **K'Town · 6:45** | The bakery girl knows Henry's name. He goes there every day. |
+| **Emmy's question** | Which name stuck in your head? |
+
+### Auf Deutsch
+
+Den Namen Jolene hatte Dolly Parton von einem kleinen Mädchen, das ein Autogramm wollte. Die Geschichte dazu lieferte eine Bankangestellte, die ihrem Mann schöne Augen machte. In K'Town kennt die Bäckereiverkäuferin Henrys Namen, er will jeden Morgen hin.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Jolene |
+| **Band** | Dolly Parton |
+| **Album** | Jolene |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | Two different redheads, one song. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I Will Survive
+
+**Gloria Gaynor** · *1978 · Polydor · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The song on the back. The one nobody was meant to play.
+
+### The story · Die Geschichte
+
+1978. Polydor releases a new Gloria Gaynor single. The A-side is a cover called „Substitute“; on the back sits a song by Freddie Perren and Dino Fekaris: „I Will Survive“. The club DJs turn the record over, play the back, and keep playing it. The label follows the dance floors, and in March 1979 the former B-side is number one in America and in Britain.
+
+In K'Town there is a box of old singles at the Saturday flea market. Henry sniffs the back of each one first.
+
+**Emmy asks:** Which B-side should have been the A-side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The song on the back. The one nobody was meant to play. |
+| **1978** | Gloria Gaynor records a single. The A-side is a cover. |
+| **The B-side** | „I Will Survive“ is just the filler on the back. |
+| **The clubs** | DJs turn the record over and keep it that way. |
+| **K'Town · 6:45** | A box of old singles at the flea market. Henry sniffs the back first. |
+| **Emmy's question** | Which B-side should have been the A-side? |
+
+### Auf Deutsch
+
+„I Will Survive“ war 1978 nur die B-Seite von Gloria Gaynors Single. Die DJs drehten die Platte um, im März 1979 stand das Lied in den USA und in Großbritannien auf Platz eins. In K'Town steht eine Kiste alter Singles auf dem Flohmarkt, Henry schnüffelt zuerst an der Rückseite.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I Will Survive |
+| **Band** | Gloria Gaynor |
+| **Album** | Love Tracks |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | The song on the back. The one nobody was meant to play. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I Will Always Love You
+
+**Dolly Parton** · *1974 · RCA Victor · US Country #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A goodbye song. And a very big no.
+
+### The story · Die Geschichte
+
+Nashville, 1973. Dolly Parton has decided to leave Porter Wagoner's television show, but he won't really listen. So she goes home, writes a song and sings it to him the next morning. It becomes a country number 1 in 1974. Soon Elvis wants to record it, but Colonel Tom Parker insists on half the publishing. Parton says no, and keeps her song. In 1992 Whitney Houston records it for „The Bodyguard“.
+
+In K'Town someone on our street moves away today. Henry sits beside the boxes and keeps them company.
+
+**Emmy asks:** What would you never sign away?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A goodbye song. And a very big no. |
+| **Nashville · 1973** | Dolly Parton wants to leave Porter Wagoner's TV show. |
+| **Instead of a speech** | she writes him a song and sings it to him. |
+| **Then Elvis calls** | His manager wants half the publishing. She says no. |
+| **K'Town · 6:45** | Someone moves away today. Henry sits by the boxes. |
+| **Emmy's question** | What would you never sign away? |
+
+### Auf Deutsch
+
+Dolly Parton schrieb „I Will Always Love You“ als Abschied von ihrem Mentor Porter Wagoner. Als Elvis es aufnehmen wollte, verlangte sein Manager die Hälfte der Verlagsrechte, sie lehnte ab. 1992 sang es Whitney Houston. In K'Town zieht heute jemand weg, Henry sitzt bei den Kisten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I Will Always Love You |
+| **Band** | Dolly Parton |
+| **Album** | Jolene |
+| **Released · Erschienen** | 1974 |
+| **In short · Kurz** | A goodbye song. And a very big no. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hound Dog
+
+**Big Mama Thornton** · *1953 · Peacock · US R&B #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Everyone knows the cover. Fewer know who sang it first.
+
+### The story · Die Geschichte
+
+Los Angeles, 1952. Bandleader Johnny Otis introduces two young songwriters, Jerry Leiber and Mike Stoller, to Willie Mae „Big Mama“ Thornton. They write „Hound Dog“ for her, and on 13 August 1952 she records it. Peacock Records puts it out in early 1953, and it sits at number one on the R&B chart for seven weeks. Three years later Elvis Presley records his version, and for most of the world that is the one they know.
+
+In K'Town a dog barks across the allotments at 6:45. Henry does not answer. He never does.
+
+**Emmy asks:** Which famous song do you know only from the cover?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Everyone knows the cover. Fewer know who sang it first. |
+| **Los Angeles · 1952** | Leiber and Stoller meet Big Mama Thornton. |
+| **13 August 1952** | She records the song they wrote for her. |
+| **1953** | Number one on the R&B chart. Seven weeks at the top. |
+| **K'Town · 6:45** | A dog barks across the allotments. Henry does not answer. He never does. |
+| **Emmy's question** | Which famous song do you know only from the cover? |
+
+### Auf Deutsch
+
+Vor Elvis sang Big Mama Thornton „Hound Dog“. Leiber und Stoller schrieben es für sie, 1953 stand es sieben Wochen auf Platz eins der R&B-Charts. In K'Town bellt ein Hund über die Schrebergärten, Henry antwortet nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hound Dog |
+| **Band** | Big Mama Thornton |
+| **Released · Erschienen** | 1953 |
+| **In short · Kurz** | Everyone knows the cover. Fewer know who sang it first. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Don't You (Forget About Me)
+
+**Simple Minds** · *1985 · A&M · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A film song nobody wanted.
+
+### The story · Die Geschichte
+
+1984. Producer Keith Forsey and Steve Schiff write a song for John Hughes' film „The Breakfast Club“. Forsey offers it to Bryan Ferry, who is busy with his own album. Then to Simple Minds, who decline: they only record their own material. Eventually they change their minds. In May 1985 „Don't You (Forget About Me)“ reaches number 1 on the Billboard Hot 100.
+
+In K'Town the school has Saturday detention. Henry waits by the gate until everyone comes out.
+
+**Emmy asks:** What did you say no to that turned out well in the end?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A film song nobody wanted. |
+| **Los Angeles · 1984** | Two songwriters write a song for „The Breakfast Club“. |
+| **First offer** | Bryan Ferry is busy with his own album. |
+| **Second offer** | Simple Minds say no. They only play their own songs. |
+| **K'Town · 6:45** | Saturday detention in the school. Henry waits by the gate. |
+| **Emmy's question** | What did you say no to that turned out well? |
+
+### Auf Deutsch
+
+Der Song wurde für „The Breakfast Club“ geschrieben. Bryan Ferry hatte keine Zeit, Simple Minds lehnten erst ab, weil sie nur eigene Lieder spielten. Dann nahmen sie ihn doch auf, und er wurde Nummer 1 in den USA. In K'Town wartet Henry am Schultor, bis alle rauskommen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Don't You (Forget About Me) |
+| **Band** | Simple Minds |
+| **Album** | The Breakfast Club (Original Motion Picture Soundtrack) |
+| **Released · Erschienen** | 1985 |
+| **In short · Kurz** | A film song nobody wanted. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ 99 Luftballons
+
+**Nena** · *1983 · CBS · DE #1, US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A handful of balloons over West Berlin.
+
+### The story · Die Geschichte
+
+West Berlin, June 1982. The Rolling Stones play the Waldbühne, and balloons are released into the sky. Carlo Karges, guitarist with Nena, watches them float off and wonders what would happen if they drifted across the Wall and someone took them for something else. With keyboard player Uwe Fahrenkrog-Petersen he turns it into „99 Luftballons“. It tops the German chart in 1983, and in 1984 the German version climbs to number two in America. It remains the band's only big American hit.
+
+In K'Town a lost balloon hangs in the hedge by the bus stop. Henry looks at it and keeps his distance.
+
+**Emmy asks:** Which song did you love without understanding a word?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A handful of balloons over West Berlin. |
+| **Waldbühne · 1982** | The Rolling Stones play. Balloons are let go. |
+| **In the crowd** | Guitarist Carlo Karges watches them drift east. |
+| **The thought** | What if someone over there took them for a threat? |
+| **K'Town · 6:45** | A lost balloon in the hedge. Henry keeps his distance. |
+| **Emmy's question** | Which song did you love without understanding a word? |
+
+### Auf Deutsch
+
+Bei einem Stones-Konzert in der Waldbühne 1982 stiegen Luftballons auf, Carlo Karges fragte sich, was passiert, wenn sie über die Mauer treiben. Daraus wurde „99 Luftballons“, auf Deutsch gesungen Platz zwei in Amerika. In K'Town hängt ein Ballon in der Hecke, Henry hält Abstand.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | 99 Luftballons |
+| **Band** | Nena |
+| **Album** | Nena |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A handful of balloons over West Berlin. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Unchained Melody
 
 **The Righteous Brothers** · *1965 · Philles Records · US #4*
