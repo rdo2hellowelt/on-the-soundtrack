@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [In the Air Tonight · Phil Collins](in-the-air-tonight-phil-collins.md) · [📖 Contents · Inhalt](../README.md) · [Yesterday · The Beatles](yesterday-the-beatles.md) →
+**Read on · Weiterlesen:** ← [In the Air Tonight · Phil Collins](in-the-air-tonight-phil-collins.md) · [📖 Contents · Inhalt](../README.md) · [Gangsta's Paradise · Coolio](gangsta-s-paradise-coolio.md) →

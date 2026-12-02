@@ -30,6 +30,7 @@
 
 ## G
 
+- **[Gangsta's Paradise](stories/gangsta-s-paradise-coolio.md)** · Coolio · *Emmy's 6:45*
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
 - **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 
@@ -65,6 +66,7 @@
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
+- **[Moon River](stories/moon-river-henry-mancini.md)** · Henry Mancini · *Emmy's 6:45*
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
 - **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
 - **[Mrs. Robinson](stories/mrs-robinson-the-lemonheads.md)** · The Lemonheads · *Emmy's 6:45*
@@ -77,6 +79,7 @@
 ## R
 
 - **[Rapper's Delight](stories/rapper-s-delight-the-sugarhill-gang.md)** · The Sugarhill Gang · *Emmy's 6:45*
+- **[Red Red Wine](stories/red-red-wine-ub40.md)** · UB40 · *Emmy's 6:45*
 - **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
@@ -90,11 +93,13 @@
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
+- **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
 
 ## T
 
 - **[Tainted Love](stories/tainted-love-soft-cell.md)** · Soft Cell · *Emmy's 6:45*
 - **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
+- **[Take On Me](stories/take-on-me-a-ha.md)** · a-ha · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*

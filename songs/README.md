@@ -7,6 +7,7 @@
 
 | Artist | Songs |
 | :-- | :-- |
+| **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
@@ -15,15 +16,18 @@
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
+| **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
+| **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
+| **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) |
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
@@ -53,6 +57,7 @@
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
+| **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |

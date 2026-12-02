@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Ring of Fire · Johnny Cash](ring-of-fire-johnny-cash.md) · [📖 Contents · Inhalt](../README.md) · [Popcorn · Hot Butter](popcorn-hot-butter.md) →
+**Read on · Weiterlesen:** ← [Red Red Wine · UB40](red-red-wine-ub40.md) · [📖 Contents · Inhalt](../README.md) · [Popcorn · Hot Butter](popcorn-hot-butter.md) →

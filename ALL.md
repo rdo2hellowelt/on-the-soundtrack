@@ -190,6 +190,100 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Take On Me
+
+**a-ha** · *1985 · Warner Bros. · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two flops in Britain. Then a pencil.
+
+### The story · Die Geschichte
+
+Norway, 1984. a-ha put out „Take On Me“. In Britain it goes nowhere. They record it again with the producer Alan Tarney, and in Britain it goes nowhere again. Then the director Steve Barron makes a video that mixes live film with pencil-sketch animation, a technique called rotoscoping. On 19 October 1985 the song is number one in America, and the third British release climbs to number two.
+
+In K'Town the bakery has run out twice this week. Third try today. Henry gets the end of the last pretzel.
+
+**Emmy asks:** What did you try a third time?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two flops in Britain. Then a pencil. |
+| **Norway · 1984** | Three Norwegians release their first single. |
+| **Britain** | It flops. A new recording flops again. |
+| **Steve Barron** | shoots a video half filmed, half drawn in pencil. |
+| **K'Town · 6:45** | Third try at the bakery queue. Henry gets the last pretzel end. |
+| **Emmy's question** | What did you try a third time? |
+
+### Auf Deutsch
+
+„Take On Me“ floppte 1984 in Großbritannien, die Neuaufnahme gleich noch einmal. Erst mit Steve Barrons Video, halb gefilmt, halb mit Bleistift gezeichnet, wurde es im Oktober 1985 Nummer eins in den USA. In K'Town klappt es beim Bäcker im dritten Anlauf, Henry bekommt das letzte Brezelende.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Take On Me |
+| **Band** | a-ha |
+| **Album** | Hunting High and Low |
+| **Released · Erschienen** | 1985 |
+| **In short · Kurz** | Two flops in Britain. Then a pencil. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sweet Dreams (Are Made of This)
+
+**Eurythmics** · *1983 · RCA · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A loan from the bank. A loft in London.
+
+### The story · Die Geschichte
+
+London, early eighties. Dave Stewart and Annie Lennox walk into a bank and come out with a loan of £5,000. It buys an eight-track tape machine, which goes up into a loft in Chalk Farm. Annie is feeling low after years of poor results; Dave keeps a drum machine going, she joins in on the synth, and „Sweet Dreams“ starts there, under the roof. In 1983 it reaches number two in Britain and number one in America.
+
+In K'Town someone has turned the box room over the garage into a studio. One extension lead, one kettle. Henry guards the lead.
+
+**Emmy asks:** What did you build on a borrowed shoestring?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A loan from the bank. A loft in London. |
+| **London · early 80s** | Dave Stewart and Annie Lennox borrow £5,000 from the bank. |
+| **Chalk Farm** | An eight-track tape machine in a loft under the roof. |
+| **Annie feels low** | Then a drum machine starts, and she sits down at the synth. |
+| **K'Town · 6:45** | A box room over the garage. Henry guards the extension lead. |
+| **Emmy's question** | What did you build on a borrowed shoestring? |
+
+### Auf Deutsch
+
+Mit 5.000 Pfund Bankkredit stellten Dave Stewart und Annie Lennox eine Achtspur-Bandmaschine auf einen Dachboden in Chalk Farm, London. Dort entstand „Sweet Dreams“, 1983 Nummer eins in den USA. In K'Town wird die Kammer über der Garage zum Studio, Henry bewacht das Verlängerungskabel.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sweet Dreams (Are Made of This) |
+| **Band** | Eurythmics |
+| **Album** | Sweet Dreams (Are Made of This) |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A loan from the bank. A loft in London. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Rock Around the Clock
 
 **Bill Haley & His Comets** · *1954 · Decca · US #1*
@@ -278,6 +372,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | Ring of Fire: The Best of Johnny Cash |
 | **Released · Erschienen** | 1963 |
 | **In short · Kurz** | First it was her sister's song. Then he had a dream. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Red Red Wine
+
+**UB40** · *1983 · DEP International · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A reggae song. Or so they thought.
+
+### The story · Die Geschichte
+
+Birmingham, 1983. UB40 make an album of the songs they grew up with, and one of them is „Red Red Wine“, which they know from Tony Tribe's 1969 reggae record. The writing credit reads „N. Diamond“; the band guess at a Jamaican artist of that name. It is Neil Diamond, who wrote and first recorded it in 1967. UB40's version reaches number one in Britain in 1983, and five years later, after a radio station in Phoenix starts playing it, number one in America.
+
+In K'Town a single turns up at the flea market for one euro. Nobody can read the name on the label. Henry sniffs the sleeve.
+
+**Emmy asks:** Which song did you know from the wrong side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A reggae song. Or so they thought. |
+| **Birmingham · 1983** | UB40 cover a song they know from Tony Tribe's 1969 record. |
+| **The label says** | „N. Diamond“. They picture a Jamaican artist. |
+| **It is** | Neil Diamond, who wrote it in 1967. |
+| **K'Town · 6:45** | A record from the flea market. Henry sniffs the sleeve. |
+| **Emmy's question** | Which song did you know from the wrong side? |
+
+### Auf Deutsch
+
+UB40 kannten „Red Red Wine“ nur aus Tony Tribes Reggae-Fassung von 1969 und hielten „N. Diamond“ für einen jamaikanischen Künstler. Es war Neil Diamond. Ihre Version wurde 1983 Nummer eins in Großbritannien und 1988 in den USA. In K'Town schnuppert Henry auf dem Flohmarkt an einer Plattenhülle.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Red Red Wine |
+| **Band** | UB40 |
+| **Album** | Labour of Love |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A reggae song. Or so they thought. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 
@@ -377,6 +518,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Moon River
+
+**Henry Mancini** · *1961 · RCA Victor · US #11*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song made to measure. Nearly cut anyway.
+
+### The story · Die Geschichte
+
+Hollywood, 1961. Henry Mancini has to write a song that Audrey Hepburn will sing herself in „Breakfast at Tiffany's“, and he keeps the limits of her voice in mind, so the tune stays where she can reach it. When the film runs long, someone at Paramount wants the song taken out. Hepburn refuses, the song stays, and it wins the Academy Award for Best Original Song. Mancini's own single on RCA Victor reaches number 11 in America; her recording only comes out on a record in 1993, after her death.
+
+In K'Town someone hums at the kitchen window, a little off, entirely sure. Henry waits for the second verse.
+
+**Emmy asks:** What would you refuse to cut?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song made to measure. Nearly cut anyway. |
+| **Hollywood · 1961** | Henry Mancini writes a tune for Audrey Hepburn's own voice. |
+| **Not a big voice** | So the melody stays where she can reach it. |
+| **The studio** | wants it out of the film. Hepburn refuses. |
+| **K'Town · 6:45** | Someone hums at the kitchen window. Henry waits for the second verse. |
+| **Emmy's question** | What would you refuse to cut? |
+
+### Auf Deutsch
+
+Henry Mancini schrieb „Moon River“ passend zu Audrey Hepburns kleiner Stimme. Das Studio wollte das Lied aus „Frühstück bei Tiffany“ streichen, Hepburn weigerte sich, und es gewann den Oscar. In K'Town summt jemand am Küchenfenster, Henry wartet auf die zweite Strophe.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Moon River |
+| **Band** | Henry Mancini |
+| **Album** | Breakfast at Tiffany's: Music from the Motion Picture |
+| **Released · Erschienen** | 1961 |
+| **In short · Kurz** | A song made to measure. Nearly cut anyway. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ In the Air Tonight
 
 **Phil Collins** · *1981 · Virgin · UK #2*
@@ -466,6 +654,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | To the Extreme |
 | **Released · Erschienen** | 1990 |
 | **In short · Kurz** | The wrong side of the record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Gangsta's Paradise
+
+**Coolio** · *1995 · MCA · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Stevie Wonder said no. Then he said yes.
+
+### The story · Die Geschichte
+
+Summer 1995. Coolio builds a song on Stevie Wonder's „Pastime Paradise“ from 1976, with L.V. singing the hook. Wonder turns the first version down because of the swearing. Coolio rewrites it without a single curse, Wonder hears it and agrees. It goes out on the soundtrack to „Dangerous Minds“ and reaches number one in America and in Britain.
+
+In K'Town someone rewrites a message to the neighbours three times before sending it. The third one is polite. Henry approves by lying on the doormat.
+
+**Emmy asks:** What got better when you rewrote it?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Stevie Wonder said no. Then he said yes. |
+| **1995** | Coolio builds a song on Stevie Wonder's „Pastime Paradise“. |
+| **Stevie Wonder** | won't clear it. Too much swearing. |
+| **Coolio rewrites** | every line clean. Wonder approves. |
+| **K'Town · 6:45** | A text gets rewritten three times before it's sent. Henry approves. |
+| **Emmy's question** | What got better when you rewrote it? |
+
+### Auf Deutsch
+
+Stevie Wonder gab sein „Pastime Paradise“ erst frei, als Coolio alle Flüche aus „Gangsta's Paradise“ gestrichen hatte. Der Song lief im Film „Dangerous Minds“ und wurde 1995 Nummer eins in den USA und Großbritannien. In K'Town wird eine Nachricht an die Nachbarn dreimal umgeschrieben, Henry ist einverstanden.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Gangsta's Paradise |
+| **Band** | Coolio |
+| **Album** | Dangerous Minds (Soundtrack) |
+| **Released · Erschienen** | 1995 |
+| **In short · Kurz** | Stevie Wonder said no. Then he said yes. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

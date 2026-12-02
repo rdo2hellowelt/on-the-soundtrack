@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Teenage Kicks · The Undertones](teenage-kicks-the-undertones.md) · [📖 Contents · Inhalt](../README.md) · [Ring of Fire · Johnny Cash](ring-of-fire-johnny-cash.md) →
+**Read on · Weiterlesen:** ← [Sweet Dreams (Are Made of This) · Eurythmics](sweet-dreams-are-made-of-this-eurythmics.md) · [📖 Contents · Inhalt](../README.md) · [Ring of Fire · Johnny Cash](ring-of-fire-johnny-cash.md) →

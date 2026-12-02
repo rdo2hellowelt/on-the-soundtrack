@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [The Lion Sleeps Tonight · The Tokens](the-lion-sleeps-tonight-the-tokens.md) · [📖 Contents · Inhalt](../README.md) · [Rock Around the Clock · Bill Haley & His Comets](rock-around-the-clock-bill-haley-his-comets.md) →
+**Read on · Weiterlesen:** ← [The Lion Sleeps Tonight · The Tokens](the-lion-sleeps-tonight-the-tokens.md) · [📖 Contents · Inhalt](../README.md) · [Take On Me · a-ha](take-on-me-a-ha.md) →

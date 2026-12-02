@@ -29,12 +29,17 @@
 - [Tubular Bells · Mike Oldfield](stories/tubular-bells-mike-oldfield.md) · *1973 · Virgin Records · US #7*
 - [The Lion Sleeps Tonight · The Tokens](stories/the-lion-sleeps-tonight-the-tokens.md) · *1961 · RCA Victor · US #1*
 - [Teenage Kicks · The Undertones](stories/teenage-kicks-the-undertones.md) · *1978 · Good Vibrations · UK #31*
+- [Take On Me · a-ha](stories/take-on-me-a-ha.md) · *1985 · Warner Bros. · US #1*
+- [Sweet Dreams (Are Made of This) · Eurythmics](stories/sweet-dreams-are-made-of-this-eurythmics.md) · *1983 · RCA · US #1*
 - [Rock Around the Clock · Bill Haley & His Comets](stories/rock-around-the-clock-bill-haley-his-comets.md) · *1954 · Decca · US #1*
 - [Ring of Fire · Johnny Cash](stories/ring-of-fire-johnny-cash.md) · *1963 · Columbia · US Country #1*
+- [Red Red Wine · UB40](stories/red-red-wine-ub40.md) · *1983 · DEP International · UK #1*
 - [Rapper's Delight · The Sugarhill Gang](stories/rapper-s-delight-the-sugarhill-gang.md) · *1979 · Sugar Hill Records · US #36*
 - [Popcorn · Hot Butter](stories/popcorn-hot-butter.md) · *1972 · Musicor · US #9*
+- [Moon River · Henry Mancini](stories/moon-river-henry-mancini.md) · *1961 · RCA Victor · US #11*
 - [In the Air Tonight · Phil Collins](stories/in-the-air-tonight-phil-collins.md) · *1981 · Virgin · UK #2*
 - [Ice Ice Baby · Vanilla Ice](stories/ice-ice-baby-vanilla-ice.md) · *1990 · SBK · US #1*
+- [Gangsta's Paradise · Coolio](stories/gangsta-s-paradise-coolio.md) · *1995 · MCA · US #1*
 - [Yesterday · The Beatles](stories/yesterday-the-beatles.md) · *1965 · Parlophone · US #1*
 - [What a Wonderful World · Louis Armstrong](stories/what-a-wonderful-world-louis-armstrong.md) · *1967 · ABC Records · UK #1*
 - [Tom's Diner · Suzanne Vega](stories/tom-s-diner-suzanne-vega.md) · *1987 · A&M*
