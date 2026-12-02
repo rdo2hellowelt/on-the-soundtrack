@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Lion Sleeps Tonight · The Tokens](the-lion-sleeps-tonight-the-tokens.md) →
+**Read on · Weiterlesen:** ← [Wuthering Heights · Kate Bush](wuthering-heights-kate-bush.md) · [📖 Contents · Inhalt](../README.md) · [The Lion Sleeps Tonight · The Tokens](the-lion-sleeps-tonight-the-tokens.md) →

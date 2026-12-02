@@ -6,11 +6,16 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Wednesday 2 December 2026 | **[Wuthering Heights](../stories/wuthering-heights-kate-bush.md)** | Kate Bush | One night in March. A full moon in the window. |
 | Wednesday 2 December 2026 | **[Tubular Bells](../stories/tubular-bells-mike-oldfield.md)** | Mike Oldfield | Record number one of a brand-new label. |
 | Wednesday 2 December 2026 | **[The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md)** | The Tokens | The song is older than it sounds. |
 | Wednesday 2 December 2026 | **[Teenage Kicks](../stories/teenage-kicks-the-undertones.md)** | The Undertones | One DJ. One favourite record. |
+| Wednesday 2 December 2026 | **[Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md)** | Bill Haley & His Comets | A forgotten B-side in a boy's record pile. |
 | Wednesday 2 December 2026 | **[Ring of Fire](../stories/ring-of-fire-johnny-cash.md)** | Johnny Cash | First it was her sister's song. Then he had a dream. |
 | Wednesday 2 December 2026 | **[Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md)** | The Sugarhill Gang | A man goes dancing and hears his own bassline. |
+| Wednesday 2 December 2026 | **[Popcorn](../stories/popcorn-hot-butter.md)** | Hot Butter | A little tune that kept popping up. |
+| Wednesday 2 December 2026 | **[In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md)** | Phil Collins | A microphone nobody meant to record. |
+| Wednesday 2 December 2026 | **[Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md)** | Vanilla Ice | The wrong side of the record. |
 | Tuesday 1 December 2026 | **[Yesterday](../stories/yesterday-the-beatles.md)** | The Beatles | He woke up with a finished tune. |
 | Tuesday 1 December 2026 | **[What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md)** | Louis Armstrong | The boss hated it. Britain didn't. |
 | Tuesday 1 December 2026 | **[Tom's Diner](../stories/tom-s-diner-suzanne-vega.md)** | Suzanne Vega | One voice, no band. And an engineer in Erlangen listening very closely. |

@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Rapper's Delight · The Sugarhill Gang](rapper-s-delight-the-sugarhill-gang.md) · [📖 Contents · Inhalt](../README.md) · [What a Wonderful World · Louis Armstrong](what-a-wonderful-world-louis-armstrong.md) →
+**Read on · Weiterlesen:** ← [Ice Ice Baby · Vanilla Ice](ice-ice-baby-vanilla-ice.md) · [📖 Contents · Inhalt](../README.md) · [What a Wonderful World · Louis Armstrong](what-a-wonderful-world-louis-armstrong.md) →

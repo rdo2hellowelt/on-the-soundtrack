@@ -2,6 +2,53 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Wuthering Heights
+
+**Kate Bush** · *1978 · EMI · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One night in March. A full moon in the window.
+
+### The story · Die Geschichte
+
+London, 5 March 1977. Kate Bush is eighteen and sits at the piano late at night, a full moon outside the open curtains. Years earlier she had caught the end of a BBC adaptation of Emily Brontë's novel, and it never left her. In a few hours the song is done. In March 1978 it goes to number one in Britain for four weeks, the first UK number one by a woman with a song she wrote entirely on her own.
+
+In K'Town the moon still hangs over the allotments at quarter to seven. Henry stares back at it.
+
+**Emmy asks:** What did you finish in one single night?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One night in March. A full moon in the window. |
+| **London · 1977** | Kate Bush is eighteen and sits at the piano. |
+| **As a child** | she caught the end of a BBC adaptation. |
+| **A few hours** | Every time she looks up, she looks at the moon. |
+| **K'Town · 6:45** | The moon still hangs over the allotments. Henry stares back at it. |
+| **Emmy's question** | What did you finish in one single night? |
+
+### Auf Deutsch
+
+Mit achtzehn schrieb Kate Bush „Wuthering Heights“ in einer Vollmondnacht in wenigen Stunden. 1978 war es Nummer eins in Großbritannien, als erstes komplett selbst geschriebenes Lied einer Frau. In K'Town hängt der Mond noch über den Schrebergärten, Henry starrt zurück.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Wuthering Heights |
+| **Band** | Kate Bush |
+| **Album** | The Kick Inside |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | One night in March. A full moon in the window. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Tubular Bells
 
 **Mike Oldfield** · *1973 · Virgin Records · US #7*
@@ -143,6 +190,52 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Rock Around the Clock
+
+**Bill Haley & His Comets** · *1954 · Decca · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A forgotten B-side in a boy's record pile.
+
+### The story · Die Geschichte
+
+New York, 12 April 1954. Bill Haley & His Comets record „Rock Around the Clock“, and Decca releases it as the B-side of „Thirteen Women (And Only One Man in Town)“. In Hollywood, Glenn Ford's young son Peter has a copy, and the song ends up over the opening titles of „Blackboard Jungle“, the 1955 school drama starring his father. In 1955 the forgotten flip side goes to number one in America.
+
+In K'Town the neighbour's boy carries his old crates to the kerb. Henry sits on the box marked „old“ and refuses to move.
+
+**Emmy asks:** Which record of yours deserves a second chance?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A forgotten B-side in a boy's record pile. |
+| **New York · 12 April 1954** | Bill Haley's band records a new song. |
+| **The flip side** | Decca puts it behind „Thirteen Women“. |
+| **Hollywood** | Glenn Ford's son Peter owns a copy. |
+| **K'Town · 6:45** | The neighbour's boy clears out his crates. Henry guards the box marked „old“. |
+| **Emmy's question** | Which record of yours deserves a second chance? |
+
+### Auf Deutsch
+
+„Rock Around the Clock“ war 1954 nur eine B-Seite. Ein Jahr später lief es im Vorspann von „Blackboard Jungle“, aus der Plattensammlung von Glenn Fords Sohn, und wurde Nummer eins. In K'Town räumt der Nachbarsjunge seine Kisten aus, Henry bewacht die mit „alt“.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rock Around the Clock |
+| **Band** | Bill Haley & His Comets |
+| **Released · Erschienen** | 1954 |
+| **In short · Kurz** | A forgotten B-side in a boy's record pile. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Ring of Fire
 
 **Johnny Cash** · *1963 · Columbia · US Country #1*
@@ -232,6 +325,147 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | Sugarhill Gang |
 | **Released · Erschienen** | 1979 |
 | **In short · Kurz** | A man goes dancing and hears his own bassline. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Popcorn
+
+**Hot Butter** · *1972 · Musicor · US #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A little tune that kept popping up.
+
+### The story · Die Geschichte
+
+New York, 1969. Gershon Kingsley, one of the early Moog pioneers, writes and records a bouncy little instrumental called „Popcorn“. In 1972 keyboard player Stan Free records it again with a group named Hot Butter. It climbs to number nine in America and becomes a hit across Europe. It is the only time Hot Butter ever reach the US charts.
+
+In K'Town the kettle clicks and the toaster pops. Henry jumps every single time, as if it were the first.
+
+**Emmy asks:** Which tune pops into your head every morning?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A little tune that kept popping up. |
+| **New York · 1969** | Gershon Kingsley writes it for a Moog synthesizer. |
+| **1972** | Stan Free records it again with a band called Hot Butter. |
+| **The charts** | Top ten in America, a hit all over Europe. |
+| **K'Town · 6:45** | The kettle clicks, the toaster pops. Henry jumps every time. |
+| **Emmy's question** | Which tune pops into your head every morning? |
+
+### Auf Deutsch
+
+Gershon Kingsley schrieb „Popcorn“ 1969 für den Moog-Synthesizer. 1972 nahm Stan Free es mit Hot Butter neu auf, Top Ten in den USA, ein Hit in ganz Europa, und ihr einziger. In K'Town springt der Toaster, und Henry springt jedes Mal mit.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Popcorn |
+| **Band** | Hot Butter |
+| **Album** | Popcorn |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | A little tune that kept popping up. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ In the Air Tonight
+
+**Phil Collins** · *1981 · Virgin · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A microphone nobody meant to record.
+
+### The story · Die Geschichte
+
+Townhouse Studios, London, 1979. Peter Gabriel is making his third album, Phil Collins is on drums, Hugh Padgham is engineering, Steve Lillywhite produces. In the stone-walled live room a talkback microphone, there only so people can speak to the control room, is heavily compressed and switched off between hits. The drums come out enormous, then stop dead. Gabriel builds „Intruder“ around it. Two years later Collins opens his first solo single with the same trick, and it goes to number two in Britain.
+
+In K'Town someone drops a crate of empties in the stairwell. Boom, then silence. Henry blinks.
+
+**Emmy asks:** What mistake did you decide to keep?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A microphone nobody meant to record. |
+| **London · 1979** | Peter Gabriel records his album. Phil Collins plays drums. |
+| **The stone room** | A talkback mic, squashed hard, cut off after every hit. |
+| **Huge, then nothing** | Engineer Hugh Padgham hears it and keeps it. |
+| **K'Town · 6:45** | Someone drops a crate in the stairwell. It booms, then silence. Henry blinks. |
+| **Emmy's question** | What mistake did you decide to keep? |
+
+### Auf Deutsch
+
+Ein Mikrofon, das nur zum Sprechen da war, erfand 1979 bei Peter Gabriel den großen Achtziger-Schlagzeugklang. Phil Collins nahm ihn mit für „In the Air Tonight“. In K'Town knallt eine Getränkekiste im Treppenhaus, dann Stille, Henry blinzelt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | In the Air Tonight |
+| **Band** | Phil Collins |
+| **Album** | Face Value |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | A microphone nobody meant to record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Ice Ice Baby
+
+**Vanilla Ice** · *1990 · SBK · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The wrong side of the record.
+
+### The story · Die Geschichte
+
+1990. Vanilla Ice's single leads with a cover of „Play That Funky Music“. „Ice Ice Baby“ is the B-side. A DJ turns the record over, plays the other song instead. On 3 November 1990 it reaches number one on the Billboard Hot 100, the first rap single ever to do so. The bassline is lifted from „Under Pressure“, and Queen and David Bowie get their songwriting credit only after the hit.
+
+In K'Town Henry inspects the post at the door. He always sniffs the back of every envelope before the front.
+
+**Emmy asks:** What turned out better on the other side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The wrong side of the record. |
+| **1990** | The A-side is a cover of „Play That Funky Music“. |
+| **The B-side** | A DJ flips the single and plays the other song. |
+| **3 November 1990** | The first rap single at number one in America. |
+| **K'Town · 6:45** | Henry sniffs the back of every letter before the front. |
+| **Emmy's question** | What turned out better on the other side? |
+
+### Auf Deutsch
+
+„Ice Ice Baby“ war nur die B-Seite. Ein DJ drehte die Platte um, und 1990 wurde es die erste Rap-Single auf Platz eins in den USA. Die Basslinie stammt aus „Under Pressure“, Queen und Bowie wurden später als Autoren genannt. Henry beschnuppert Briefe immer zuerst von hinten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Ice Ice Baby |
+| **Band** | Vanilla Ice |
+| **Album** | To the Extreme |
+| **Released · Erschienen** | 1990 |
+| **In short · Kurz** | The wrong side of the record. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

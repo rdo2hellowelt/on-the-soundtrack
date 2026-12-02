@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Teenage Kicks · The Undertones](teenage-kicks-the-undertones.md) · [📖 Contents · Inhalt](../README.md) · [Rapper's Delight · The Sugarhill Gang](rapper-s-delight-the-sugarhill-gang.md) →
+**Read on · Weiterlesen:** ← [Rock Around the Clock · Bill Haley & His Comets](rock-around-the-clock-bill-haley-his-comets.md) · [📖 Contents · Inhalt](../README.md) · [Rapper's Delight · The Sugarhill Gang](rapper-s-delight-the-sugarhill-gang.md) →
