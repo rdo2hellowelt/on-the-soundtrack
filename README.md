@@ -92,6 +92,16 @@
 
 [A–Z](A-Z.md) · [By artist](songs/README.md) · [By week](weekly/README.md) · [Long reads with Medium links](features/README.md)
 
+## ⚙️ How it works · So funktioniert's
+
+1. **Pick.** Every morning a run picks five real songs with a true, surprising story behind them.
+2. **Check.** Every fact needs at least two sources that were actually opened. They are linked under each story. One story fewer beats one wrong story.
+3. **Write.** English first, German after it. The song story, then a short moment from K'Town with Sir Henry. No lyrics.
+4. **Gate.** Before anything goes online, a check blocks addresses, phone numbers, emails and private names.
+5. **Build.** A script turns the `stories/` folder into this page, the lists and the [website](https://rdo2hellowelt.github.io/on-the-soundtrack/). New stories wait in the pool *Fishin' a song* until Emmy plays the song at 6:45.
+
+*DE:* Jeden Morgen wählt ein Lauf fünf echte Lieder mit wahrer Geschichte. Jede Angabe braucht zwei geöffnete Quellen, verlinkt unter der Geschichte. Eine Prüfung sperrt Adressen, Telefonnummern, Mails und private Namen. Ein Skript baut aus `stories/` diese Seite, die Verzeichnisse und die Website. Neue Geschichten warten im Pool, bis Emmy das Lied um 6:45 spielt.
+
 ## 👥 Who · Wer
 
 - **Emmy** presents Emmy's 6:45 · The Record Is Round, British, dry, the voice of the house.
