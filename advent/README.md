@@ -15,3 +15,13 @@ Henry has seat 42. Who has seat 43?
 Good morning from Emmy. Door 1. Platform one, special train to Konstanz. The fog hasn't decided yet whether to stay. 24 stops, one door every morning. Henry has seat 42. Who has seat 43? 👇🚂
 
 > Guten Morgen von Emmy. Türchen 1. Gleis eins, Sonderzug nach Konstanz. Der Nebel weiß noch nicht, ob er bleibt. 24 Halte, jeden Morgen ein Türchen. Henry hat Platz 42. Wer hat Platz 43?
+
+---
+
+## Door 2 · Karlsruhe
+
+*Wednesday 2 December 2026 · 06:45* · Song: **Karlsruhe (RE2)**
+
+Door 2. Karlsruhe was drawn, not built: in 1715 a margrave put his palace in the middle and let 32 straight streets fan out like ruler lines. From our battered 1990s double-decker, the intercom is broken as usual — only the black-and-yellow LCD ticker above the stairs stutters something illegible, until Emmy's voice breaks through anyway. Then the city lets go, and the fog takes over. 🌫️
+
+> Türchen 2. Karlsruhe wurde nicht gebaut, sondern mit dem Lineal gezogen: 1715 stellte ein Markgraf sein Schloss in die Mitte und ließ 32 Straßen wie Fächerrippen davon ausgehen. In unserem verwohnten 90er-Doppelstock-RE2 ist die Sprechanlage wie immer defekt – nur das schwarze LCD-Laufband mit gelber Schrift an den Treppen stottert irgendwas Unleserliches, bis Emmys Stimme trotzdem durchkommt. Dann lässt die Stadt los, und der Nebel übernimmt.

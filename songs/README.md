@@ -23,7 +23,7 @@
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
-| **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) |
+| **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
@@ -32,6 +32,7 @@
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
+| **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |
 | **Nick Cave & the Bad Seeds** | [Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md) |
@@ -44,7 +45,10 @@
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
 | **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |
+| **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
+| **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
+| **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |

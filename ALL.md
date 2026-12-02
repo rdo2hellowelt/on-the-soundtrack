@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Tubular Bells
+
+**Mike Oldfield** · *1973 · Virgin Records · US #7*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Record number one of a brand-new label.
+
+### The story · Die Geschichte
+
+Oxfordshire, 1973. Mike Oldfield records „Tubular Bells“ at The Manor, Richard Branson's studio, and on 25 May it becomes catalogue number V2001, the first release on Virgin Records, ten days after his 20th birthday. That winter „The Exorcist“ uses an excerpt, and in 1974 an American single cut from it reaches number 7. Oldfield had not approved that single and answered with one of his own.
+
+In K'Town the church bells start at seven. Henry is awake before them, every single day, and looks faintly smug about it.
+
+**Emmy asks:** Which tune do you know only from a film?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Record number one of a brand-new label. |
+| **Oxfordshire · 1973** | Mike Oldfield records at The Manor. |
+| **V2001** | The very first release on Virgin Records. |
+| **Same year** | „The Exorcist“ uses a piece of it. |
+| **K'Town · 6:45** | The church bells start at seven. Henry is up before them. |
+| **Emmy's question** | Which tune do you know only from a film? |
+
+### Auf Deutsch
+
+„Tubular Bells“ war 1973 die allererste Platte von Virgin, zehn Tage nach Mike Oldfields 20. Geburtstag. „Der Exorzist“ nahm ein Stück daraus, eine US-Single, die er nie freigegeben hatte, kam auf Platz 7. In K'Town läuten die Glocken um sieben, Henry ist schon wach.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tubular Bells |
+| **Band** | Mike Oldfield |
+| **Album** | Tubular Bells |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | Record number one of a brand-new label. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Lion Sleeps Tonight
+
+**The Tokens** · *1961 · RCA Victor · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The song is older than it sounds.
+
+### The story · Die Geschichte
+
+Johannesburg, 1939. Solomon Linda works at the Gallo record company as a cleaner and packer, and with his group the Evening Birds he records „Mbube“, Zulu for lion. He assigns the rights for ten shillings. In December 1961 The Tokens reach US number one with „The Lion Sleeps Tonight“. Linda died in 1962; in 2006 his family settled out of court, and he is now named as co-composer.
+
+In K'Town the bakery bags have a lion printed on them. Henry guards the roll on the way home and takes the job very seriously.
+
+**Emmy asks:** Which old song did you only know as a cover?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The song is older than it sounds. |
+| **Johannesburg · 1939** | Solomon Linda packs records at Gallo, then records one. |
+| **„Mbube“** | Zulu for „lion“. Sold for ten shillings. |
+| **New York · 1961** | The Tokens sing it in English. US number one. |
+| **K'Town · 6:45** | A lion on the bakery bag. Henry guards the roll. |
+| **Emmy's question** | Which old song did you only know as a cover? |
+
+### Auf Deutsch
+
+Solomon Linda nahm „Mbube“ 1939 in Johannesburg auf und trat die Rechte für zehn Schilling ab. 1961 kam „The Lion Sleeps Tonight“ von The Tokens in den USA auf Platz 1; erst 2006 einigte sich seine Familie, heute steht er als Mitkomponist da. In K'Town bewacht Henry die Brötchentüte mit dem Löwen drauf.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Lion Sleeps Tonight |
+| **Band** | The Tokens |
+| **Album** | Single |
+| **Released · Erschienen** | 1961 |
+| **In short · Kurz** | The song is older than it sounds. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Teenage Kicks
+
+**The Undertones** · *1978 · Good Vibrations · UK #31*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One DJ. One favourite record.
+
+### The story · Die Geschichte
+
+Derry, 1978. The Undertones release „Teenage Kicks“ on Good Vibrations, a label run out of a Belfast record shop. John Peel plays it on BBC Radio 1 that September and never gets over it: it stays his favourite song until he dies in 2004. In the churchyard at Great Finborough in Suffolk, his headstone carries the Liverpool Liver Bird and a line from the song.
+
+In K'Town the kitchen radio is too loud again this morning. Henry lies underneath it and doesn't mind one bit.
+
+**Emmy asks:** Which song would you keep for good?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One DJ. One favourite record. |
+| **Derry · 1978** | Five lads put out an EP on a Belfast record shop label. |
+| **BBC Radio 1** | John Peel plays it and falls for it. |
+| **For good** | His favourite song until 2004. |
+| **K'Town · 6:45** | The kitchen radio, too loud. Henry doesn't mind. |
+| **Emmy's question** | Which song would you keep for good? |
+
+### Auf Deutsch
+
+Die Undertones aus Derry brachten „Teenage Kicks“ 1978 auf einem kleinen Belfaster Label heraus. John Peel spielte es auf Radio 1 und nannte es bis zu seinem Tod 2004 sein Lieblingslied; eine Zeile daraus steht auf seinem Grabstein. In K'Town ist das Küchenradio zu laut, Henry liegt darunter.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Teenage Kicks |
+| **Band** | The Undertones |
+| **Album** | Teenage Kicks EP |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | One DJ. One favourite record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Ring of Fire
+
+**Johnny Cash** · *1963 · Columbia · US Country #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> First it was her sister's song. Then he had a dream.
+
+### The story · Die Geschichte
+
+Johnny Cash did not write „Ring of Fire“. June Carter wrote it with Merle Kilgore, and her sister Anita Carter recorded it first. Her version didn't chart. Cash said he then dreamed the song with Mexican horns, and in 1963 he cut it with mariachi-style trumpets. It went to number one on the country chart.
+
+In K'Town the brass band rehearses early in the parish hall. Henry sits next to the trumpet case and waits for the first note.
+
+**Emmy asks:** Which song did you first hear in a dream?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | First it was her sister's song. Then he had a dream. |
+| **Nashville · 1962** | June Carter and Merle Kilgore write a song together. |
+| **First version** | Her sister Anita sings it. It goes nowhere. |
+| **The dream** | Johnny Cash hears it with Mexican horns. |
+| **K'Town · 6:45** | The brass band rehearses early. Henry sits by the trumpet case. |
+| **Emmy's question** | Which song did you first hear in a dream? |
+
+### Auf Deutsch
+
+„Ring of Fire“ schrieb June Carter mit Merle Kilgore, zuerst sang es ihre Schwester Anita. Johnny Cash träumte das Lied mit mexikanischen Trompeten und nahm es 1963 genau so auf. In K'Town probt die Blaskapelle früh, Henry sitzt neben dem Trompetenkoffer.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Ring of Fire |
+| **Band** | Johnny Cash |
+| **Album** | Ring of Fire: The Best of Johnny Cash |
+| **Released · Erschienen** | 1963 |
+| **In short · Kurz** | First it was her sister's song. Then he had a dream. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rapper's Delight
+
+**The Sugarhill Gang** · *1979 · Sugar Hill Records · US #36*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A man goes dancing and hears his own bassline.
+
+### The story · Die Geschichte
+
+New York, 1979. Nile Rodgers of Chic is at a club called Leviticus when the DJ, a friend of his, puts on a brand-new record. The groove underneath is his own „Good Times“, replayed by a studio band for a small label called Sugar Hill. The record is „Rapper's Delight“, and it becomes the first rap single in the US Top 40. Rodgers and Bernard Edwards went to court and are now credited as its writers.
+
+In K'Town the boy next door practises the same bassline through the wall, every morning. Henry's tail keeps time.
+
+**Emmy asks:** Have you ever heard your idea in someone else's song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A man goes dancing and hears his own bassline. |
+| **New York · 1979** | Nile Rodgers of Chic is out at a club. |
+| **On the dancefloor** | The DJ plays a new record. The groove is „Good Times“. |
+| **Not a sample** | A studio band played it again. |
+| **K'Town · 6:45** | Next door practises a bassline. Henry's tail keeps time. |
+| **Emmy's question** | Have you ever heard your idea in someone else's song? |
+
+### Auf Deutsch
+
+Nile Rodgers hörte 1979 in einem New Yorker Club seinen eigenen „Good Times“-Groove unter einer neuen Platte: „Rapper's Delight“, die erste Rap-Single in den US-Top-40. Später bekamen er und Bernard Edwards die Autorennennung. In K'Town übt nebenan einer dieselbe Basslinie, Henrys Schwanz wedelt im Takt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rapper's Delight |
+| **Band** | The Sugarhill Gang |
+| **Album** | Sugarhill Gang |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | A man goes dancing and hears his own bassline. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Yesterday
 
 **The Beatles** · *1965 · Parlophone · US #1*
