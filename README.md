@@ -101,6 +101,7 @@
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
 - [Smells Like Teen Spirit · Nirvana](stories/smells-like-teen-spirit-nirvana.md) · *1991 · DGC · US #6*
+- [Ça plane pour moi · Plastic Bertrand](stories/ca-plane-pour-moi-plastic-bertrand.md) · *1978 · RKM · UK #8*
 - [Africa · Toto](stories/africa-toto.md) · *1982 · Columbia · US #1*
 - [Red Red Wine · UB40](stories/red-red-wine-ub40.md) · *1983 · DEP International · UK #1*
 - [Ice Ice Baby · Vanilla Ice](stories/ice-ice-baby-vanilla-ice.md) · *1990 · SBK · US #1*
@@ -176,6 +177,7 @@
 
 ### ☝️ [One-Hit Wonders](https://rdo2hellowelt.github.io/on-the-soundtrack/onehit.html)
 
+- [Ça plane pour moi · Plastic Bertrand](stories/ca-plane-pour-moi-plastic-bertrand.md) · *1978 · RKM · UK #8*
 - [Popcorn · Hot Butter](stories/popcorn-hot-butter.md) · *1972 · Musicor · US #9*
 - [Mad World · Gary Jules](stories/mad-world-gary-jules.md) · *2002 · Enjoy Records · UK #1*
 - [99 Luftballons · Nena](stories/99-luftballons-nena.md) · *1983 · CBS · DE #1, US #2*

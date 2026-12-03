@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Hurt · Johnny Cash](hurt-johnny-cash.md) · [📖 Contents · Inhalt](../README.md) · [Axel F · Harold Faltermeyer](axel-f-harold-faltermeyer.md) →
+**Read on · Weiterlesen:** ← [Hurt · Johnny Cash](hurt-johnny-cash.md) · [📖 Contents · Inhalt](../README.md) · [Ça plane pour moi · Plastic Bertrand](ca-plane-pour-moi-plastic-bertrand.md) →

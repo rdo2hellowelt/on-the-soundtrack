@@ -14,6 +14,7 @@
 | Thursday 3 December 2026 | **[Layla](../stories/layla-derek-and-the-dominos.md)** | Derek and the Dominos | A book as a present. A song as the answer. |
 | Thursday 3 December 2026 | **[Hurt](../stories/hurt-johnny-cash.md)** | Johnny Cash | A phone call before the recording. |
 | Thursday 3 December 2026 | **[Hey Jude](../stories/hey-jude-the-beatles.md)** | The Beatles | A car ride to visit a boy. A song for him. |
+| Thursday 3 December 2026 | **[Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md)** | Plastic Bertrand | A Belgian punk hit. One question since 1978. |
 | Thursday 3 December 2026 | **[Axel F](../stories/axel-f-harold-faltermeyer.md)** | Harold Faltermeyer | A film theme with no words. Everyone can hum it. |
 | Thursday 3 December 2026 | **[Africa](../stories/africa-toto.md)** | Toto | A song about a place its writer had never seen. |
 | Wednesday 2 December 2026 | **[Wuthering Heights](../stories/wuthering-heights-kate-bush.md)** | Kate Bush | One night in March. A full moon in the window. |

@@ -85,6 +85,7 @@
 
 ## P
 
+- **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
 
