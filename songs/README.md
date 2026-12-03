@@ -11,7 +11,7 @@
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
-| **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) |
+| **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) |
 | **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
@@ -20,6 +20,7 @@
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
+| **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
@@ -29,6 +30,7 @@
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
+| **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
@@ -44,8 +46,10 @@
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |
+| **New Order** | [Blue Monday](../stories/blue-monday-new-order.md) |
 | **Nick Cave & the Bad Seeds** | [Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md) |
 | **Nicolas Binder** | [Moment](../stories/moment-nicolas-binder.md) |
+| **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
 | **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |

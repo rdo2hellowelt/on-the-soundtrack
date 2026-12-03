@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Layla · Derek and the Dominos](layla-derek-and-the-dominos.md) · [📖 Contents · Inhalt](../README.md) · [Wuthering Heights · Kate Bush](wuthering-heights-kate-bush.md) →
+**Read on · Weiterlesen:** ← [Layla · Derek and the Dominos](layla-derek-and-the-dominos.md) · [📖 Contents · Inhalt](../README.md) · [Hey Jude · The Beatles](hey-jude-the-beatles.md) →

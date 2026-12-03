@@ -96,6 +96,100 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Space Oddity
+
+**David Bowie** · *1969 · Philips · UK #5*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A single about space. Released at the right week.
+
+### The story · Die Geschichte
+
+London, July 1969. David Bowie is 22, and his song about an astronaut is rush-released on July 11, a few days before Apollo 11 leaves for the moon. The BBC uses it in its coverage of the mission, and the single climbs to number 5 in the UK. It is Bowie's first real hit.
+
+In K'Town the radio on platform 1 has one dial and a very clear moon. Henry looks up. He says nothing, as usual.
+
+**Emmy asks:** Where were you when you first looked up?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A single about space. Released at the right week. |
+| **London · July 1969** | A 22-year-old David Bowie has a song about an astronaut. |
+| **The label** | Rush-release it on July 11, days before Apollo 11 lifts off. |
+| **On the telly** | The BBC plays it in its moon coverage. |
+| **K'Town · 6:45** | Platform 1, one radio, one dial. Henry looks up at the moon. |
+| **Emmy's question** | Where were you when you first looked up? |
+
+### Auf Deutsch
+
+Juli 1969: Bowies Astronautenlied wird am 11. Juli in aller Eile veröffentlicht, wenige Tage vor dem Start von Apollo 11. Die BBC spielt es in ihrer Mondberichterstattung, in Großbritannien wird es Platz 5. In K'Town schaut Henry über Gleis 1 zum Mond.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Space Oddity |
+| **Band** | David Bowie |
+| **Album** | David Bowie (Space Oddity) |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | A single about space. Released at the right week. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Smells Like Teen Spirit
+
+**Nirvana** · *1991 · DGC · US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The title of a grunge anthem came from a deodorant.
+
+### The story · Die Geschichte
+
+One night of graffiti. Kathleen Hanna of Bikini Kill writes a joke on a wall, built around „Teen Spirit“, a deodorant aimed at teenage girls. Kurt Cobain reads it as a revolutionary slogan and, as the story goes, learns about the brand only after the song is out. „Smells Like Teen Spirit“ opens Nevermind (DGC, 1991) and reaches number 6 in the US.
+
+In K'Town there is a deodorant on the bathroom shelf of a suburban house. Henry sniffs it once and walks away.
+
+**Emmy asks:** What did you misread that turned out right?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The title of a grunge anthem came from a deodorant. |
+| **A night of graffiti** | Kathleen Hanna of Bikini Kill scrawls a joke on a wall. |
+| **The joke** | „Teen Spirit“ was a deodorant aimed at teenage girls. |
+| **Kurt's reading** | He takes it as a slogan, learns the brand later. |
+| **K'Town · 6:45** | A bathroom shelf in the suburb. Henry sniffs. Says nothing. |
+| **Emmy's question** | What did you misread that turned out right? |
+
+### Auf Deutsch
+
+Kathleen Hanna von Bikini Kill schreibt in einer Graffiti-Nacht einen Scherz an die Wand, es geht um „Teen Spirit“, ein Deo für Teenagerinnen. Kurt Cobain hält es für einen Revolutionsslogan und erfährt von der Marke erst nach dem Song. In K'Town schnuppert Henry am Badezimmerregal.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Smells Like Teen Spirit |
+| **Band** | Nirvana |
+| **Album** | Nevermind |
+| **Released · Erschienen** | 1991 |
+| **In short · Kurz** | The title of a grunge anthem came from a deodorant. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Nothing Compares 2 U
 
 **Sinéad O'Connor** · *1990 · Ensign · US #1*
@@ -232,6 +326,147 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | American IV: The Man Comes Around |
 | **Released · Erschienen** | 2002 |
 | **In short · Kurz** | A phone call before the recording. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hey Jude
+
+**The Beatles** · *1968 · Apple · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A car ride to visit a boy. A song for him.
+
+### The story · Die Geschichte
+
+Surrey, 1968. John and Cynthia Lennon have just separated, and Paul McCartney drives out to Weybridge to visit their five-year-old son, Julian. Cynthia later recalled that he composed „Hey Jude“ in the car on the way there. Julian has said: „Paul wrote it to console Mum, and also to console me.“ The single came out on Apple and went to number 1 in the US.
+
+In K'Town the Bähnle takes its time, and Henry rests his chin on the seat. He says nothing, but he is there.
+
+**Emmy asks:** Who did you last go and see?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A car ride to visit a boy. A song for him. |
+| **Surrey · 1968** | John and Cynthia Lennon have just separated. |
+| **The drive** | Paul McCartney drives to Weybridge to see five-year-old Julian. |
+| **In the car** | Cynthia remembers it: he composed it on the way. |
+| **K'Town · 6:45** | A long ride on the Bähnle. Henry rests his chin on the seat. |
+| **Emmy's question** | Who did you last go and see? |
+
+### Auf Deutsch
+
+1968 haben sich John und Cynthia Lennon gerade getrennt, und Paul McCartney fährt nach Weybridge, um den fünfjährigen Julian zu besuchen. Cynthia erinnert sich, dass er „Hey Jude“ im Auto auf dem Weg komponiert hat. In K'Town rollt das Bähnle langsam, Henry legt das Kinn auf den Sitz.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hey Jude |
+| **Band** | The Beatles |
+| **Album** | Hey Jude (single) |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A car ride to visit a boy. A song for him. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Blue Monday
+
+**New Order** · *1983 · Factory Records · UK #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A record in a sleeve that looks like a floppy disk.
+
+### The story · Die Geschichte
+
+Manchester, 1983. New Order put out „Blue Monday“ on Factory Records as a 12-inch single. The sleeve, designed by Peter Saville, is die-cut to look like a computer floppy disk. The record goes on to be the best-selling 12-inch single in UK history, and later pressings swap the cut-outs for printed silver ink. (Whether Factory really lost money on every copy is disputed, so Emmy leaves that one in the drawer.)
+
+In K'Town it is Monday, the platform is grey, and Henry studies the timetable. He says nothing.
+
+**Emmy asks:** Which sleeve do you still keep?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A record in a sleeve that looks like a floppy disk. |
+| **Manchester · 1983** | New Order, Factory Records, a 12-inch single. |
+| **The sleeve** | Peter Saville designs it as a die-cut computer disk. |
+| **The result** | The best-selling 12-inch single in UK history. |
+| **K'Town · 6:45** | Monday, platform 1, grey. Henry checks the timetable. |
+| **Emmy's question** | Which sleeve do you still keep? |
+
+### Auf Deutsch
+
+1983 erscheint „Blue Monday“ bei Factory Records als 12-Inch. Peter Saville gestaltet die Hülle ausgestanzt wie eine Computerdiskette. Es wird die meistverkaufte 12-Inch-Single Großbritanniens, spätere Pressungen drucken das Silber nur noch auf. In K'Town ist Montag, Henry liest den Fahrplan.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Blue Monday |
+| **Band** | New Order |
+| **Album** | Blue Monday (12" single) |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A record in a sleeve that looks like a floppy disk. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Axel F
+
+**Harold Faltermeyer** · *1984 · MCA*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A film theme with no words. Everyone can hum it.
+
+### The story · Die Geschichte
+
+A theme with no words, and still everybody hums it. Harold Faltermeyer, born in Munich, goes to Los Angeles in 1978 with Giorgio Moroder. In 1984 he writes the music for Beverly Hills Cop: a Roland Jupiter-8 plays the lead, a Moog modular the bass, a Roland JX-3P the chords. „Axel F“ becomes the sound of the film.
+
+In K'Town a man waiting at platform 1 hums it at 6:45. Henry nods once. That is all the review he gives.
+
+**Emmy asks:** Which tune can you hum on command?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A film theme with no words. Everyone can hum it. |
+| **Munich to Los Angeles** | Harold Faltermeyer, Bavarian, goes west with Giorgio Moroder. |
+| **The studio** | Roland Jupiter-8 on the lead, Moog modular on the bass. |
+| **The film** | Beverly Hills Cop, 1984. The theme becomes the movie. |
+| **K'Town · 6:45** | A German in the suburb hums it at platform 1. Henry nods. |
+| **Emmy's question** | Which tune can you hum on command? |
+
+### Auf Deutsch
+
+Harold Faltermeyer, in München geboren, geht 1978 mit Giorgio Moroder nach Los Angeles und schreibt 1984 die Musik zu Beverly Hills Cop: Jupiter-8 für die Melodie, Moog-Modular für den Bass, JX-3P für die Akkorde. In K'Town summt jemand auf Gleis 1 mit, Henry nickt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Axel F |
+| **Band** | Harold Faltermeyer |
+| **Album** | Beverly Hills Cop (soundtrack) |
+| **Released · Erschienen** | 1984 |
+| **In short · Kurz** | A film theme with no words. Everyone can hum it. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Stand by Me · Ben E. King](stand-by-me-ben-e-king.md) · [📖 Contents · Inhalt](../README.md) · [Layla · Derek and the Dominos](layla-derek-and-the-dominos.md) →
+**Read on · Weiterlesen:** ← [Smells Like Teen Spirit · Nirvana](smells-like-teen-spirit-nirvana.md) · [📖 Contents · Inhalt](../README.md) · [Layla · Derek and the Dominos](layla-derek-and-the-dominos.md) →

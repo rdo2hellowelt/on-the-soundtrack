@@ -2,16 +2,21 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
 - **[99 Luftballons](stories/99-luftballons-nena.md)** · Nena · *Emmy's 6:45*
 
+## A
+
+- **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
+
 ## B
 
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
+- **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -38,6 +43,7 @@
 
 - **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
+- **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 - **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
 - **[Hurt](stories/hurt-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
@@ -95,7 +101,9 @@
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
 - **[Seven Nation Army](stories/seven-nation-army-the-white-stripes.md)** · The White Stripes · *Emmy's 6:45*
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
+- **[Smells Like Teen Spirit](stories/smells-like-teen-spirit-nirvana.md)** · Nirvana · *Emmy's 6:45*
 - **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
+- **[Space Oddity](stories/space-oddity-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
 - **[Stand by Me](stories/stand-by-me-ben-e-king.md)** · Ben E. King · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*

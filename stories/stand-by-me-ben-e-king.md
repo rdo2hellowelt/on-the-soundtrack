@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Under Pressure · Queen & David Bowie](under-pressure-queen-david-bowie.md) · [📖 Contents · Inhalt](../README.md) · [Nothing Compares 2 U · Sinéad O'Connor](nothing-compares-2-u-sinead-o-connor.md) →
+**Read on · Weiterlesen:** ← [Under Pressure · Queen & David Bowie](under-pressure-queen-david-bowie.md) · [📖 Contents · Inhalt](../README.md) · [Space Oddity · David Bowie](space-oddity-david-bowie.md) →
