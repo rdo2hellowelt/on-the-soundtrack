@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Blue Monday · New Order](blue-monday-new-order.md) · [📖 Contents · Inhalt](../README.md) · [Wuthering Heights · Kate Bush](wuthering-heights-kate-bush.md) →
+**Read on · Weiterlesen:** ← [Hey Jude · The Beatles](hey-jude-the-beatles.md) · [📖 Contents · Inhalt](../README.md) · [Africa · Toto](africa-toto.md) →

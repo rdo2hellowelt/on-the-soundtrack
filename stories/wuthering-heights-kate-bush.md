@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Axel F · Harold Faltermeyer](axel-f-harold-faltermeyer.md) · [📖 Contents · Inhalt](../README.md) · [Tubular Bells · Mike Oldfield](tubular-bells-mike-oldfield.md) →
+**Read on · Weiterlesen:** ← [Africa · Toto](africa-toto.md) · [📖 Contents · Inhalt](../README.md) · [Tubular Bells · Mike Oldfield](tubular-bells-mike-oldfield.md) →

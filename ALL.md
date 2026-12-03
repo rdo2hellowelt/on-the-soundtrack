@@ -378,53 +378,6 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
-## 🎙️ Blue Monday
-
-**New Order** · *1983 · Factory Records · UK #9*
-
-[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
-
-> A record in a sleeve that looks like a floppy disk.
-
-### The story · Die Geschichte
-
-Manchester, 1983. New Order put out „Blue Monday“ on Factory Records as a 12-inch single. The sleeve, designed by Peter Saville, is die-cut to look like a computer floppy disk. The record goes on to be the best-selling 12-inch single in UK history, and later pressings swap the cut-outs for printed silver ink. (Whether Factory really lost money on every copy is disputed, so Emmy leaves that one in the drawer.)
-
-In K'Town it is Monday, the platform is grey, and Henry studies the timetable. He says nothing.
-
-**Emmy asks:** Which sleeve do you still keep?
-
-### In frames · In Bildern
-
-| | |
-| :-- | :-- |
-| **6:45 am** | A record in a sleeve that looks like a floppy disk. |
-| **Manchester · 1983** | New Order, Factory Records, a 12-inch single. |
-| **The sleeve** | Peter Saville designs it as a die-cut computer disk. |
-| **The result** | The best-selling 12-inch single in UK history. |
-| **K'Town · 6:45** | Monday, platform 1, grey. Henry checks the timetable. |
-| **Emmy's question** | Which sleeve do you still keep? |
-
-### Auf Deutsch
-
-1983 erscheint „Blue Monday“ bei Factory Records als 12-Inch. Peter Saville gestaltet die Hülle ausgestanzt wie eine Computerdiskette. Es wird die meistverkaufte 12-Inch-Single Großbritanniens, spätere Pressungen drucken das Silber nur noch auf. In K'Town ist Montag, Henry liest den Fahrplan.
-This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
-Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
-
-### The song · Das Lied
-
-| | |
-| :-- | :-- |
-| **Song** | Blue Monday |
-| **Band** | New Order |
-| **Album** | Blue Monday (12" single) |
-| **Released · Erschienen** | 1983 |
-| **In short · Kurz** | A record in a sleeve that looks like a floppy disk. |
-| **Host** | Emmy |
-| **Guests · Gäste** | Sir Henry |
-
----
-
 ## 🎙️ Axel F
 
 **Harold Faltermeyer** · *1984 · MCA*
@@ -467,6 +420,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Album** | Beverly Hills Cop (soundtrack) |
 | **Released · Erschienen** | 1984 |
 | **In short · Kurz** | A film theme with no words. Everyone can hum it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Africa
+
+**Toto** · *1982 · Columbia · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song about a place its writer had never seen.
+
+### The story · Die Geschichte
+
+North Hollywood, 1982. David Paich writes a song about Africa, and he has never been to Africa. His pictures come from the missionary stories of his Catholic school teachers and from National Geographic. Paich has said the song put him there. „Africa“ is on Toto IV, out on Columbia, and it went to number one in the US.
+
+In K'Town Henry has never left platform 1. He still knows every train by its sound.
+
+**Emmy asks:** Which place do you know only from stories?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song about a place its writer had never seen. |
+| **North Hollywood · 1982** | David Paich writes a song about Africa. |
+| **Never been** | He had not been there. Not once. |
+| **Where from** | Teachers' missionary stories. National Geographic. |
+| **K'Town · 6:45** | Henry has never left platform 1. He still knows every train. |
+| **Emmy's question** | Which place do you know only from stories? |
+
+### Auf Deutsch
+
+David Paich schrieb „Africa“ 1982 in North Hollywood, ohne je in Afrika gewesen zu sein. Seine Bilder stammten aus den Missionarsgeschichten seiner Lehrer und aus National Geographic. Das Lied wurde in den USA Nummer eins. In K'Town ist Henry nie von Gleis 1 weggekommen und kennt trotzdem jeden Zug.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Africa |
+| **Band** | Toto |
+| **Album** | Toto IV |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | A song about a place its writer had never seen. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

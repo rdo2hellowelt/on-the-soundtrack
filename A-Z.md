@@ -10,13 +10,13 @@
 
 ## A
 
+- **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
 ## B
 
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
-- **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C

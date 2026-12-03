@@ -14,8 +14,8 @@
 | Thursday 3 December 2026 | **[Layla](../stories/layla-derek-and-the-dominos.md)** | Derek and the Dominos | A book as a present. A song as the answer. |
 | Thursday 3 December 2026 | **[Hurt](../stories/hurt-johnny-cash.md)** | Johnny Cash | A phone call before the recording. |
 | Thursday 3 December 2026 | **[Hey Jude](../stories/hey-jude-the-beatles.md)** | The Beatles | A car ride to visit a boy. A song for him. |
-| Thursday 3 December 2026 | **[Blue Monday](../stories/blue-monday-new-order.md)** | New Order | A record in a sleeve that looks like a floppy disk. |
 | Thursday 3 December 2026 | **[Axel F](../stories/axel-f-harold-faltermeyer.md)** | Harold Faltermeyer | A film theme with no words. Everyone can hum it. |
+| Thursday 3 December 2026 | **[Africa](../stories/africa-toto.md)** | Toto | A song about a place its writer had never seen. |
 | Wednesday 2 December 2026 | **[Wuthering Heights](../stories/wuthering-heights-kate-bush.md)** | Kate Bush | One night in March. A full moon in the window. |
 | Wednesday 2 December 2026 | **[Tubular Bells](../stories/tubular-bells-mike-oldfield.md)** | Mike Oldfield | Record number one of a brand-new label. |
 | Wednesday 2 December 2026 | **[The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md)** | The Tokens | The song is older than it sounds. |

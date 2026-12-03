@@ -35,7 +35,7 @@
 - [Layla · Derek and the Dominos](stories/layla-derek-and-the-dominos.md) · *1970 · Atco*
 - [Hurt · Johnny Cash](stories/hurt-johnny-cash.md) · *2002 · American Recordings*
 - [Hey Jude · The Beatles](stories/hey-jude-the-beatles.md) · *1968 · Apple · US #1*
-- [Blue Monday · New Order](stories/blue-monday-new-order.md) · *1983 · Factory Records · UK #9*
+- [Africa · Toto](stories/africa-toto.md) · *1982 · Columbia · US #1*
 - [Wuthering Heights · Kate Bush](stories/wuthering-heights-kate-bush.md) · *1978 · EMI · UK #1*
 - [The Lion Sleeps Tonight · The Tokens](stories/the-lion-sleeps-tonight-the-tokens.md) · *1961 · RCA Victor · US #1*
 - [Teenage Kicks · The Undertones](stories/teenage-kicks-the-undertones.md) · *1978 · Good Vibrations · UK #31*
@@ -77,7 +77,6 @@
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
 - [Under Pressure · Queen & David Bowie](stories/under-pressure-queen-david-bowie.md) · *1981 · EMI · UK #1*
-- [Blue Monday · New Order](stories/blue-monday-new-order.md) · *1983 · Factory Records · UK #9*
 - [Axel F · Harold Faltermeyer](stories/axel-f-harold-faltermeyer.md) · *1984 · MCA*
 - [Tubular Bells · Mike Oldfield](stories/tubular-bells-mike-oldfield.md) · *1973 · Virgin Records · US #7*
 - [Sweet Dreams (Are Made of This) · Eurythmics](stories/sweet-dreams-are-made-of-this-eurythmics.md) · *1983 · RCA · US #1*
@@ -102,6 +101,7 @@
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
 - [Smells Like Teen Spirit · Nirvana](stories/smells-like-teen-spirit-nirvana.md) · *1991 · DGC · US #6*
+- [Africa · Toto](stories/africa-toto.md) · *1982 · Columbia · US #1*
 - [Red Red Wine · UB40](stories/red-red-wine-ub40.md) · *1983 · DEP International · UK #1*
 - [Ice Ice Baby · Vanilla Ice](stories/ice-ice-baby-vanilla-ice.md) · *1990 · SBK · US #1*
 - [Tom's Diner · Suzanne Vega](stories/tom-s-diner-suzanne-vega.md) · *1987 · A&M*
