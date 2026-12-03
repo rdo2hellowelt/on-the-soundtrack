@@ -2,7 +2,7 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
@@ -40,6 +40,7 @@
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 - **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
+- **[Hurt](stories/hurt-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 
 ## I
 
@@ -56,6 +57,7 @@
 
 ## L
 
+- **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
 - **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
@@ -70,6 +72,10 @@
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
 - **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
 - **[Mrs. Robinson](stories/mrs-robinson-the-lemonheads.md)** · The Lemonheads · *Emmy's 6:45*
+
+## N
+
+- **[Nothing Compares 2 U](stories/nothing-compares-2-u-sinead-o-connor.md)** · Sinéad O'Connor · *Emmy's 6:45*
 
 ## P
 
@@ -91,6 +97,7 @@
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
 - **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
+- **[Stand by Me](stories/stand-by-me-ben-e-king.md)** · Ben E. King · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 - **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
@@ -109,6 +116,7 @@
 ## U
 
 - **[Unchained Melody](stories/unchained-melody-the-righteous-brothers.md)** · The Righteous Brothers · *Emmy's 6:45*
+- **[Under Pressure](stories/under-pressure-queen-david-bowie.md)** · Queen & David Bowie · *Emmy's 6:45*
 - **[The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](features/2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md)** · *Long read*
 
 ## V

@@ -12,6 +12,7 @@
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
 | **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) |
+| **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
@@ -20,6 +21,7 @@
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
+| **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
@@ -29,7 +31,7 @@
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
-| **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) |
+| **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
@@ -47,9 +49,11 @@
 | **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
+| **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
+| **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
 | **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |

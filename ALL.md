@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Under Pressure
+
+**Queen & David Bowie** · *1981 · EMI · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A visitor at the studio door. Nobody booked him.
+
+### The story · Die Geschichte
+
+Montreux, Switzerland, 1981. Queen are recording in a studio by the lake when David Bowie, who lives nearby, comes by. The accounts differ on the details, but they agree on the rest: a jam that grew into a song, with all four members of Queen and Bowie on the credits. By November it was number one in Britain for two weeks.
+
+In K'Town a stranger walks into the station choir at 6:45 and, within a minute, everybody is singing his tune. Henry watches from the bench.
+
+**Emmy asks:** Who walked in and changed your day?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A visitor at the studio door. Nobody booked him. |
+| **Montreux · 1981** | Queen are recording in a studio by the lake. |
+| **The guest** | David Bowie lives nearby and comes by. |
+| **The jam** | A jam turns into a song. Five names on the credit. |
+| **K'Town · 6:45** | A stranger joins the choir at the station. Henry watches. |
+| **Emmy's question** | Who walked in and changed your day? |
+
+### Auf Deutsch
+
+1981 schaut David Bowie bei Queen im Studio in Montreux vorbei, aus einer Jam wird „Under Pressure“, in Großbritannien zwei Wochen auf Platz eins. In K'Town singt der Bahnhofschor plötzlich die Melodie eines Fremden. Henry sieht zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Under Pressure |
+| **Band** | Queen & David Bowie |
+| **Album** | Hot Space |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | A visitor at the studio door. Nobody booked him. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Stand by Me
+
+**Ben E. King** · *1961 · Atco · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song from 1961 gets a second morning.
+
+### The story · Die Geschichte
+
+1961. Ben E. King, newly out of the Drifters, records „Stand by Me“. He has said the title came from a gospel tradition, and accounts differ on exactly which song. Twenty-five years later a film about four boys on a long walk, based on a Stephen King novella, is renamed after the song. The film revives it, and in 1987 it reaches number one in Britain, helped by a jeans advert.
+
+In K'Town four kids walk along the tracks at 6:45. Henry walks a few steps ahead of them and says nothing.
+
+**Emmy asks:** Who did you walk the long way with?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song from 1961 gets a second morning. |
+| **1961** | Ben E. King records it after leaving the Drifters. |
+| **The title** | It echoes an old gospel tradition. |
+| **1986** | A film about four boys takes the song's name. |
+| **K'Town · 6:45** | Four kids walk the tracks. Henry walks ahead of them. |
+| **Emmy's question** | Who did you walk the long way with? |
+
+### Auf Deutsch
+
+Ben E. King nahm „Stand by Me“ 1961 auf. 1986 trug ein Film über vier Jungs den Titel des Liedes, 1987 stand es in Großbritannien auf Platz eins. In K'Town gehen vier Kinder die Gleise entlang, Henry ein paar Schritte voraus.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Stand by Me |
+| **Band** | Ben E. King |
+| **Album** | Don't Play That Song! |
+| **Released · Erschienen** | 1961 |
+| **In short · Kurz** | A song from 1961 gets a second morning. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Nothing Compares 2 U
+
+**Sinéad O'Connor** · *1990 · Ensign · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song nobody played. For five years.
+
+### The story · Die Geschichte
+
+1984. Prince writes a song and hands it to The Family, a band on his own label. It appears on their 1985 album, never as a single, and mostly goes unnoticed. Five years later Sinéad O'Connor's manager suggests she record it. With producer Nellee Hooper she gives it a new arrangement, and in 1990 it reaches number one in America.
+
+In K'Town an old tape turns up in the lost-property box at the station. Henry sniffs it, and the stationmaster plays it twice.
+
+**Emmy asks:** What did you leave in a drawer that deserved a second life?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song nobody played. For five years. |
+| **1984** | Prince writes it and gives it away. |
+| **The Family · 1985** | It sits on an album. Never a single. |
+| **Five years later · 1990** | Her manager suggests it. New arrangement, new life. |
+| **K'Town · 6:45** | An old tape in the lost-property box. Henry sniffs it. Plays it twice. |
+| **Emmy's question** | What did you leave in a drawer that deserved a second life? |
+
+### Auf Deutsch
+
+Prince schrieb den Song 1984 für The Family, als Single erschien er nie. 1990 nahm Sinéad O'Connor ihn auf Anregung ihres Managers neu auf, mit Nellee Hooper: Platz eins in den USA. In K'Town liegt eine alte Kassette im Fundbüro, Henry schnuppert daran.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Nothing Compares 2 U |
+| **Band** | Sinéad O'Connor |
+| **Album** | I Do Not Want What I Haven't Got |
+| **Released · Erschienen** | 1990 |
+| **In short · Kurz** | A song nobody played. For five years. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Layla
+
+**Derek and the Dominos** · *1970 · Atco*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A book as a present. A song as the answer.
+
+### The story · Die Geschichte
+
+A friend gives Eric Clapton a copy of the 12th-century Persian poem Layla and Majnun by Nizami, the story of a man driven mad by love for a woman he cannot have. Clapton is in love with Pattie Boyd, who is married to his friend George Harrison. The title of „Layla“, on the 1970 album by Derek and the Dominos, comes from that poem. Boyd and Harrison divorced in 1977, and she married Clapton in 1979.
+
+In K'Town a library book is returned at the station nine years late. The librarian just stamps it. Henry keeps watch.
+
+**Emmy asks:** Which book gave you a song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A book as a present. A song as the answer. |
+| **The book** | A friend gives Eric Clapton a Persian love poem. |
+| **The story** | Layla and Majnun: a man mad with love. |
+| **The song** | Clapton's own love had no easy ending. |
+| **K'Town · 6:45** | A library book returned nine years late. Henry keeps watch. |
+| **Emmy's question** | Which book gave you a song? |
+
+### Auf Deutsch
+
+Ein Freund schenkte Eric Clapton Nizamis persisches Gedicht „Layla und Madschnun“. Der Titel von „Layla“ (1970) stammt daher, der Song gilt Pattie Boyd, die 1979 Claptons Frau wurde. In K'Town wird ein Bibliotheksbuch neun Jahre zu spät zurückgebracht, Henry hält Wache.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Layla |
+| **Band** | Derek and the Dominos |
+| **Album** | Layla and Other Assorted Love Songs |
+| **Released · Erschienen** | 1970 |
+| **In short · Kurz** | A book as a present. A song as the answer. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hurt
+
+**Johnny Cash** · *2002 · American Recordings*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A phone call before the recording.
+
+### The story · Die Geschichte
+
+The early 2000s. Producer Rick Rubin keeps sending Johnny Cash CDs full of songs to consider. „Hurt“, written by Trent Reznor of Nine Inch Nails, draws no reaction, so Rubin puts it first on the next disc. Before Cash records it for American IV in 2002, Rubin calls Reznor to ask how he would feel. Reznor has said it felt strange at first, "like someone kissing your girlfriend".
+
+In K'Town the oldest coat on the station's coat rack gets a new owner this morning. It fits better than the first one did. Henry nods.
+
+**Emmy asks:** Whose song did you make your own?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A phone call before the recording. |
+| **American IV · 2002** | Producer Rick Rubin sends Johnny Cash CDs. |
+| **Track one** | No reaction. So the song goes first. |
+| **The permission** | Rubin asks Trent Reznor how he would feel. |
+| **K'Town · 6:45** | The Council's oldest coat on a new owner. Henry nods. |
+| **Emmy's question** | Whose song did you make your own? |
+
+### Auf Deutsch
+
+Rick Rubin schickte Johnny Cash immer wieder CDs, „Hurt“ von Trent Reznor weckte erst keine Reaktion und kam deshalb an den Anfang der nächsten. Vor der Aufnahme fragte Rubin bei Reznor nach; der fand es zuerst seltsam. In K'Town bekommt der älteste Mantel am Bahnhof einen neuen Besitzer, Henry nickt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hurt |
+| **Band** | Johnny Cash |
+| **Album** | American IV: The Man Comes Around |
+| **Released · Erschienen** | 2002 |
+| **In short · Kurz** | A phone call before the recording. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Wuthering Heights
 
 **Kate Bush** · *1978 · EMI · UK #1*

@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Thursday 3 December 2026 | **[Under Pressure](../stories/under-pressure-queen-david-bowie.md)** | Queen & David Bowie | A visitor at the studio door. Nobody booked him. |
+| Thursday 3 December 2026 | **[Stand by Me](../stories/stand-by-me-ben-e-king.md)** | Ben E. King | A song from 1961 gets a second morning. |
+| Thursday 3 December 2026 | **[Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md)** | Sinéad O'Connor | A song nobody played. For five years. |
+| Thursday 3 December 2026 | **[Layla](../stories/layla-derek-and-the-dominos.md)** | Derek and the Dominos | A book as a present. A song as the answer. |
+| Thursday 3 December 2026 | **[Hurt](../stories/hurt-johnny-cash.md)** | Johnny Cash | A phone call before the recording. |
 | Wednesday 2 December 2026 | **[Wuthering Heights](../stories/wuthering-heights-kate-bush.md)** | Kate Bush | One night in March. A full moon in the window. |
 | Wednesday 2 December 2026 | **[Tubular Bells](../stories/tubular-bells-mike-oldfield.md)** | Mike Oldfield | Record number one of a brand-new label. |
 | Wednesday 2 December 2026 | **[The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md)** | The Tokens | The song is older than it sounds. |

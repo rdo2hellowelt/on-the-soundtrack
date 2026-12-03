@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Under Pressure · Queen & David Bowie](stories/under-pressure-queen-david-bowie.md) · *1981 · EMI · UK #1*
+- [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*
+- [Nothing Compares 2 U · Sinéad O'Connor](stories/nothing-compares-2-u-sinead-o-connor.md) · *1990 · Ensign · US #1*
+- [Layla · Derek and the Dominos](stories/layla-derek-and-the-dominos.md) · *1970 · Atco*
+- [Hurt · Johnny Cash](stories/hurt-johnny-cash.md) · *2002 · American Recordings*
 - [Wuthering Heights · Kate Bush](stories/wuthering-heights-kate-bush.md) · *1978 · EMI · UK #1*
 - [The Lion Sleeps Tonight · The Tokens](stories/the-lion-sleeps-tonight-the-tokens.md) · *1961 · RCA Victor · US #1*
 - [Teenage Kicks · The Undertones](stories/teenage-kicks-the-undertones.md) · *1978 · Good Vibrations · UK #31*
@@ -67,6 +72,7 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [Under Pressure · Queen & David Bowie](stories/under-pressure-queen-david-bowie.md) · *1981 · EMI · UK #1*
 - [Tubular Bells · Mike Oldfield](stories/tubular-bells-mike-oldfield.md) · *1973 · Virgin Records · US #7*
 - [Sweet Dreams (Are Made of This) · Eurythmics](stories/sweet-dreams-are-made-of-this-eurythmics.md) · *1983 · RCA · US #1*
 - [Ring of Fire · Johnny Cash](stories/ring-of-fire-johnny-cash.md) · *1963 · Columbia · US Country #1*
@@ -110,6 +116,8 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Nothing Compares 2 U · Sinéad O'Connor](stories/nothing-compares-2-u-sinead-o-connor.md) · *1990 · Ensign · US #1*
+- [Hurt · Johnny Cash](stories/hurt-johnny-cash.md) · *2002 · American Recordings*
 - [The Lion Sleeps Tonight · The Tokens](stories/the-lion-sleeps-tonight-the-tokens.md) · *1961 · RCA Victor · US #1*
 - [Red Red Wine · UB40](stories/red-red-wine-ub40.md) · *1983 · DEP International · UK #1*
 - [Rapper's Delight · The Sugarhill Gang](stories/rapper-s-delight-the-sugarhill-gang.md) · *1979 · Sugar Hill Records · US #36*
@@ -139,6 +147,7 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*
 - [Wuthering Heights · Kate Bush](stories/wuthering-heights-kate-bush.md) · *1978 · EMI · UK #1*
 - [Tubular Bells · Mike Oldfield](stories/tubular-bells-mike-oldfield.md) · *1973 · Virgin Records · US #7*
 - [Take On Me · a-ha](stories/take-on-me-a-ha.md) · *1985 · Warner Bros. · US #1*
