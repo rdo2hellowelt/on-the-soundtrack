@@ -25,3 +25,13 @@ Good morning from Emmy. Door 1. Platform one, special train to Konstanz. The fog
 Door 2. Karlsruhe was drawn, not built: in 1715 a margrave put his palace in the middle and let 32 straight streets fan out like ruler lines. From our battered 1990s double-decker, the intercom is broken as usual — only the black-and-yellow LCD ticker above the stairs stutters something illegible, until Emmy's voice breaks through anyway. Then the city lets go, and the fog takes over. 🌫️
 
 > Türchen 2. Karlsruhe wurde nicht gebaut, sondern mit dem Lineal gezogen: 1715 stellte ein Markgraf sein Schloss in die Mitte und ließ 32 Straßen wie Fächerrippen davon ausgehen. In unserem verwohnten 90er-Doppelstock-RE2 ist die Sprechanlage wie immer defekt – nur das schwarze LCD-Laufband mit gelber Schrift an den Treppen stottert irgendwas Unleserliches, bis Emmys Stimme trotzdem durchkommt. Dann lässt die Stadt los, und der Nebel übernimmt.
+
+---
+
+## Door 3 · Rastatt
+
+*Thursday 3 December 2026 · 06:45* · Song: **moderne Regional-Optik**
+
+Door 3. Rastatt. A baroque palace built to look like Versailles, which is ambitious when you're looking at it through fresh spray paint on the train window. Someone tagged the outside carriage overnight; Hans insists it's "modern regional branding". Three seconds of palace, then sheep. More sheep. 🐑
+
+> Türchen 3. Rastatt. Ein Barockschloss, das aussehen sollte wie Versailles – mutig, wenn man es durch frische Sprühfarbe auf der Zugscheibe betrachtet. Irgendwer hat über Nacht den Waggon getaggt; Hans nennt es „moderne Regional-Optik“. Drei Sekunden Schloss, dann Schafe. Noch mehr Schafe.
