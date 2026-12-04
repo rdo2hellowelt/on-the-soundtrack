@@ -35,3 +35,13 @@ Door 2. Karlsruhe was drawn, not built: in 1715 a margrave put his palace in the
 Door 3. Rastatt. A baroque palace built to look like Versailles, which is ambitious when you're looking at it through fresh spray paint on the train window. Someone tagged the outside carriage overnight; Hans insists it's "modern regional branding". Three seconds of palace, then sheep. More sheep. 🐑
 
 > Türchen 3. Rastatt. Ein Barockschloss, das aussehen sollte wie Versailles – mutig, wenn man es durch frische Sprühfarbe auf der Zugscheibe betrachtet. Irgendwer hat über Nacht den Waggon getaggt; Hans nennt es „moderne Regional-Optik“. Drei Sekunden Schloss, dann Schafe. Noch mehr Schafe.
+
+---
+
+## Door 4 · Baden-Baden
+
+*Friday 4 December 2026 · 06:45* · Song: **Baden-Baden (RE2)**
+
+Door 4. Baden-Baden. Hot water comes out of the hill at seventy degrees, followed by a casino and three ladies in fur coats on the platform staring at our graffiti-covered 90s carriage as if it were contagious. Nobody tells them what the compartment looks like when the lights flicker. Dark Black Forest ahead. ♨️
+
+> Türchen 4. Baden-Baden. Siebzig Grad heißes Wasser aus dem Berg, dazu ein Casino und drei Damen im Pelzmantel am Bahnsteig, die unseren besprühten 90er-Waggon anstarren, als wäre er ansteckend. Zum Glück wissen sie nicht, wie das Abteil aussieht, wenn kurz das Licht flackert. Vor uns wird der Schwarzwald dunkel.
