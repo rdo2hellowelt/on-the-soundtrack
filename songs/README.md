@@ -20,12 +20,13 @@
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
-| **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) |
+| **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
+| **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
@@ -51,11 +52,13 @@
 | **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
 | **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
+| **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
+| **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
-| **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) |
+| **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |

@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Where Is My Mind?
+
+**Pixies** · *1988 · 4AD*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A very small fish. A very big song.
+
+### The story · Die Geschichte
+
+Puerto Rico, years before the album. Black Francis, the singer of the Pixies, goes diving in the Caribbean and is trailed by a small fish. He told Select magazine in 1997 that it inspired the song, which ended up on the 1988 album Surfer Rosa. In 1999 it plays over the final scene of the film Fight Club and finds a second, much bigger audience.
+
+In K'Town the pond in the park is quiet this morning. Henry stares at a duck. The duck stares back. Nobody says anything.
+
+**Emmy asks:** What small thing has followed you around for years?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A very small fish. A very big song. |
+| **Puerto Rico** | Black Francis goes diving in the Caribbean. |
+| **Underwater** | A small fish keeps following him. |
+| **1988** | The idea becomes a song on Surfer Rosa. |
+| **K'Town · 6:45** | The pond in the park. Henry stares at a duck. |
+| **Emmy's question** | What small thing followed you home? |
+
+### Auf Deutsch
+
+Puerto Rico: Black Francis, Sänger der Pixies, tauchte in der Karibik und wurde von einem kleinen Fisch verfolgt. 1997 sagte er dem Magazin Select, das habe den Song angeregt, der 1988 auf „Surfer Rosa“ erschien. 1999 lief er im Schlussbild von „Fight Club“. In K'Town starrt Henry im Park eine Ente an, die Ente starrt zurück.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Where Is My Mind? |
+| **Band** | Pixies |
+| **Album** | Surfer Rosa |
+| **Released · Erschienen** | 1988 |
+| **In short · Kurz** | A very small fish. A very big song. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Sound of Silence
+
+**Simon & Garfunkel** · *1965 · Columbia · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A flop with a guitar. Then a new band.
+
+### The story · Die Geschichte
+
+New York, 1965. Simon & Garfunkel's quiet folk record has flopped and the duo has gone their separate ways. Then producer Tom Wilson takes the acoustic recording back into a studio and adds electric guitar, bass and drums, without the two of them in the room. Released as a single, it climbs to number one in the US.
+
+In K'Town the radio at the bakery is turned up a notch this morning. Henry sits in front of it, very still, and says nothing.
+
+**Emmy asks:** What did someone once add to your work without asking, and was it better?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A flop with a guitar. Then a new band. |
+| **1964** | A quiet folk record that nobody buys. |
+| **1965 · New York** | Producer Tom Wilson adds electric guitar and drums. |
+| **Without them** | Simon and Garfunkel are not in the room. |
+| **K'Town · 6:45** | Henry hears the radio and the room fills up. |
+| **Emmy's question** | What did someone add to your work, uninvited? |
+
+### Auf Deutsch
+
+New York 1965: Das leise Folk-Album von Simon & Garfunkel war durchgefallen. Produzent Tom Wilson legte E-Gitarre, Bass und Schlagzeug unter die Aufnahme, ohne die beiden. Als Single wurde sie in den USA Nummer eins. In K'Town läuft das Radio beim Bäcker lauter, Henry sitzt still davor.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Sound of Silence |
+| **Band** | Simon & Garfunkel |
+| **Album** | Sounds of Silence |
+| **Released · Erschienen** | 1965 |
+| **In short · Kurz** | A flop with a guitar. Then a new band. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Chain
+
+**Fleetwood Mac** · *1977 · Warner Bros.*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Five people. One song from scraps.
+
+### The story · Die Geschichte
+
+California, 1976–77. Fleetwood Mac are making Rumours while their relationships are falling apart. „The Chain“ begins as a Christine McVie song called „Keep Me There“ and is stitched together from pieces recorded at different times, with Lindsey Buckingham arranging the bits into one track. It is the only Fleetwood Mac song credited to all five members of that line-up.
+
+In K'Town someone finds Henry's lead, a scarf and a tie in the same kitchen drawer and makes a morning out of it. Henry does not comment.
+
+**Emmy asks:** What have you built out of leftovers?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Five people. One song from scraps. |
+| **1976–77** | Fleetwood Mac record Rumours, relationships falling apart. |
+| **Spare parts** | Pieces of tape from different sessions. |
+| **Lindsey** | Buckingham stitches the bits into one song. |
+| **K'Town · 6:45** | Henry's lead, a tie, a scarf. All found in one drawer. |
+| **Emmy's question** | What did you build from leftovers? |
+
+### Auf Deutsch
+
+Kalifornien 1976/77: Fleetwood Mac nehmen „Rumours“ auf, während die Beziehungen zerbrechen. „The Chain“ beginnt als Christine-McVie-Stück „Keep Me There“ und wird aus Aufnahmeschnipseln zusammengesetzt; Lindsey Buckingham ordnet sie zu einem Stück. Es ist der einzige Song der Band, bei dem alle fünf als Autoren stehen. In K'Town findet jemand Henrys Leine, Schal und Krawatte in derselben Schublade.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Chain |
+| **Band** | Fleetwood Mac |
+| **Album** | Rumours |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | Five people. One song from scraps. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Heroes
+
+**David Bowie** · *1977 · RCA*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A studio by a wall. A kiss in the cold.
+
+### The story · Die Geschichte
+
+West Berlin, summer 1977. David Bowie and his producer Tony Visconti are recording at Hansa studio, close to the Berlin Wall. Bowie later said the song grew out of two lovers he saw kissing by the Wall: Visconti and a German woman. Visconti, who was married at the time, has since said it was himself and Antonia Maass, and that Bowie had kept his secret for years.
+
+In K'Town, platform 1, 6:45. A couple says goodbye with a very quick kiss. Henry looks at his paws.
+
+**Emmy asks:** Where did you last kiss someone goodbye?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A studio by a wall. A kiss in the cold. |
+| **West Berlin · 1977** | Bowie records at Hansa, close to the Berlin Wall. |
+| **Summer 1977** | Producer Tony Visconti kisses a woman by the Wall. |
+| **Bowie sees it** | He writes the song about two lovers there. |
+| **K'Town · 6:45** | Platform 1, a quick kiss. Henry looks at his paws. |
+| **Emmy's question** | Where did you kiss someone goodbye? |
+
+### Auf Deutsch
+
+Berlin, Sommer 1977: Bowie nahm mit Tony Visconti im Hansa-Studio nahe der Mauer auf. Die beiden Liebenden an der Mauer, sagte Bowie, seien Visconti und eine Deutsche gewesen. Visconti bestätigte später: Das war er selbst, mit Antonia Maass. Auf Gleis 1 in K'Town verabschiedet sich ein Paar sehr kurz, Henry schaut auf seine Pfoten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Heroes |
+| **Band** | David Bowie |
+| **Album** | "Heroes" |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | A studio by a wall. A kiss in the cold. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Hans Müller |
+
+---
+
+## 🎙️ Because the Night
+
+**Patti Smith Group** · *1978 · Arista · US #13*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> An unfinished song. A phone that won't ring.
+
+### The story · Die Geschichte
+
+1977. Bruce Springsteen has the music and the chorus of an unfinished song, and producer Jimmy Iovine brings the demo to Patti Smith. She writes the verses in one night while waiting for a call from Fred „Sonic“ Smith. When the phone rings near midnight, the words are done. Released in 1978 on Easter, it reaches number 13 in the US, and she and Fred marry in 1983.
+
+In K'Town the landline in the hall hasn't rung for days. Henry lies in front of it like a guard.
+
+**Emmy asks:** What did you write while you were waiting for a call?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | An unfinished song. A phone that won't ring. |
+| **1977** | Bruce Springsteen has music and a chorus. No verses. |
+| **Jimmy Iovine** | The producer carries the demo to Patti Smith. |
+| **One night** | She waits for a call from Fred „Sonic“ Smith. |
+| **K'Town · 6:45** | The landline in the hall. Henry guards it. |
+| **Emmy's question** | What did you write while waiting? |
+
+### Auf Deutsch
+
+1977: Bruce Springsteen hatte Musik und Refrain eines unfertigen Songs, Produzent Jimmy Iovine brachte das Demo zu Patti Smith. Sie schrieb die Strophen in einer Nacht, während sie auf einen Anruf von Fred „Sonic“ Smith wartete. Als das Telefon kurz vor Mitternacht klingelte, war der Text fertig. 1978 erschien der Song auf „Easter“ (US-Platz 13); 1983 heirateten die beiden. In K'Town liegt Henry vor dem Flurtelefon.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Because the Night |
+| **Band** | Patti Smith Group |
+| **Album** | Easter |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | An unfinished song. A phone that won't ring. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Under Pressure
 
 **Queen & David Bowie** · *1981 · EMI · UK #1*

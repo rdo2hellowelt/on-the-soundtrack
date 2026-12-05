@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Saturday 5 December 2026 | **[Where Is My Mind?](../stories/where-is-my-mind-pixies.md)** | Pixies | A very small fish. A very big song. |
+| Saturday 5 December 2026 | **[The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md)** | Simon & Garfunkel | A flop with a guitar. Then a new band. |
+| Saturday 5 December 2026 | **[The Chain](../stories/the-chain-fleetwood-mac.md)** | Fleetwood Mac | Five people. One song from scraps. |
+| Saturday 5 December 2026 | **[Heroes](../stories/heroes-david-bowie.md)** | David Bowie | A studio by a wall. A kiss in the cold. |
+| Saturday 5 December 2026 | **[Because the Night](../stories/because-the-night-patti-smith-group.md)** | Patti Smith Group | An unfinished song. A phone that won't ring. |
 | Thursday 3 December 2026 | **[Under Pressure](../stories/under-pressure-queen-david-bowie.md)** | Queen & David Bowie | A visitor at the studio door. Nobody booked him. |
 | Thursday 3 December 2026 | **[Stand by Me](../stories/stand-by-me-ben-e-king.md)** | Ben E. King | A song from 1961 gets a second morning. |
 | Thursday 3 December 2026 | **[Space Oddity](../stories/space-oddity-david-bowie.md)** | David Bowie | A single about space. Released at the right week. |

@@ -27,6 +27,10 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
+- [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
+- [Heroes · David Bowie](stories/heroes-david-bowie.md) · *1977 · RCA*
+- [Because the Night · Patti Smith Group](stories/because-the-night-patti-smith-group.md) · *1978 · Arista · US #13*
 - [Under Pressure · Queen & David Bowie](stories/under-pressure-queen-david-bowie.md) · *1981 · EMI · UK #1*
 - [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*
 - [Space Oddity · David Bowie](stories/space-oddity-david-bowie.md) · *1969 · Philips · UK #5*
@@ -76,6 +80,9 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
+- [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
+- [Heroes · David Bowie](stories/heroes-david-bowie.md) · *1977 · RCA*
 - [Under Pressure · Queen & David Bowie](stories/under-pressure-queen-david-bowie.md) · *1981 · EMI · UK #1*
 - [Axel F · Harold Faltermeyer](stories/axel-f-harold-faltermeyer.md) · *1984 · MCA*
 - [Tubular Bells · Mike Oldfield](stories/tubular-bells-mike-oldfield.md) · *1973 · Virgin Records · US #7*
@@ -124,6 +131,8 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
+- [Because the Night · Patti Smith Group](stories/because-the-night-patti-smith-group.md) · *1978 · Arista · US #13*
 - [Nothing Compares 2 U · Sinéad O'Connor](stories/nothing-compares-2-u-sinead-o-connor.md) · *1990 · Ensign · US #1*
 - [Hurt · Johnny Cash](stories/hurt-johnny-cash.md) · *2002 · American Recordings*
 - [The Lion Sleeps Tonight · The Tokens](stories/the-lion-sleeps-tonight-the-tokens.md) · *1961 · RCA Victor · US #1*
@@ -155,6 +164,7 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
 - [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*
 - [Space Oddity · David Bowie](stories/space-oddity-david-bowie.md) · *1969 · Philips · UK #5*
 - [Axel F · Harold Faltermeyer](stories/axel-f-harold-faltermeyer.md) · *1984 · MCA*

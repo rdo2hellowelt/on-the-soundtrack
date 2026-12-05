@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Stand by Me · Ben E. King](stand-by-me-ben-e-king.md) →
+**Read on · Weiterlesen:** ← [Because the Night · Patti Smith Group](because-the-night-patti-smith-group.md) · [📖 Contents · Inhalt](../README.md) · [Stand by Me · Ben E. King](stand-by-me-ben-e-king.md) →

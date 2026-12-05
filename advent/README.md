@@ -45,3 +45,13 @@ Door 3. Rastatt. A baroque palace built to look like Versailles, which is ambiti
 Door 4. Baden-Baden. Hot water comes out of the hill at seventy degrees, followed by a casino and three ladies in fur coats on the platform staring at our graffiti-covered 90s carriage as if it were contagious. Nobody tells them what the compartment looks like when the lights flicker. Dark Black Forest ahead. ♨️
 
 > Türchen 4. Baden-Baden. Siebzig Grad heißes Wasser aus dem Berg, dazu ein Casino und drei Damen im Pelzmantel am Bahnsteig, die unseren besprühten 90er-Waggon anstarren, als wäre er ansteckend. Zum Glück wissen sie nicht, wie das Abteil aussieht, wenn kurz das Licht flackert. Vor uns wird der Schwarzwald dunkel.
+
+---
+
+## Door 5 · Bühl
+
+*Saturday 5 December 2026 · 06:45* · Song: **Bühl (RE2)**
+
+Door 5. Bühl, plum country. Up on the hill, Windeck Castle watches the trains without a roof, which frankly still looks warmer than our vestibule. Someone left a paper bag of plums on seat 42. Henry doesn't ask questions; Hans blames the timetable. Who left them? 👇
+
+> Türchen 5. Bühl, Zwetschgenland. Oben auf dem Berg schaut die Ruine Windeck ohne Dach auf die Gleise – sieht trotzdem gemütlicher aus als unser Einstiegsbereich. Auf Platz 42 liegt plötzlich eine Tüte Zwetschgen. Henry stellt keine Fragen, Hans schiebt es auf den Fahrplan. Wer war's?
