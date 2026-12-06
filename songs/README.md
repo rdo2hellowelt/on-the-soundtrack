@@ -5,4 +5,72 @@
 **EN:** Every song so far, by artist.
 **DE:** Alle bisherigen Lieder, nach Interpret.
 
-*Coming soon · Bald.*
+| Artist | Songs |
+| :-- | :-- |
+| **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
+| **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
+| **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
+| **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
+| **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) |
+| **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
+| **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
+| **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
+| **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
+| **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
+| **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
+| **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
+| **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
+| **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
+| **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
+| **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
+| **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
+| **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
+| **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
+| **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
+| **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
+| **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
+| **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
+| **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
+| **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
+| **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
+| **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
+| **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
+| **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
+| **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
+| **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
+| **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
+| **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
+| **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
+| **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
+| **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
+| **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
+| **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
+| **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
+| **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |
+| **Nick Cave & the Bad Seeds** | [Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md) |
+| **Nicolas Binder** | [Moment](../stories/moment-nicolas-binder.md) |
+| **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
+| **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
+| **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
+| **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
+| **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
+| **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
+| **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
+| **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
+| **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
+| **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
+| **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
+| **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
+| **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
+| **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
+| **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |
+| **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
+| **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
+| **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
+| **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
+| **Toto** | [Africa](../stories/africa-toto.md) |
+| **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
+| **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
+| **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
+| **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
+| **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |

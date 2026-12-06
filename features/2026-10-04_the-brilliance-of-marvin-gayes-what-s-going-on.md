@@ -70,4 +70,4 @@ A song, a detail, a story. This piece is part of Emmy from the Council’s ongoi
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) →
+**Read on · Weiterlesen:** ← [If It's Monday Morning · Lee Hazlewood](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) · [📖 Contents · Inhalt](../README.md) · [Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md) →
