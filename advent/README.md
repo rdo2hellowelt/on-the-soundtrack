@@ -55,3 +55,13 @@ Door 4. Baden-Baden. Hot water comes out of the hill at seventy degrees, followe
 Door 5. Bühl, plum country. Up on the hill, Windeck Castle watches the trains without a roof, which frankly still looks warmer than our vestibule. Someone left a paper bag of plums on seat 42. Henry doesn't ask questions; Hans blames the timetable. Who left them? 👇
 
 > Türchen 5. Bühl, Zwetschgenland. Oben auf dem Berg schaut die Ruine Windeck ohne Dach auf die Gleise – sieht trotzdem gemütlicher aus als unser Einstiegsbereich. Auf Platz 42 liegt plötzlich eine Tüte Zwetschgen. Henry stellt keine Fragen, Hans schiebt es auf den Fahrplan. Wer war's?
+
+---
+
+## Door 6 · Achern
+
+*Sunday 6 December 2026 · 06:45* · Song: **Achern (RE2)**
+
+Door 6, St Nicholas Day. Achern. There's a muddy boot by the carriage door and for once it's not part of the Assideck projection. Up in the hills sits the Mummelsee, full of mist and water spirits. Check your boots — and yes, LP 2 is out today. 🥾
+
+> Türchen 6, Nikolaustag. Achern. An der Waggontür steht ein einsamer Stiefel, und ausnahmsweise gehört er nicht zur Assideck-Projektion. Oben im Nebel liegt der Mummelsee samt Wassergeistern. Schaut in eure Stiefel – und ja, LP 2 ist heute draußen.

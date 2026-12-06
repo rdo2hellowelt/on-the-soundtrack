@@ -2,148 +2,32 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
-
-## #
-
-- **[99 Luftballons](stories/99-luftballons-nena.md)** · Nena · *Emmy's 6:45*
-
-## A
-
-- **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
-- **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
+[B](#b) · [G](#g) · [P](#p) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## B
 
-- **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
-- **[Because the Night](stories/because-the-night-patti-smith-group.md)** · Patti Smith Group · *Emmy's 6:45*
-- **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
-
-## C
-
-- **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
-- **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
-- **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
-
-## D
-
-- **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
-- **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
-
-## F
-
-- **[Folsom Prison Blues](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md)** · Johnny Cash · *Emmy's 6:45*
 
 ## G
 
-- **[Gangsta's Paradise](stories/gangsta-s-paradise-coolio.md)** · Coolio · *Emmy's 6:45*
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
-- **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
-
-## H
-
-- **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
-- **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
-- **[Heroes](stories/heroes-david-bowie.md)** · David Bowie · *Emmy's 6:45*
-- **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
-- **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
-- **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
-- **[Hurt](stories/hurt-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
-
-## I
-
-- **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
-- **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
-- **[Ice Ice Baby](stories/ice-ice-baby-vanilla-ice.md)** · Vanilla Ice · *Emmy's 6:45*
-- **[If It's Monday Morning](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md)** · Lee Hazlewood · *Emmy's 6:45*
-- **[In the Air Tonight](stories/in-the-air-tonight-phil-collins.md)** · Phil Collins · *Emmy's 6:45*
-- **[Into My Arms](stories/into-my-arms-nick-cave-the-bad-seeds.md)** · Nick Cave & the Bad Seeds · *Emmy's 6:45*
-
-## J
-
-- **[Jolene](stories/jolene-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
-
-## L
-
-- **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
-- **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
-- **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
-- **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
-- **[Louie Louie](stories/louie-louie-the-kingsmen.md)** · The Kingsmen · *Emmy's 6:45*
-
-## M
-
-- **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
-- **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
-- **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
-- **[Moon River](stories/moon-river-henry-mancini.md)** · Henry Mancini · *Emmy's 6:45*
-- **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
-- **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
-- **[Mrs. Robinson](stories/mrs-robinson-the-lemonheads.md)** · The Lemonheads · *Emmy's 6:45*
-
-## N
-
-- **[Nothing Compares 2 U](stories/nothing-compares-2-u-sinead-o-connor.md)** · Sinéad O'Connor · *Emmy's 6:45*
 
 ## P
 
-- **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
-- **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
-
-## R
-
-- **[Rapper's Delight](stories/rapper-s-delight-the-sugarhill-gang.md)** · The Sugarhill Gang · *Emmy's 6:45*
-- **[Red Red Wine](stories/red-red-wine-ub40.md)** · UB40 · *Emmy's 6:45*
-- **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
-- **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
-- **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
-
-## S
-
-- **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
-- **[Seven Nation Army](stories/seven-nation-army-the-white-stripes.md)** · The White Stripes · *Emmy's 6:45*
-- **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
-- **[Smells Like Teen Spirit](stories/smells-like-teen-spirit-nirvana.md)** · Nirvana · *Emmy's 6:45*
-- **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
-- **[The Sound of Silence](stories/the-sound-of-silence-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
-- **[Space Oddity](stories/space-oddity-david-bowie.md)** · David Bowie · *Emmy's 6:45*
-- **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
-- **[Stand by Me](stories/stand-by-me-ben-e-king.md)** · Ben E. King · *Emmy's 6:45*
-- **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
-- **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
-- **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
 
 ## T
 
-- **[Tainted Love](stories/tainted-love-soft-cell.md)** · Soft Cell · *Emmy's 6:45*
-- **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
-- **[Take On Me](stories/take-on-me-a-ha.md)** · a-ha · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
-- **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
-- **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
-- **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
-- **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
 
 ## U
 
-- **[Unchained Melody](stories/unchained-melody-the-righteous-brothers.md)** · The Righteous Brothers · *Emmy's 6:45*
-- **[Under Pressure](stories/under-pressure-queen-david-bowie.md)** · Queen & David Bowie · *Emmy's 6:45*
 - **[The Unseen Revolution: How Tracy Chapman’s Song Traps Us in a Loop of Hope](features/2026-01-28_the-unseen-revolution-how-tracy-chapmans-song-traps-us-in-a-loop-of-hope.md)** · *Long read*
 
 ## V
 
 - **[The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](features/2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md)** · *Long read*
-- **[Video Killed the Radio Star](stories/video-killed-the-radio-star-the-buggles.md)** · The Buggles · *Emmy's 6:45*
 
 ## W
 
-- **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
-- **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
-- **[Wuthering Heights](stories/wuthering-heights-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
-
-## Y
-
-- **[Yesterday](stories/yesterday-the-beatles.md)** · The Beatles · *Emmy's 6:45*
