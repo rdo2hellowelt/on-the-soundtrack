@@ -12,10 +12,12 @@
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
 | **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) |
+| **Bee Gees** | [Stayin' Alive](../stories/stayin-alive-bee-gees.md) |
 | **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
+| **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
@@ -23,6 +25,7 @@
 | **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
+| **Dick Dale** | [Misirlou](../stories/misirlou-dick-dale.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
@@ -34,6 +37,7 @@
 | **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
+| **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
@@ -58,6 +62,7 @@
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
+| **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |

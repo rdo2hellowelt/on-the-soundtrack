@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 6 December 2026 | **[Stayin' Alive](../stories/stayin-alive-bee-gees.md)** | Bee Gees | A disco hit with a second job. |
+| Sunday 6 December 2026 | **[Misirlou](../stories/misirlou-dick-dale.md)** | Dick Dale | A surf song from the Mediterranean. |
+| Sunday 6 December 2026 | **[Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md)** | Carl Douglas | The A-side is done. Ten minutes left. |
+| Sunday 6 December 2026 | **[(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md)** | The Rolling Stones | Press record. Fall asleep. |
+| Sunday 6 December 2026 | **[All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md)** | Jimi Hendrix | A cover the author learned from. |
 | Saturday 5 December 2026 | **[Where Is My Mind?](../stories/where-is-my-mind-pixies.md)** | Pixies | A very small fish. A very big song. |
 | Saturday 5 December 2026 | **[The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md)** | Simon & Garfunkel | A flop with a guitar. Then a new band. |
 | Saturday 5 December 2026 | **[The Chain](../stories/the-chain-fleetwood-mac.md)** | Fleetwood Mac | Five people. One song from scraps. |

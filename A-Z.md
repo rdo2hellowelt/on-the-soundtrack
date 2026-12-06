@@ -2,7 +2,7 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
@@ -11,6 +11,7 @@
 ## A
 
 - **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
+- **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
 ## B
@@ -53,6 +54,7 @@
 
 ## I
 
+- **[(I Can't Get No) Satisfaction](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md)** · The Rolling Stones · *Emmy's 6:45*
 - **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 - **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
 - **[Ice Ice Baby](stories/ice-ice-baby-vanilla-ice.md)** · Vanilla Ice · *Emmy's 6:45*
@@ -63,6 +65,10 @@
 ## J
 
 - **[Jolene](stories/jolene-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
+
+## K
+
+- **[Kung Fu Fighting](stories/kung-fu-fighting-carl-douglas.md)** · Carl Douglas · *Emmy's 6:45*
 
 ## L
 
@@ -76,6 +82,7 @@
 
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
+- **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
 - **[Moon River](stories/moon-river-henry-mancini.md)** · Henry Mancini · *Emmy's 6:45*
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
@@ -111,6 +118,7 @@
 - **[Space Oddity](stories/space-oddity-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
 - **[Stand by Me](stories/stand-by-me-ben-e-king.md)** · Ben E. King · *Emmy's 6:45*
+- **[Stayin' Alive](stories/stayin-alive-bee-gees.md)** · Bee Gees · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 - **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*

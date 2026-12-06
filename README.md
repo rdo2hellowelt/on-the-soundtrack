@@ -27,6 +27,7 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [(I Can't Get No) Satisfaction · The Rolling Stones](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) · *1965 · Decca (UK) / London (US) · US #1*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
 - [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
 - [Heroes · David Bowie](stories/heroes-david-bowie.md) · *1977 · RCA*
@@ -80,6 +81,7 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [All Along the Watchtower · Jimi Hendrix](stories/all-along-the-watchtower-jimi-hendrix.md) · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
 - [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
 - [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
 - [Heroes · David Bowie](stories/heroes-david-bowie.md) · *1977 · RCA*
@@ -107,6 +109,8 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Stayin' Alive · Bee Gees](stories/stayin-alive-bee-gees.md) · *1977 · RSO · US #1, UK #4*
+- [Kung Fu Fighting · Carl Douglas](stories/kung-fu-fighting-carl-douglas.md) · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*
 - [Smells Like Teen Spirit · Nirvana](stories/smells-like-teen-spirit-nirvana.md) · *1991 · DGC · US #6*
 - [Ça plane pour moi · Plastic Bertrand](stories/ca-plane-pour-moi-plastic-bertrand.md) · *1978 · RKM · UK #8*
 - [Africa · Toto](stories/africa-toto.md) · *1982 · Columbia · US #1*
@@ -131,6 +135,8 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
+- [All Along the Watchtower · Jimi Hendrix](stories/all-along-the-watchtower-jimi-hendrix.md) · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
 - [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
 - [Because the Night · Patti Smith Group](stories/because-the-night-patti-smith-group.md) · *1978 · Arista · US #13*
 - [Nothing Compares 2 U · Sinéad O'Connor](stories/nothing-compares-2-u-sinead-o-connor.md) · *1990 · Ensign · US #1*
@@ -164,6 +170,7 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
 - [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*
 - [Space Oddity · David Bowie](stories/space-oddity-david-bowie.md) · *1969 · Philips · UK #5*
@@ -187,6 +194,7 @@
 
 ### ☝️ [One-Hit Wonders](https://rdo2hellowelt.github.io/on-the-soundtrack/onehit.html)
 
+- [Kung Fu Fighting · Carl Douglas](stories/kung-fu-fighting-carl-douglas.md) · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*
 - [Ça plane pour moi · Plastic Bertrand](stories/ca-plane-pour-moi-plastic-bertrand.md) · *1978 · RKM · UK #8*
 - [Popcorn · Hot Butter](stories/popcorn-hot-butter.md) · *1972 · Musicor · US #9*
 - [Mad World · Gary Jules](stories/mad-world-gary-jules.md) · *2002 · Enjoy Records · UK #1*

@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Sound of Silence · Simon & Garfunkel](the-sound-of-silence-simon-garfunkel.md) →
+**Read on · Weiterlesen:** ← [All Along the Watchtower · Jimi Hendrix](all-along-the-watchtower-jimi-hendrix.md) · [📖 Contents · Inhalt](../README.md) · [The Sound of Silence · Simon & Garfunkel](the-sound-of-silence-simon-garfunkel.md) →

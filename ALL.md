@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Stayin' Alive
+
+**Bee Gees** · *1977 · RSO · US #1, UK #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A disco hit with a second job.
+
+### The story · Die Geschichte
+
+The Bee Gees record „Stayin' Alive“ in 1977 for Saturday Night Fever, released on RSO. It runs at about 103 beats per minute. In 2008 a study from the University of Illinois College of Medicine has people practise CPR on mannequins with the song playing, and finds it a good match for the compression rate recommended by the American Heart Association. The song reached number one in the US and number four in the UK.
+
+In K'Town Henry's heartbeat at the station stairs, 6:45 sharp, is pure disco.
+
+**Emmy asks:** Which song keeps you going?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A disco hit with a second job. |
+| **1977** | The Bee Gees write it for Saturday Night Fever. |
+| **The tempo** | About 103 beats per minute. |
+| **2008** | Illinois doctors test it for CPR on mannequins. |
+| **K'Town · 6:45** | Henry's heartbeat at the stairs: disco. |
+| **Emmy's question** | Which song keeps you going? |
+
+### Auf Deutsch
+
+„Stayin' Alive“ läuft mit etwa 103 Schlägen pro Minute. 2008 ließ eine Studie der University of Illinois Herzdruckmassage zu dem Lied an Puppen üben und fand das Tempo passend zur empfohlenen Frequenz. In K'Town schlägt Henrys Herz an der Bahnhofstreppe Disco.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Stayin' Alive |
+| **Band** | Bee Gees |
+| **Album** | Saturday Night Fever |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | A disco hit with a second job. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Misirlou
+
+**Dick Dale** · *1962 · Deltone*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A surf song from the Mediterranean.
+
+### The story · Die Geschichte
+
+Before 1930, an Eastern Mediterranean folk tune called „Misirlou“ is already known to Greek, Arab and Jewish musicians. Dick Dale grows up in a Lebanese-American family, learns it from uncles who play it on the oud, and in 1962 records it with the Del-Tones as a surf instrumental on the Deltone label. In 1994 Quentin Tarantino opens Pulp Fiction with it, and a whole new audience finds the song.
+
+K'Town has no sea at 6:45, only a doormat. Henry surfs it.
+
+**Emmy asks:** What did you inherit from the wrong coast?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A surf song from the Mediterranean. |
+| **Before 1930** | A folk tune known to Greek, Arab and Jewish players. |
+| **Dale's uncles** | Lebanese family. They play it on the oud. |
+| **California · 1962** | Dick Dale turns it into a surf instrumental. |
+| **K'Town · 6:45** | No sea anywhere near. Henry surfs the doormat. |
+| **Emmy's question** | What did you inherit from the wrong coast? |
+
+### Auf Deutsch
+
+„Misirlou“ ist eine Volksmelodie aus dem östlichen Mittelmeerraum. Dick Dale lernte sie von seinen libanesischen Onkeln auf der Oud und machte 1962 einen Surf-Klassiker daraus. 1994 eröffnete Pulp Fiction damit. In K'Town gibt es kein Meer, Henry surft auf der Fußmatte.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Misirlou |
+| **Band** | Dick Dale |
+| **Album** | Surfers' Choice |
+| **Released · Erschienen** | 1962 |
+| **In short · Kurz** | A surf song from the Mediterranean. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Kung Fu Fighting
+
+**Carl Douglas** · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The A-side is done. Ten minutes left.
+
+### The story · Die Geschichte
+
+London, 1974. Producer Biddu has recorded Carl Douglas singing „I Want to Give You My Everything“ and still needs a B-side. Douglas has a set of lyrics about the kung fu craze. The three-hour studio session is almost used up, with about ten minutes left, and the band gets two takes. The B-side, „Kung Fu Fighting“, goes to number one in the UK and in the US.
+
+In K'Town Henry looks at the long station stairs at 6:45 and decides they can wait.
+
+**Emmy asks:** What did you do in your last ten minutes?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The A-side is done. Ten minutes left. |
+| **London · 1974** | Producer Biddu needs a B-side. |
+| **The clock** | The session is nearly over. Ten minutes remain. |
+| **Two takes** | Carl Douglas sings his kung fu lyrics. |
+| **K'Town · 6:45** | Henry takes one look at the stairs. Hiya. |
+| **Emmy's question** | What did you do in your last ten minutes? |
+
+### Auf Deutsch
+
+London 1974: Nach der A-Seite blieben im Studio nur etwa zehn Minuten für die B-Seite, zwei Takes. „Kung Fu Fighting“ wurde in Großbritannien und den USA Nummer eins. In K'Town mustert Henry die Bahnhofstreppe und lässt sie warten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Kung Fu Fighting |
+| **Band** | Carl Douglas |
+| **Album** | Kung Fu Fighting and Other Great Love Songs |
+| **Released · Erschienen** | 1974 |
+| **In short · Kurz** | The A-side is done. Ten minutes left. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ (I Can't Get No) Satisfaction
+
+**The Rolling Stones** · *1965 · Decca (UK) / London (US) · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Press record. Fall asleep.
+
+### The story · Die Geschichte
+
+Florida, May 1965. Keith Richards wakes up in a hotel room with a guitar riff in his head, switches on a small tape recorder by the bed, plays it, and falls asleep again. In the morning the tape has the riff, then a long stretch of him snoring. Days later the Rolling Stones record it in Hollywood, and „Satisfaction“ goes to number one in the US.
+
+In K'Town Henry snores on platform 1 at 6:45. Nobody is recording. Not yet.
+
+**Emmy asks:** What did you almost lose by falling asleep?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Press record. Fall asleep. |
+| **Florida · 1965** | Keith Richards wakes up in a hotel with a riff. |
+| **The tape** | A small recorder by the bed. He hits record. |
+| **Next morning** | The riff, then long minutes of snoring. |
+| **K'Town · 6:45** | Henry snores on platform 1. Nobody records it. Yet. |
+| **Emmy's question** | What did you almost lose by falling asleep? |
+
+### Auf Deutsch
+
+Keith Richards wachte 1965 in einem Hotel in Florida mit einem Gitarrenriff im Kopf auf, nahm es auf einem kleinen Tonband auf und schlief wieder ein. Am Morgen war auf dem Band der Riff, danach lange Schnarchen. In K'Town schnarcht Henry auf Gleis 1, aufgenommen wird nichts.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | (I Can't Get No) Satisfaction |
+| **Band** | The Rolling Stones |
+| **Album** | Out of Our Heads (US) |
+| **Released · Erschienen** | 1965 |
+| **In short · Kurz** | Press record. Fall asleep. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ All Along the Watchtower
+
+**Jimi Hendrix** · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A cover the author learned from.
+
+### The story · Die Geschichte
+
+Bob Dylan writes „All Along the Watchtower“ in 1967 for John Wesley Harding. In January 1968 Jimi Hendrix takes it into Olympic Studios in London. Dave Mason of Traffic plays 12-string guitar. Bassist Noel Redding is unhappy with the session and leaves, so Mason plays bass too. Hendrix finishes it in New York. His version reaches number five in the UK and number twenty in the US, his only US top forty hit. In 1974 Dylan starts playing the song live, and his arrangement sounds a lot like Hendrix's.
+
+In K'Town the old signal tower by the tracks stands all along the 6:45. Henry waits beneath it.
+
+**Emmy asks:** Which cover taught you the original?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A cover the author learned from. |
+| **1967** | Bob Dylan writes it for John Wesley Harding. |
+| **London · Jan 1968** | Hendrix at Olympic Studios. Dave Mason on 12-string. |
+| **The bass** | Noel Redding walks out. Mason picks up the bass. |
+| **K'Town · 6:45** | The old signal tower by the tracks. Henry waits. |
+| **Emmy's question** | Which cover taught you the original? |
+
+### Auf Deutsch
+
+Bob Dylan schrieb das Lied 1967. Jimi Hendrix nahm es im Januar 1968 in London auf, Dave Mason spielte zwölfsaitige Gitarre und übernahm den Bass, als Noel Redding ging. Ab 1974 spielte Dylan es live in Hendrix' Art. In K'Town wartet Henry am alten Stellwerk.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | All Along the Watchtower |
+| **Band** | Jimi Hendrix |
+| **Album** | Electric Ladyland |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A cover the author learned from. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Where Is My Mind?
 
 **Pixies** · *1988 · 4AD*
