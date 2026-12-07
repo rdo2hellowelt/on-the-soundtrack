@@ -16,6 +16,9 @@
 | **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
+| **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
+| **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
+| **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
@@ -73,8 +76,10 @@
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
+| **The Tornados** | [Telstar](../stories/telstar-the-tornados.md) |
 | **Toto** | [Africa](../stories/africa-toto.md) |
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
+| **Ultravox** | [Vienna](../stories/vienna-ultravox.md) |
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |

@@ -2,7 +2,7 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
@@ -29,6 +29,7 @@
 
 ## D
 
+- **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
 
@@ -80,6 +81,7 @@
 
 ## M
 
+- **[Mack the Knife](stories/mack-the-knife-bobby-darin.md)** · Bobby Darin · *Emmy's 6:45*
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
@@ -92,6 +94,10 @@
 ## N
 
 - **[Nothing Compares 2 U](stories/nothing-compares-2-u-sinead-o-connor.md)** · Sinéad O'Connor · *Emmy's 6:45*
+
+## O
+
+- **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
 
 ## P
 
@@ -130,6 +136,7 @@
 - **[Take On Me](stories/take-on-me-a-ha.md)** · a-ha · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
+- **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 - **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
@@ -144,6 +151,7 @@
 
 - **[The Velvet Underground’s ‘Sunday Morning’: A Deceptive Sound](features/2026-03-08_the-velvet-undergrounds-sunday-morning-a-deceptive-sound.md)** · *Long read*
 - **[Video Killed the Radio Star](stories/video-killed-the-radio-star-the-buggles.md)** · The Buggles · *Emmy's 6:45*
+- **[Vienna](stories/vienna-ultravox.md)** · Ultravox · *Emmy's 6:45*
 
 ## W
 

@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Misirlou · Dick Dale](misirlou-dick-dale.md) →
+**Read on · Weiterlesen:** ← [Don't Worry, Be Happy · Bobby McFerrin](don-t-worry-be-happy-bobby-mcferrin.md) · [📖 Contents · Inhalt](../README.md) · [Misirlou · Dick Dale](misirlou-dick-dale.md) →

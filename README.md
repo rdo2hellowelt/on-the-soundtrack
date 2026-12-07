@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Vienna · Ultravox](stories/vienna-ultravox.md) · *1981 · Chrysalis · UK #2*
+- [Telstar · The Tornados](stories/telstar-the-tornados.md) · *1962 · Decca · UK #1 · US #1*
+- [Ode to Billie Joe · Bobbie Gentry](stories/ode-to-billie-joe-bobbie-gentry.md) · *1967 · Capitol · US #1*
+- [Mack the Knife · Bobby Darin](stories/mack-the-knife-bobby-darin.md) · *1959 · Atco · US #1*
+- [Don't Worry, Be Happy · Bobby McFerrin](stories/don-t-worry-be-happy-bobby-mcferrin.md) · *1988 · EMI-Manhattan · US #1*
 - [(I Can't Get No) Satisfaction · The Rolling Stones](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) · *1965 · Decca (UK) / London (US) · US #1*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
 - [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
@@ -81,6 +86,7 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [Don't Worry, Be Happy · Bobby McFerrin](stories/don-t-worry-be-happy-bobby-mcferrin.md) · *1988 · EMI-Manhattan · US #1*
 - [All Along the Watchtower · Jimi Hendrix](stories/all-along-the-watchtower-jimi-hendrix.md) · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
 - [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
 - [The Chain · Fleetwood Mac](stories/the-chain-fleetwood-mac.md) · *1977 · Warner Bros.*
@@ -109,6 +115,7 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Telstar · The Tornados](stories/telstar-the-tornados.md) · *1962 · Decca · UK #1 · US #1*
 - [Stayin' Alive · Bee Gees](stories/stayin-alive-bee-gees.md) · *1977 · RSO · US #1, UK #4*
 - [Kung Fu Fighting · Carl Douglas](stories/kung-fu-fighting-carl-douglas.md) · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*
 - [Smells Like Teen Spirit · Nirvana](stories/smells-like-teen-spirit-nirvana.md) · *1991 · DGC · US #6*
@@ -135,6 +142,7 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Mack the Knife · Bobby Darin](stories/mack-the-knife-bobby-darin.md) · *1959 · Atco · US #1*
 - [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
 - [All Along the Watchtower · Jimi Hendrix](stories/all-along-the-watchtower-jimi-hendrix.md) · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
 - [The Sound of Silence · Simon & Garfunkel](stories/the-sound-of-silence-simon-garfunkel.md) · *1965 · Columbia · US #1*
@@ -170,6 +178,7 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Ode to Billie Joe · Bobbie Gentry](stories/ode-to-billie-joe-bobbie-gentry.md) · *1967 · Capitol · US #1*
 - [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
 - [Stand by Me · Ben E. King](stories/stand-by-me-ben-e-king.md) · *1961 · Atco · UK #1*

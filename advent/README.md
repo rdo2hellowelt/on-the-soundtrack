@@ -65,3 +65,13 @@ Door 5. Bühl, plum country. Up on the hill, Windeck Castle watches the trains w
 Door 6, St Nicholas Day. Achern. There's a muddy boot by the carriage door and for once it's not part of the Assideck projection. Up in the hills sits the Mummelsee, full of mist and water spirits. Check your boots — and yes, LP 2 is out today. 🥾
 
 > Türchen 6, Nikolaustag. Achern. An der Waggontür steht ein einsamer Stiefel, und ausnahmsweise gehört er nicht zur Assideck-Projektion. Oben im Nebel liegt der Mummelsee samt Wassergeistern. Schaut in eure Stiefel – und ja, LP 2 ist heute draußen.
+
+---
+
+## Door 7 · Renchen
+
+*Monday 7 December 2026 · 06:45* · Song: **Renchen (RE2)**
+
+Door 7. Renchen. 350 years ago Grimmelshausen wrote here about a boy surviving an absurd war with sheer stubbornness. Across from Henry lies an old book without a cover, bookmark on page one. Even Hans goes quiet for ten seconds. From here on, the mountains decide. 📖
+
+> Türchen 7. Renchen. Vor 350 Jahren schrieb Grimmelshausen hier über einen Jungen, der einen völlig absurden Krieg mit sturer Gelassenheit überstand. Gegenüber von Henry liegt ein altes Buch ohne Umschlag, Lesezeichen auf Seite eins. Sogar Hans schweigt für zehn Sekunden. Ab hier übernehmen die Berge.

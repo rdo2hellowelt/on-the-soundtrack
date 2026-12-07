@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Monday 7 December 2026 | **[Vienna](../stories/vienna-ultravox.md)** | Ultravox | Four weeks in second place. Still the nation's favourite. |
+| Monday 7 December 2026 | **[Telstar](../stories/telstar-the-tornados.md)** | The Tornados | A tune named after a satellite. No words. It went round the world. |
+| Monday 7 December 2026 | **[Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md)** | Bobbie Gentry | Something was thrown from a bridge. Nobody knows what. |
+| Monday 7 December 2026 | **[Mack the Knife](../stories/mack-the-knife-bobby-darin.md)** | Bobby Darin | She forgot the words. She kept on singing. |
+| Monday 7 December 2026 | **[Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md)** | Bobby McFerrin | No guitar. No drums. Only one man's voice. |
 | Sunday 6 December 2026 | **[Stayin' Alive](../stories/stayin-alive-bee-gees.md)** | Bee Gees | A disco hit with a second job. |
 | Sunday 6 December 2026 | **[Misirlou](../stories/misirlou-dick-dale.md)** | Dick Dale | A surf song from the Mediterranean. |
 | Sunday 6 December 2026 | **[Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md)** | Carl Douglas | The A-side is done. Ten minutes left. |

@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Vienna
+
+**Ultravox** · *1981 · Chrysalis · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Four weeks in second place. Still the nation's favourite.
+
+### The story · Die Geschichte
+
+London, 1981. Ultravox's label, Chrysalis, is reluctant about „Vienna“: too long, too experimental. The band sticks to its guns and the single comes out in January. It spends four weeks at number two in the UK, held off the top by John Lennon for one week and then by Joe Dolce for three. For the 60th anniversary of the singles chart, a poll by BBC Radio 2 and the Official Charts Company names it the nation's favourite number two.
+
+In K'Town the 6:45 waits behind a freight train at the signal. Henry is calm about being second.
+
+**Emmy asks:** What do you love that never came first?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Four weeks in second place. Still the nation's favourite. |
+| **London · 1981** | The label says: too long, too experimental. Cut it. |
+| **The band** | Ultravox sticks to its guns. The single comes out in January. |
+| **The charts** | Number two, four weeks running. Number one never comes. |
+| **K'Town · 6:45** | The 6:45 waits behind a freight train. Henry is calm about being second. |
+| **Emmy's question** | What do you love that never came first? |
+
+### Auf Deutsch
+
+Ultravox' Plattenfirma hielt „Vienna“ für zu lang und zu experimentell, die Band blieb dabei. In Großbritannien stand es vier Wochen auf Platz zwei, hinter John Lennon und dann hinter Joe Dolce. Zum 60. Geburtstag der Charts wählten die Hörer es zur beliebtesten Nummer zwei aller Zeiten. In K'Town wartet der 6:45 hinter einem Güterzug, Henry nimmt es gelassen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Vienna |
+| **Band** | Ultravox |
+| **Album** | Vienna |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | Four weeks in second place. Still the nation's favourite. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Telstar
+
+**The Tornados** · *1962 · Decca · UK #1 · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A tune named after a satellite. No words. It went round the world.
+
+### The story · Die Geschichte
+
+London, 1962. Producer Joe Meek writes an instrumental inspired by the launch of a communications satellite, and The Tornados record it. In December „Telstar“ becomes the first record by a British group to reach number one in America. Then a French composer sues, saying the tune was borrowed from a film score. Meek is cleared in the end, but only after his death in 1967.
+
+In K'Town someone has screwed a satellite dish to the kiosk on platform 1 and is aiming it at the sky. Henry watches the ladder.
+
+**Emmy asks:** What was the first thing that reached you from far away?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A tune named after a satellite. No words. It went round the world. |
+| **London · 1962** | Joe Meek hears about a satellite and writes a tune for it. |
+| **The Tornados** | A band plays it. Meek produces. |
+| **December** | Number one in America. A first for a British group. |
+| **K'Town · 6:45** | A dish on the kiosk, aimed at the sky. Henry watches the ladder. |
+| **Emmy's question** | What was the first thing that reached you from far away? |
+
+### Auf Deutsch
+
+Joe Meek schrieb 1962 ein Stück, das von einem Nachrichtensatelliten inspiriert war, und die Tornados spielten es ein. Im Dezember stand „Telstar“ als erste Platte einer britischen Gruppe auf Platz eins in Amerika. Dann klagte ein französischer Komponist, und Meek wurde freigesprochen, aber erst nach seinem Tod. In K'Town zielt jemand mit einer Satellitenschüssel auf den Himmel über Gleis 1, Henry schaut der Leiter zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Telstar |
+| **Band** | The Tornados |
+| **Released · Erschienen** | 1962 |
+| **In short · Kurz** | A tune named after a satellite. No words. It went round the world. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Ode to Billie Joe
+
+**Bobbie Gentry** · *1967 · Capitol · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Something was thrown from a bridge. Nobody knows what.
+
+### The story · Die Geschichte
+
+Mississippi, 1967. Bobbie Gentry, who grew up there, writes a story about a family talking over dinner about news from the bridge, in the same tone they would use for the weather. Her record is mostly her voice and an acoustic guitar; Jimmie Haskell arranges strings that are added later. Her debut single goes to number one in America, and nine years later it becomes a film. What was thrown off the bridge? Gentry never said. She only let it be known that the point was elsewhere.
+
+In K'Town a pigeon drops something small on the footbridge at platform 1. Nobody saw what. Henry isn't telling.
+
+**Emmy asks:** What do you know that you will never tell?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Something was thrown from a bridge. Nobody knows what. |
+| **Mississippi · 1967** | Bobbie Gentry, one guitar, and a story from Mississippi. |
+| **The sound** | Her voice and her guitar. Strings are added later. |
+| **Late summer** | Her debut single goes to number one. |
+| **K'Town · 6:45** | A pigeon drops something small on the footbridge. Henry isn't telling. |
+| **Emmy's question** | What do you know that you will never tell? |
+
+### Auf Deutsch
+
+Mississippi 1967: Bobbie Gentry erzählt von einer Familie, die beim Essen über Neuigkeiten von der Brücke spricht, im Ton von Wetterbericht. Fast nur Stimme und Gitarre, die Streicher kamen später dazu. Die Debütsingle erreichte Platz eins in Amerika, neun Jahre später gab es einen Film. Was von der Brücke geworfen wurde, hat sie nie verraten. In K'Town lässt eine Taube etwas Kleines auf die Fußgängerbrücke fallen, Henry verrät nichts.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Ode to Billie Joe |
+| **Band** | Bobbie Gentry |
+| **Album** | Ode to Billie Joe |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | Something was thrown from a bridge. Nobody knows what. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mack the Knife
+
+**Bobby Darin** · *1959 · Atco · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> She forgot the words. She kept on singing.
+
+### The story · Die Geschichte
+
+Berlin, 31 August 1928. Brecht and Weill's „Threepenny Opera“ opens at the Theater am Schiffbauerdamm, with Harald Paulsen as Macheath. In 1959 Bobby Darin's version of its opening ballad reaches number one in America and wins Record of the Year. On 13 February 1960 Ella Fitzgerald sings it at the Deutschlandhalle in Berlin, forgets the words halfway through and invents the rest on the spot. It is still counted among her finest live performances.
+
+In K'Town the butcher across from the station sharpens his knives for the day. Henry keeps a polite distance.
+
+**Emmy asks:** What did you forget halfway through and make up as you went?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | She forgot the words. She kept on singing. |
+| **Berlin · 1928** | A play with songs opens at the Schiffbauerdamm. |
+| **1959** | Bobby Darin's version goes to number one in America. |
+| **Berlin · 1960** | Ella Fitzgerald sings it live and loses the words halfway. |
+| **K'Town · 6:45** | The butcher sharpens his knives. Henry keeps a polite distance. |
+| **Emmy's question** | What did you forget halfway through and make up as you went? |
+
+### Auf Deutsch
+
+Berlin 1928: Die „Dreigroschenoper“ wird uraufgeführt, Harald Paulsen spielt den Mackie Messer. 1959 erreicht Bobby Darins Version Platz eins in Amerika und gewinnt den Grammy als Record of the Year. Am 13. Februar 1960 singt Ella Fitzgerald den Song in der Berliner Deutschlandhalle, vergisst mittendrin den Text und erfindet den Rest. Bis heute zählt der Auftritt zu ihren besten. In K'Town schärft der Metzger seine Messer, Henry hält höflich Abstand.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mack the Knife |
+| **Band** | Bobby Darin |
+| **Album** | That's All |
+| **Released · Erschienen** | 1959 |
+| **In short · Kurz** | She forgot the words. She kept on singing. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Don't Worry, Be Happy
+
+**Bobby McFerrin** · *1988 · EMI-Manhattan · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No guitar. No drums. Only one man's voice.
+
+### The story · Die Geschichte
+
+California, 1988. Bobby McFerrin takes the title from the best-known saying of the Indian mystic Meher Baba, and builds the record from his own voice alone: overdubbed parts, no instruments at all. It reaches number one in America, and at the 1989 Grammys it wins Record of the Year and Song of the Year. Robin Williams and Bill Irwin appear in the video. That same year the Bush presidential campaign uses the song; McFerrin objects, and the campaign reportedly stops.
+
+In K'Town the baker whistles three notes at 6:45 and the whole queue joins in. Henry sits it out.
+
+**Emmy asks:** What have you made with nothing but yourself?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No guitar. No drums. Only one man's voice. |
+| **USA · 1988** | Bobby McFerrin takes a saying from an Indian mystic. |
+| **The recipe** | Every sound on the record is his own voice. |
+| **The charts** | Number one in America. Then Grammys, in 1989. |
+| **K'Town · 6:45** | The baker whistles three notes. The whole queue joins in. Not Henry. |
+| **Emmy's question** | What have you made with nothing but yourself? |
+
+### Auf Deutsch
+
+Bobby McFerrin nahm den Titel von einem Spruch des indischen Mystikers Meher Baba und baute die ganze Platte allein aus seiner Stimme, ohne ein einziges Instrument. 1988 Platz eins in Amerika, 1989 Grammys als Record und Song of the Year; im Video sind Robin Williams und Bill Irwin dabei. In K'Town pfeift der Bäcker um 6:45 drei Töne, die ganze Schlange stimmt ein, nur Henry nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Don't Worry, Be Happy |
+| **Band** | Bobby McFerrin |
+| **Album** | Simple Pleasures |
+| **Released · Erschienen** | 1988 |
+| **In short · Kurz** | No guitar. No drums. Only one man's voice. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Stayin' Alive
 
 **Bee Gees** · *1977 · RSO · US #1, UK #4*
