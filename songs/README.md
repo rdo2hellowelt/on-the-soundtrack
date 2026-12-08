@@ -38,6 +38,7 @@
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
 | **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
+| **Harry Nilsson** | [Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
@@ -63,8 +64,11 @@
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
 | **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
+| **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
+| **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
+| **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
@@ -84,3 +88,4 @@
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
+| **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |

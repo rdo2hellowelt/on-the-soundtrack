@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Tuesday 8 December 2026 | **[Maggie May](../stories/maggie-may-rod-stewart.md)** | Rod Stewart | The B-side that took over. |
+| Tuesday 8 December 2026 | **[Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md)** | The Pogues & Kirsty MacColl | A Christmas song that took two years. |
+| Tuesday 8 December 2026 | **[Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md)** | Harry Nilsson | A song written to get home early. |
+| Tuesday 8 December 2026 | **[Amen, Brother](../stories/amen-brother-the-winstons.md)** | The Winstons | Four bars of drums. Heard everywhere since. |
+| Tuesday 8 December 2026 | **[A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md)** | Procol Harum | An organ line, improvised in rehearsal. |
 | Monday 7 December 2026 | **[Vienna](../stories/vienna-ultravox.md)** | Ultravox | Four weeks in second place. Still the nation's favourite. |
 | Monday 7 December 2026 | **[Telstar](../stories/telstar-the-tornados.md)** | The Tornados | A tune named after a satellite. No words. It went round the world. |
 | Monday 7 December 2026 | **[Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md)** | Bobbie Gentry | Something was thrown from a bridge. Nobody knows what. |

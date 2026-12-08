@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Maggie May
+
+**Rod Stewart** · *1971 · Mercury · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The B-side that took over.
+
+### The story · Die Geschichte
+
+1971. Rod Stewart's new single on Mercury is „Reason to Believe“. The song on the back, „Maggie May“, which he wrote with Martin Quittenton about an older woman, is the one that DJs and listeners keep going back to. When the Faces play it on Top of the Pops, John Peel is the one pretending to play the mandolin. By October it is No. 1 in the UK, and in the US too.
+
+In K'Town the A-train is late. The B-train is on time. Henry takes that one.
+
+**Emmy asks:** Which B-side did you play instead?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The B-side that took over. |
+| **Mercury · 1971** | Rod's new single is „Reason to Believe“. |
+| **Flip it** | Radio plays the other side: „Maggie May“. |
+| **Top of the Pops** | John Peel mimes the mandolin on screen. |
+| **K'Town · 6:45** | The A-train is late. Henry takes the other one. |
+| **Emmy's question** | Which B-side did you play instead? |
+
+### Auf Deutsch
+
+Rod Stewarts Single hieß „Reason to Believe“, aber das Radio spielte lieber die Rückseite: „Maggie May“. Bei Top of the Pops tat John Peel so, als spiele er die Mandoline. Im Oktober 1971 war das Lied Nummer 1 in Großbritannien und in den USA. In K'Town hat der A-Zug Verspätung, Henry nimmt den anderen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Maggie May |
+| **Band** | Rod Stewart |
+| **Album** | Every Picture Tells a Story |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | The B-side that took over. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Fairytale of New York
+
+**The Pogues & Kirsty MacColl** · *1987 · Pogue Mahone · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Christmas song that took two years.
+
+### The story · Die Geschichte
+
+The Pogues, 1985. Jem Finer has a melody and an idea: a sailor in New York, thinking of home. His wife says no, make it a couple arguing at Christmas. The title comes from a novel by J. P. Donleavy that Finer had been reading, and the part for the woman was written with the band's bass player Cait O'Riordan in mind. She left in 1986. Producer Steve Lillywhite took the tape home to his wife, Kirsty MacColl, who recorded a guide vocal, and the band knew they had their answer. Shane MacGowan's voice was recorded separately, so the two never sang it together in the studio. Released in 1987, it stopped at No. 2 in the UK, held off by the Pet Shop Boys' „Always on My Mind“.
+
+In K'Town two commuters argue on platform 1. Henry stays out of it.
+
+**Emmy asks:** Which song do you only play in December?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Christmas song that took two years. |
+| **1985** | Jem Finer's first idea: a sailor, not a couple. |
+| **A better idea** | Make it a couple arguing at Christmas. |
+| **The duet part** | Cait O'Riordan leaves. Kirsty MacColl sings a guide. |
+| **K'Town · 6:45** | Two commuters argue on platform 1. Henry stays out of it. |
+| **Emmy's question** | Which song do you only play in December? |
+
+### Auf Deutsch
+
+„Fairytale of New York“ begann 1985 als Lied über einen Seemann. Auf den Rat von Jem Finers Frau wurde daraus ein Paar, das sich an Weihnachten streitet. Kirsty MacColl sang die Frauenstimme zuerst nur als Hilfsspur ein, und im Studio sangen sie und Shane MacGowan nie zusammen. 1987 kam das Lied in Großbritannien auf Platz 2, hinter den Pet Shop Boys. In K'Town streiten zwei Pendler auf Gleis 1, Henry hält sich raus.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Fairytale of New York |
+| **Band** | The Pogues & Kirsty MacColl |
+| **Album** | If I Should Fall from Grace with God |
+| **Released · Erschienen** | 1987 |
+| **In short · Kurz** | A Christmas song that took two years. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Everybody's Talkin'
+
+**Harry Nilsson** · *1968 · RCA Victor · US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song written to get home early.
+
+### The story · Die Geschichte
+
+Fred Neil wrote „Everybody's Talkin'“ in 1966. The way it is told, he was anxious to finish an album session and go home to Miami, and this was the last song he recorded. Harry Nilsson covered it on Aerial Ballet in 1968, and the single barely made a dent. Then the film Midnight Cowboy chose his version over a song Nilsson had written for it. He recorded it again for the film, with a slightly different arrangement, RCA re-released it, and in 1969 it climbed to No. 6 in the US.
+
+In K'Town everybody talks on platform 1. Henry just listens.
+
+**Emmy asks:** Which song makes you see a whole film?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song written to get home early. |
+| **1966** | Fred Neil wants to go home. So he writes one more. |
+| **1968** | Harry Nilsson covers it. The single barely moves. |
+| **1969 · Midnight Cowboy** | The film picks his version. He records it again. |
+| **K'Town · 6:45** | Everybody talks on platform 1. Henry just listens. |
+| **Emmy's question** | Which song makes you see a whole film? |
+
+### Auf Deutsch
+
+Fred Neil schrieb „Everybody's Talkin'“ 1966, so wird erzählt, weil er nach Hause wollte. Harry Nilsson coverte es 1968, die Single ging unter. Dann wählte der Film Midnight Cowboy seine Version, er nahm sie neu auf, und 1969 erreichte sie Platz 6 in den USA. In K'Town reden alle auf Gleis 1, Henry hört nur zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Everybody's Talkin' |
+| **Band** | Harry Nilsson |
+| **Album** | Aerial Ballet |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A song written to get home early. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Amen, Brother
+
+**The Winstons** · *1969 · Metromedia · US #7 (A-side „Color Him Father“)*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Four bars of drums. Heard everywhere since.
+
+### The story · Die Geschichte
+
+Atlanta, early 1969. The Winstons record „Color Him Father“, which goes to No. 7 in the US and wins a Grammy for Best R&B Song at the 1970 awards. On the flip side is an instrumental, „Amen, Brother“. Halfway through, drummer Gregory C. Coleman plays a four-bar break on his own, a few seconds long. Hip-hop producers started looping it in the 1980s, and in the 1990s it became a backbone of jungle and drum & bass. Coleman was paid his session fee and, as one account puts it, never earned a cent from the samples.
+
+In K'Town the 6:45 repeats. And repeats. Henry nods along.
+
+**Emmy asks:** Which loop never gets old for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Four bars of drums. Heard everywhere since. |
+| **Atlanta · 1969** | The Winstons cut an instrumental „Amen“. |
+| **The flip side** | B-side of „Color Him Father“, a hit with a Grammy. |
+| **The break** | Gregory C. Coleman drums alone. A few seconds. |
+| **K'Town · 6:45** | The 6:45 repeats. And repeats. Henry nods along. |
+| **Emmy's question** | Which loop never gets old for you? |
+
+### Auf Deutsch
+
+1969 spielten die Winstons in Atlanta „Color Him Father“ ein, auf der B-Seite lag das Instrumental „Amen, Brother“. In der Mitte spielt Schlagzeuger Gregory C. Coleman vier Takte allein. Hip-Hop-Produzenten loopten sie ab den 80ern, in den 90ern wurde daraus ein Grundstein für Jungle und Drum & Bass. Coleman bekam sein Studiohonorar und nichts aus den Samples. In K'Town läuft der 6:45 in Schleife, Henry nickt mit.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Amen, Brother |
+| **Band** | The Winstons |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | Four bars of drums. Heard everywhere since. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ A Whiter Shade of Pale
+
+**Procol Harum** · *1967 · Deram · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> An organ line, improvised in rehearsal.
+
+### The story · Die Geschichte
+
+May 1967. Procol Harum release „A Whiter Shade of Pale“ on Deram, words by Keith Reid, music credited to Gary Brooker, and it goes to No. 1 in the UK. The organ part is Matthew Fisher's: he improvised the eight-bar introduction in rehearsal, and people have always heard a little Bach in it. In 2005 Fisher sued. In 2006 the High Court found him a co-author of the music with a 40 percent share, the Court of Appeal ruled in 2008 that he had waited too long, and on 30 July 2009 the House of Lords unanimously restored his claim.
+
+In K'Town the church organist improvises. Henry sits through all of it.
+
+**Emmy asks:** What did you once play and never write down?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | An organ line, improvised in rehearsal. |
+| **London · 1967** | Matthew Fisher plays the Hammond intro. |
+| **Bach?** | People hear his „Air“ in it. Always have. |
+| **2005** | Thirty-eight years later he goes to court. |
+| **K'Town · 6:45** | The church organist improvises. Henry sits through all of it. |
+| **Emmy's question** | What did you once play and never write down? |
+
+### Auf Deutsch
+
+Matthew Fisher improvisierte 1967 den Orgel-Einstieg von „A Whiter Shade of Pale“. 38 Jahre später klagte er. 2006 erkannte ihn das High Court als Mitautor der Musik an, 2008 sagte das Berufungsgericht, er habe zu lange gewartet, und am 30. Juli 2009 stellte das House of Lords seinen Anspruch einstimmig wieder her. In K'Town improvisiert der Kirchenorganist, Henry hält durch.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | A Whiter Shade of Pale |
+| **Band** | Procol Harum |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | An organ line, improvised in rehearsal. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Vienna
 
 **Ultravox** · *1981 · Chrysalis · UK #2*

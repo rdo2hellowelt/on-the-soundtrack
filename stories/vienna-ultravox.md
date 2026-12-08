@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Telstar · The Tornados](telstar-the-tornados.md) →
+**Read on · Weiterlesen:** ← [A Whiter Shade of Pale · Procol Harum](a-whiter-shade-of-pale-procol-harum.md) · [📖 Contents · Inhalt](../README.md) · [Telstar · The Tornados](telstar-the-tornados.md) →

@@ -75,3 +75,13 @@ Door 6, St Nicholas Day. Achern. There's a muddy boot by the carriage door and f
 Door 7. Renchen. 350 years ago Grimmelshausen wrote here about a boy surviving an absurd war with sheer stubbornness. Across from Henry lies an old book without a cover, bookmark on page one. Even Hans goes quiet for ten seconds. From here on, the mountains decide. 📖
 
 > Türchen 7. Renchen. Vor 350 Jahren schrieb Grimmelshausen hier über einen Jungen, der einen völlig absurden Krieg mit sturer Gelassenheit überstand. Gegenüber von Henry liegt ein altes Buch ohne Umschlag, Lesezeichen auf Seite eins. Sogar Hans schweigt für zehn Sekunden. Ab hier übernehmen die Berge.
+
+---
+
+## Door 8 · Delay Delay, Die weiße Geis auf dem Gleis
+
+*Tuesday 8 December 2026 · 06:45* · Song: **Delay Delay, Die weiße Geis auf dem Gleis (RE2)**
+
+Door 8. Emergency stop. Something white stands on the track: horns, beard, zero respect for Deutsche Bahn punctuality. A gentleman claims seat 43 and says goats travel free. Wrong federal state, wrong folklore — nobody corrects him. Mystery of seat 43: solved. 🐐
+
+> Türchen 8. Notbremse. Etwas Weißes steht mitten auf dem Gleis: Hörner, Bart, null Respekt vor dem Fahrplan. Ein Herr beansprucht Platz 43 und erklärt, Geißen führen umsonst. Falsches Bundesland, falsches Lied – keiner widerspricht ihm. Rätsel um Platz 43: gelöst.

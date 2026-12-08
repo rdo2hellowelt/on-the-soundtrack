@@ -2,7 +2,7 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
@@ -12,6 +12,7 @@
 
 - **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
 - **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
+- **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
 ## B
@@ -33,8 +34,13 @@
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
 
+## E
+
+- **[Everybody's Talkin'](stories/everybody-s-talkin-harry-nilsson.md)** · Harry Nilsson · *Emmy's 6:45*
+
 ## F
 
+- **[Fairytale of New York](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md)** · The Pogues & Kirsty MacColl · *Emmy's 6:45*
 - **[Folsom Prison Blues](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md)** · Johnny Cash · *Emmy's 6:45*
 
 ## G
@@ -83,6 +89,7 @@
 
 - **[Mack the Knife](stories/mack-the-knife-bobby-darin.md)** · Bobby Darin · *Emmy's 6:45*
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
+- **[Maggie May](stories/maggie-may-rod-stewart.md)** · Rod Stewart · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
@@ -157,6 +164,7 @@
 
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
+- **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
 - **[Wuthering Heights](stories/wuthering-heights-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
 
