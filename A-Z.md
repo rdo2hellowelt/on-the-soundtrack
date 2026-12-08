@@ -12,6 +12,7 @@
 
 - **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
 - **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
+- **[Always Look on the Bright Side of Life](stories/always-look-on-the-bright-side-of-life-monty-python.md)** · Monty Python · *Emmy's 6:45*
 - **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
@@ -20,6 +21,7 @@
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Because the Night](stories/because-the-night-patti-smith-group.md)** · Patti Smith Group · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
+- **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -119,6 +121,7 @@
 - **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
+- **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
 
 ## S
 
@@ -144,6 +147,7 @@
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
 - **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*
+- **[Tequila](stories/tequila-the-champs.md)** · The Champs · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 - **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
@@ -162,6 +166,7 @@
 
 ## W
 
+- **[Walk This Way](stories/walk-this-way-run-dmc.md)** · Run-DMC · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*

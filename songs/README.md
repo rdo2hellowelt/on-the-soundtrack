@@ -22,6 +22,7 @@
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
+| **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
@@ -32,6 +33,7 @@
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
+| **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
@@ -53,8 +55,10 @@
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
+| **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |
+| **New Order** | [Blue Monday](../stories/blue-monday-new-order.md) |
 | **Nick Cave & the Bad Seeds** | [Into My Arms](../stories/into-my-arms-nick-cave-the-bad-seeds.md) |
 | **Nicolas Binder** | [Moment](../stories/moment-nicolas-binder.md) |
 | **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
@@ -70,6 +74,7 @@
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
+| **Run-DMC** | [Walk This Way](../stories/walk-this-way-run-dmc.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |

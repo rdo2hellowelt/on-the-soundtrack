@@ -27,8 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Walk This Way · Run-DMC](stories/walk-this-way-run-dmc.md) · *1986 · Profile Records · US #4*
+- [Rock Me Amadeus · Falco](stories/rock-me-amadeus-falco.md) · *1985 · GiG / A&M · US #1*
 - [Maggie May · Rod Stewart](stories/maggie-may-rod-stewart.md) · *1971 · Mercury · US #1*
 - [Fairytale of New York · The Pogues & Kirsty MacColl](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) · *1987 · Pogue Mahone · UK #2*
+- [Blue Monday · New Order](stories/blue-monday-new-order.md) · *1983 · Factory Records*
 - [Amen, Brother · The Winstons](stories/amen-brother-the-winstons.md) · *1969 · Metromedia · US #7 (A-side „Color Him Father“)*
 - [A Whiter Shade of Pale · Procol Harum](stories/a-whiter-shade-of-pale-procol-harum.md) · *1967 · Deram · UK #1*
 - [Vienna · Ultravox](stories/vienna-ultravox.md) · *1981 · Chrysalis · UK #2*
@@ -90,6 +93,7 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [Tequila · The Champs](stories/tequila-the-champs.md) · *1958 · Challenge Records · US #1*
 - [Fairytale of New York · The Pogues & Kirsty MacColl](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) · *1987 · Pogue Mahone · UK #2*
 - [Don't Worry, Be Happy · Bobby McFerrin](stories/don-t-worry-be-happy-bobby-mcferrin.md) · *1988 · EMI-Manhattan · US #1*
 - [All Along the Watchtower · Jimi Hendrix](stories/all-along-the-watchtower-jimi-hendrix.md) · *1968 · Track (UK) / Reprise (US) · UK #5, US #20*
@@ -120,6 +124,7 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
 - [A Whiter Shade of Pale · Procol Harum](stories/a-whiter-shade-of-pale-procol-harum.md) · *1967 · Deram · UK #1*
 - [Telstar · The Tornados](stories/telstar-the-tornados.md) · *1962 · Decca · UK #1 · US #1*
 - [Stayin' Alive · Bee Gees](stories/stayin-alive-bee-gees.md) · *1977 · RSO · US #1, UK #4*
@@ -148,6 +153,7 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Walk This Way · Run-DMC](stories/walk-this-way-run-dmc.md) · *1986 · Profile Records · US #4*
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
 - [Amen, Brother · The Winstons](stories/amen-brother-the-winstons.md) · *1969 · Metromedia · US #7 (A-side „Color Him Father“)*
 - [Mack the Knife · Bobby Darin](stories/mack-the-knife-bobby-darin.md) · *1959 · Atco · US #1*
@@ -187,6 +193,7 @@
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
+- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
 - [Ode to Billie Joe · Bobbie Gentry](stories/ode-to-billie-joe-bobbie-gentry.md) · *1967 · Capitol · US #1*
 - [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
@@ -212,6 +219,8 @@
 
 ### ☝️ [One-Hit Wonders](https://rdo2hellowelt.github.io/on-the-soundtrack/onehit.html)
 
+- [Tequila · The Champs](stories/tequila-the-champs.md) · *1958 · Challenge Records · US #1*
+- [Rock Me Amadeus · Falco](stories/rock-me-amadeus-falco.md) · *1985 · GiG / A&M · US #1*
 - [Kung Fu Fighting · Carl Douglas](stories/kung-fu-fighting-carl-douglas.md) · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*
 - [Ça plane pour moi · Plastic Bertrand](stories/ca-plane-pour-moi-plastic-bertrand.md) · *1978 · RKM · UK #8*
 - [Popcorn · Hot Butter](stories/popcorn-hot-butter.md) · *1972 · Musicor · US #9*

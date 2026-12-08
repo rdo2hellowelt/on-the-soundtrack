@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Everybody's Talkin' · Harry Nilsson](everybody-s-talkin-harry-nilsson.md) · [📖 Contents · Inhalt](../README.md) · [A Whiter Shade of Pale · Procol Harum](a-whiter-shade-of-pale-procol-harum.md) →
+**Read on · Weiterlesen:** ← [Blue Monday · New Order](blue-monday-new-order.md) · [📖 Contents · Inhalt](../README.md) · [Always Look on the Bright Side of Life · Monty Python](always-look-on-the-bright-side-of-life-monty-python.md) →

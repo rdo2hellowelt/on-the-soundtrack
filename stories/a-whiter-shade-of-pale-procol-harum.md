@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Amen, Brother · The Winstons](amen-brother-the-winstons.md) · [📖 Contents · Inhalt](../README.md) · [Vienna · Ultravox](vienna-ultravox.md) →
+**Read on · Weiterlesen:** ← [Always Look on the Bright Side of Life · Monty Python](always-look-on-the-bright-side-of-life-monty-python.md) · [📖 Contents · Inhalt](../README.md) · [Vienna · Ultravox](vienna-ultravox.md) →

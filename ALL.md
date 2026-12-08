@@ -2,6 +2,146 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Walk This Way
+
+**Run-DMC** · *1986 · Profile Records · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A DJ loops the first seconds of a rock record.
+
+### The story · Die Geschichte
+
+New York, 1986. Aerosmith released „Walk This Way“ in 1975, and hip-hop DJs had been looping its opening beat. When Run-DMC are finishing their third album, Raising Hell, producer Rick Rubin suggests they remake the whole song. Run and DMC do not like the idea, and DMC later describes his first reaction as „hillbilly gibberish“. On 9 March 1986 Steven Tyler and Joe Perry come to the studio in New York to record with them. In the video Tyler smashes through the wall between the two rooms with his mic stand. The single reaches number four on the US Hot 100, and Aerosmith follow it with their comeback album Permanent Vacation in 1987.
+
+In K'Town the garden wall next to platform 1 has stood since before the railway. Henry inspects it at 6:45. Henry says nothing.
+
+**Emmy asks:** Which wall did a song once knock down for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A DJ loops the first seconds of a rock record. |
+| **New York · 1986** | Producer Rick Rubin says: do the whole song. |
+| **The answer** | Run-DMC are not keen. A cover? From a rock band? |
+| **9 March** | Steven Tyler and Joe Perry walk into the studio. |
+| **K'Town · 6:45** | The garden wall by platform 1 stays up. Henry inspects it. |
+| **Emmy's question** | Which wall did a song once knock down for you? |
+
+### Auf Deutsch
+
+New York, 1986: Produzent Rick Rubin schlägt vor, dass Run-DMC den Aerosmith-Song von 1975 neu aufnehmen. Run und DMC halten wenig davon. Am 9. März 1986 kommen Steven Tyler und Joe Perry ins Studio, im Video bricht Tyler mit dem Mikroständer durch die Wand. Platz 4 der US-Charts, und Aerosmith kehren 1987 mit Permanent Vacation zurück. In K'Town prüft Henry die Gartenmauer an Gleis 1.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Walk This Way |
+| **Band** | Run-DMC |
+| **Album** | Raising Hell |
+| **Released · Erschienen** | 1986 |
+| **In short · Kurz** | A DJ loops the first seconds of a rock record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Tequila
+
+**The Champs** · *1958 · Challenge Records · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One word. One flip side. Number one.
+
+### The story · Die Geschichte
+
+Hollywood, late 1957. Dave Burgess is cutting a single called „Train to Nowhere“ and needs something for the flip side. The last tune of the session is essentially a jam by saxophonist Danny Flores and his trio, made up on the spot, an afterthought. Flores, credited as Chuck Rio because he was signed to another label, speaks the title word and that is all the singing there is. In March 1958 „Tequila“ reaches number one on both the US pop and R&B charts, and the A-side is the one people forget. The group that made it is then named the Champs, after Gene Autry's horse Champion.
+
+In K'Town the kiosk man at platform 1 shouts a single word at the 6:45. Henry looks at him. Henry says nothing.
+
+**Emmy asks:** Which one word would be your song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One word. One flip side. Number one. |
+| **Hollywood · 1957** | A session for somebody else's single. One more tune to go. |
+| **The afterthought** | A jam, made up on the spot for the B-side. |
+| **One word** | Danny Flores says it. Credited as Chuck Rio. |
+| **K'Town · 6:45** | Platform 1: the kiosk man shouts one word. Henry does not. |
+| **Emmy's question** | Which one word would be your song? |
+
+### Auf Deutsch
+
+Hollywood, Ende 1957: Für die B-Seite einer Single wird zuletzt spontan ein Jam aufgenommen, ein Nachgedanke. Saxofonist Danny Flores spricht das eine Wort, mehr Gesang gibt es nicht. Im März 1958 steht „Tequila“ auf Platz 1 der US-Pop- und R&B-Charts, die A-Seite kennt kaum jemand. Die Band heißt danach Champs, nach Gene Autrys Pferd. In K'Town ruft der Kioskmann an Gleis 1 ein einziges Wort, Henry schweigt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tequila |
+| **Band** | The Champs |
+| **Released · Erschienen** | 1958 |
+| **In short · Kurz** | One word. One flip side. Number one. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rock Me Amadeus
+
+**Falco** · *1985 · GiG / A&M · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song in German tops the American chart.
+
+### The story · Die Geschichte
+
+Vienna, 1985. Johann Hölzel, known to the world as Falco, writes „Rock Me Amadeus“ with the Dutch brothers Rob and Ferdi Bolland, who also produce it. The idea comes from the 1984 film Amadeus. The single appears in May 1985, and the lyrics are almost entirely German. On 29 March 1986 it reaches number one on the US Hot 100 and stays there for three weeks. It also tops the UK chart that May. To this day it is the only German-language song ever to reach number one on the Hot 100.
+
+In K'Town the music school lets out at 6:45 and a row of children with violin cases files across platform 1. Henry salutes the nearest case. Henry says nothing.
+
+**Emmy asks:** Which song did you love without understanding a word?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song in German tops the American chart. |
+| **Vienna · 1985** | Falco writes it with two Dutch brothers, Rob and Ferdi Bolland. |
+| **The film** | The idea comes from the movie Amadeus. |
+| **29 March 1986** | Number one in the US. Three weeks. |
+| **K'Town · 6:45** | The music school lets out on platform 1. A violin case. Henry salutes. |
+| **Emmy's question** | Which song did you love without understanding a word? |
+
+### Auf Deutsch
+
+Wien, 1985: Falco (Johann Hölzel) schreibt mit den niederländischen Brüdern Rob und Ferdi Bolland „Rock Me Amadeus“, angeregt vom Film Amadeus, fast ganz auf Deutsch. Am 29. März 1986 steht es drei Wochen auf Platz 1 der US-Charts, bis heute der einzige deutschsprachige Titel dort. In K'Town zieht die Musikschule über Gleis 1, Henry grüßt einen Geigenkasten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rock Me Amadeus |
+| **Band** | Falco |
+| **Album** | Falco 3 |
+| **Released · Erschienen** | 1985 |
+| **In short · Kurz** | A song in German tops the American chart. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Maggie May
 
 **Rod Stewart** · *1971 · Mercury · US #1*
@@ -143,6 +283,52 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Blue Monday
+
+**New Order** · *1983 · Factory Records*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A sleeve with no name on the front.
+
+### The story · Die Geschichte
+
+Manchester, 7 March 1983. Factory Records puts out New Order's „Blue Monday“ as a 12-inch in a die-cut sleeve designed by Peter Saville to look like a 5¼-inch floppy disk, with a silver inner sleeve. There are no words on the front. Title, band and label are in there anyway, as a pattern of coloured blocks. Tony Wilson later said the sleeve cost so much that Factory lost five pence on every copy, „due to our strange accounting system“. Saville calls the story exaggerated and says nobody knew what the sleeve cost until the bill arrived. Either way the record is widely described as the best-selling 12-inch single of all time.
+
+In K'Town there is a box of old floppy disks on the flea market table by platform 1. Henry sits on it. Henry says nothing.
+
+**Emmy asks:** What would you print on a sleeve with no name?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A sleeve with no name on the front. |
+| **Manchester · 1983** | Factory Records presses a 12-inch. Sleeve: a floppy disk. |
+| **Die-cut** | Holes punched out, silver inner sleeve. |
+| **The code** | Title and band are there, as coloured blocks. |
+| **K'Town · 6:45** | A box of old floppy disks at the flea market. Henry sits on it. |
+| **Emmy's question** | What would you print on a sleeve with no name? |
+
+### Auf Deutsch
+
+Manchester, März 1983: Factory Records bringt „Blue Monday“ in einer gestanzten Hülle heraus, die wie eine Diskette aussieht, vorne ohne ein Wort. Titel und Band stecken als bunte Blöcke drin. Tony Wilson sagte später, jede Platte habe fünf Pence Verlust gemacht; Peter Saville hält die Geschichte für übertrieben. In K'Town sitzt Henry auf einer Kiste alter Disketten am Flohmarkttisch bei Gleis 1.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Blue Monday |
+| **Band** | New Order |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A sleeve with no name on the front. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Amen, Brother
 
 **The Winstons** · *1969 · Metromedia · US #7 (A-side „Color Him Father“)*
@@ -184,6 +370,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Band** | The Winstons |
 | **Released · Erschienen** | 1969 |
 | **In short · Kurz** | Four bars of drums. Heard everywhere since. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Always Look on the Bright Side of Life
+
+**Monty Python** · *1979 · UK #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A cheerful tune sung from a cross.
+
+### The story · Die Geschichte
+
+London, 1978. Eric Idle writes a cheerful tune for the end of Monty Python's Life of Brian, where his character sings it from a cross to the man next to him. The song is recorded on 8 September 1978 at Chappell's studio in Bond Street, with an arrangement by John Altman. It comes out as a UK single on 16 November 1979, a double A-side with the film's title song, and does not chart. Then in September 1991 Virgin reissues it after Radio 1 DJ Simon Mayo has been playing it on his breakfast show, and it climbs to number three. By now it is a football-terrace singalong, and in 2012 Idle performs it live at the closing ceremony of the London Olympics.
+
+In K'Town the 6:45 is cancelled again. Platform 1 whistles. Henry waits and says nothing.
+
+**Emmy asks:** What do you whistle when the train is late?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A cheerful tune sung from a cross. |
+| **London · 1978** | Eric Idle writes it for Life of Brian. |
+| **8 September 1978** | Recorded at a studio in Bond Street. |
+| **1979** | Out as a single. No chart place. |
+| **K'Town · 6:45** | The 6:45 is cancelled. Platform 1 whistles. Henry waits. |
+| **Emmy's question** | What do you whistle when the train is late? |
+
+### Auf Deutsch
+
+London, 1978: Eric Idle schreibt das Lied für das Ende von Life of Brian, wo seine Figur es am Kreuz singt. Die Single von 1979 kommt nicht in die Charts. 1991 spielt Radio-1-DJ Simon Mayo sie immer wieder, und sie steigt auf Platz 3 in Großbritannien. 2012 singt Idle sie live bei der Abschlussfeier der Olympischen Spiele in London. In K'Town fällt der 6:45 aus, Gleis 1 pfeift, Henry wartet.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Always Look on the Bright Side of Life |
+| **Band** | Monty Python |
+| **Album** | Monty Python's Life of Brian |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | A cheerful tune sung from a cross. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

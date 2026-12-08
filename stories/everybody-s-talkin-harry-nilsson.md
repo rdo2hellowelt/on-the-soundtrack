@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Fairytale of New York · The Pogues & Kirsty MacColl](fairytale-of-new-york-the-pogues-kirsty-maccoll.md) · [📖 Contents · Inhalt](../README.md) · [Amen, Brother · The Winstons](amen-brother-the-winstons.md) →
+**Read on · Weiterlesen:** ← [Fairytale of New York · The Pogues & Kirsty MacColl](fairytale-of-new-york-the-pogues-kirsty-maccoll.md) · [📖 Contents · Inhalt](../README.md) · [Blue Monday · New Order](blue-monday-new-order.md) →

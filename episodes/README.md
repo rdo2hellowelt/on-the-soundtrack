@@ -6,10 +6,15 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Tuesday 8 December 2026 | **[Walk This Way](../stories/walk-this-way-run-dmc.md)** | Run-DMC | A DJ loops the first seconds of a rock record. |
+| Tuesday 8 December 2026 | **[Tequila](../stories/tequila-the-champs.md)** | The Champs | One word. One flip side. Number one. |
+| Tuesday 8 December 2026 | **[Rock Me Amadeus](../stories/rock-me-amadeus-falco.md)** | Falco | A song in German tops the American chart. |
 | Tuesday 8 December 2026 | **[Maggie May](../stories/maggie-may-rod-stewart.md)** | Rod Stewart | The B-side that took over. |
 | Tuesday 8 December 2026 | **[Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md)** | The Pogues & Kirsty MacColl | A Christmas song that took two years. |
 | Tuesday 8 December 2026 | **[Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md)** | Harry Nilsson | A song written to get home early. |
+| Tuesday 8 December 2026 | **[Blue Monday](../stories/blue-monday-new-order.md)** | New Order | A sleeve with no name on the front. |
 | Tuesday 8 December 2026 | **[Amen, Brother](../stories/amen-brother-the-winstons.md)** | The Winstons | Four bars of drums. Heard everywhere since. |
+| Tuesday 8 December 2026 | **[Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md)** | Monty Python | A cheerful tune sung from a cross. |
 | Tuesday 8 December 2026 | **[A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md)** | Procol Harum | An organ line, improvised in rehearsal. |
 | Monday 7 December 2026 | **[Vienna](../stories/vienna-ultravox.md)** | Ultravox | Four weeks in second place. Still the nation's favourite. |
 | Monday 7 December 2026 | **[Telstar](../stories/telstar-the-tornados.md)** | The Tornados | A tune named after a satellite. No words. It went round the world. |
