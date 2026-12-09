@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Walk on the Wild Side · Lou Reed](stories/walk-on-the-wild-side-lou-reed.md) · *1972 · RCA · US #16*
+- [Time of the Season · The Zombies](stories/time-of-the-season-the-zombies.md) · *1968 · CBS · US #3*
+- [Sugar Man · Rodriguez](stories/sugar-man-rodriguez.md) · *1970 · Sussex*
+- [Rockin' Around the Christmas Tree · Brenda Lee](stories/rockin-around-the-christmas-tree-brenda-lee.md) · *1958 · Decca · US #1*
+- [Money · Pink Floyd](stories/money-pink-floyd.md) · *1973 · Harvest · US #13*
 - [Walk This Way · Run-DMC](stories/walk-this-way-run-dmc.md) · *1986 · Profile Records · US #4*
 - [Rock Me Amadeus · Falco](stories/rock-me-amadeus-falco.md) · *1985 · GiG / A&M · US #1*
 - [Maggie May · Rod Stewart](stories/maggie-may-rod-stewart.md) · *1971 · Mercury · US #1*
@@ -93,6 +98,10 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [Walk on the Wild Side · Lou Reed](stories/walk-on-the-wild-side-lou-reed.md) · *1972 · RCA · US #16*
+- [Time of the Season · The Zombies](stories/time-of-the-season-the-zombies.md) · *1968 · CBS · US #3*
+- [Rockin' Around the Christmas Tree · Brenda Lee](stories/rockin-around-the-christmas-tree-brenda-lee.md) · *1958 · Decca · US #1*
+- [Money · Pink Floyd](stories/money-pink-floyd.md) · *1973 · Harvest · US #13*
 - [Tequila · The Champs](stories/tequila-the-champs.md) · *1958 · Challenge Records · US #1*
 - [Fairytale of New York · The Pogues & Kirsty MacColl](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) · *1987 · Pogue Mahone · UK #2*
 - [Don't Worry, Be Happy · Bobby McFerrin](stories/don-t-worry-be-happy-bobby-mcferrin.md) · *1988 · EMI-Manhattan · US #1*
@@ -124,6 +133,7 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Sugar Man · Rodriguez](stories/sugar-man-rodriguez.md) · *1970 · Sussex*
 - [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
 - [A Whiter Shade of Pale · Procol Harum](stories/a-whiter-shade-of-pale-procol-harum.md) · *1967 · Deram · UK #1*
 - [Telstar · The Tornados](stories/telstar-the-tornados.md) · *1962 · Decca · UK #1 · US #1*

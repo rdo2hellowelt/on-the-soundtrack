@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Walk on the Wild Side
+
+**Lou Reed** · *1972 · RCA · US #16*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two basses. One player.
+
+### The story · Die Geschichte
+
+London, 1972. Lou Reed is recording the album Transformer at Trident Studios in Soho, with David Bowie and Mick Ronson producing. The bass player Herbie Flowers first plays the line on an upright bass. Then he asks to put an electric bass on top, so the one part on the record is really two instruments played by the same man. The song fades out on a saxophone solo, and in the US it climbs to number 16.
+
+In K'Town there is a puddle on platform 1 this morning. Henry looks into it, finds a second Henry, and decides this is one Henry too many. He says nothing.
+
+**Emmy asks:** Which bass line do you hum on the way to work?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two basses. One player. |
+| **London · 1972** | Trident Studios, Soho. Bowie and Ronson produce. |
+| **Bass one** | Herbie Flowers plays an upright bass first. |
+| **Bass two** | Then an electric bass goes on top. Same man. |
+| **K'Town · 6:45** | Two Henrys on platform 1? No. Just one, and a puddle. |
+| **Emmy's question** | Which bass line do you hum on the way to work? |
+
+### Auf Deutsch
+
+London 1972, Trident Studios: Herbie Flowers spielt die Basslinie erst auf dem Kontrabass und legt dann einen E-Bass darüber, ein Mann, zwei Instrumente. In K'Town sieht Henry im Pfützenspiegel auf Gleis 1 einen zweiten Henry und schweigt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Walk on the Wild Side |
+| **Band** | Lou Reed |
+| **Album** | Transformer |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | Two basses. One player. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Time of the Season
+
+**The Zombies** · *1968 · CBS · US #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The hit arrived after the band had left.
+
+### The story · Die Geschichte
+
+Abbey Road, London, September 1967. The Zombies record a song by their keyboard player Rod Argent, with a clap before the beat and a breathy sigh after it. The band has too few hits and too little money, and it splits up. The single comes out in 1968 and flops. Then a DJ in Boise, Idaho keeps playing it, other stations follow, and in March 1969 it reaches number three on the US Billboard chart. In the UK it never charts at all.
+
+In K'Town the 6:45 is late this morning. Henry waits on platform 1, perfectly calm. He has all the time of the season.
+
+**Emmy asks:** What did you finish just a bit too early?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The hit arrived after the band had left. |
+| **Abbey Road · 1967** | Rod Argent writes it fast. The Zombies record it live. |
+| **The break-up** | No hits at home, no money. The band splits up. |
+| **Then, 1969** | A DJ in Boise, Idaho keeps playing it. |
+| **K'Town · 6:45** | The 6:45 is late. Henry waits. Perfectly calm. |
+| **Emmy's question** | What did you finish just a bit too early? |
+
+### Auf Deutsch
+
+The Zombies nahmen das Lied 1967 in Abbey Road auf, trennten sich, und die Single floppte. Erst 1969 spielte ein DJ in Idaho sie immer wieder, bis sie in den US-Charts auf Platz drei kam; in Großbritannien kam sie nie in die Charts. In K'Town hat der 6:45 Verspätung, Henry wartet gelassen auf Gleis 1.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Time of the Season |
+| **Band** | The Zombies |
+| **Album** | Odessey and Oracle |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | The hit arrived after the band had left. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sugar Man
+
+**Rodriguez** · *1970 · Sussex*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A star on one continent. A stranger on his own.
+
+### The story · Die Geschichte
+
+United States, 1970. Rodriguez releases the album Cold Fact on Sussex Records, and it sells poorly at home. In South Africa it does much better, and his records get played for years. A rumour spreads there that he has died. In the late 1990s two fans in Cape Town set out to find out whether it is true, and it is not. The documentary about their search, Searching for Sugar Man, wins the Oscar for Best Documentary Feature in 2013.
+
+In K'Town, Henry is quite famous on platform 1 this morning. Nobody has told him, and he would not mind either way.
+
+**Emmy asks:** Which record did you find years after everyone else?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A star on one continent. A stranger on his own. |
+| **United States · 1970** | Rodriguez releases Cold Fact. It sells poorly at home. |
+| **South Africa** | There the albums catch on and he becomes a name. |
+| **The rumour** | People say he has died. Two fans in Cape Town ask. |
+| **K'Town · 6:45** | Henry is famous at platform 1. Nobody tells him. |
+| **Emmy's question** | Which record did you find years after everyone else? |
+
+### Auf Deutsch
+
+Rodriguez' Album Cold Fact verkaufte sich 1970 in den USA schlecht, in Südafrika wurde er bekannt, und es hieß, er sei tot. Zwei Fans aus Kapstadt suchten Ende der 90er nach der Wahrheit: Er lebte. Der Film darüber gewann 2013 einen Oscar. In K'Town ist Henry auf Gleis 1 berühmt, ohne es zu wissen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sugar Man |
+| **Band** | Rodriguez |
+| **Album** | Cold Fact |
+| **Released · Erschienen** | 1970 |
+| **In short · Kurz** | A star on one continent. A stranger on his own. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rockin' Around the Christmas Tree
+
+**Brenda Lee** · *1958 · Decca · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Christmas song recorded in October.
+
+### The story · Die Geschichte
+
+Nashville, October 1958. Brenda Lee is thirteen, Owen Bradley produces, and the song is by Johnny Marks. It comes out that November, and again in 1959, and sells poorly both times. It becomes a hit in 1960 and then keeps coming back every December. In 2023 it reaches number one on the US Hot 100, 65 years after its release.
+
+In K'Town, platform 1 has its Christmas tree today. Henry inspects it, thoroughly, and says nothing.
+
+**Emmy asks:** What do you play far too early every year?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Christmas song recorded in October. |
+| **Nashville · 1958** | Brenda Lee is thirteen. Owen Bradley produces. |
+| **The song** | Written by Johnny Marks. One of the few she loved. |
+| **1958 and 1959** | It is released twice and sells poorly. |
+| **K'Town · 6:45** | Platform 1 gets its tree. Henry inspects it. Silently. |
+| **Emmy's question** | What do you play far too early every year? |
+
+### Auf Deutsch
+
+Brenda Lee war dreizehn, als sie das Lied im Oktober 1958 in Nashville aufnahm. Es verkaufte sich zweimal schlecht, wurde 1960 ein Hit und stand 2023, 65 Jahre nach der Veröffentlichung, auf Platz eins der US-Charts. In K'Town steht der Tannenbaum auf Gleis 1, Henry prüft ihn gründlich.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rockin' Around the Christmas Tree |
+| **Band** | Brenda Lee |
+| **Released · Erschienen** | 1958 |
+| **In short · Kurz** | A Christmas song recorded in October. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Money
+
+**Pink Floyd** · *1973 · Harvest · US #13*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Coins, paper, a cash register. Cut with a razor blade.
+
+### The story · Die Geschichte
+
+Abbey Road, London, 1972. Pink Floyd are working on The Dark Side of the Moon. For the opening of „Money“ they gather the sounds of coins, tearing paper, a counting machine and a cash register, some of them from the studio's own effects tapes, and cut them into a loop of seven beats. Engineer Alan Parsons says the only way to keep it in time was to measure each piece of tape with a ruler and splice the next exact length to it. On 27 October 1972 Dick Parry adds a saxophone solo. In 1973 the song becomes the band's first US hit and reaches number 13.
+
+In K'Town, Henry stands at the ticket machine on platform 1. It has swallowed his coins. He waits for his change, and says nothing.
+
+**Emmy asks:** Which everyday sound would you put on a record?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Coins, paper, a cash register. Cut with a razor blade. |
+| **Abbey Road · 1972** | Pink Floyd work on The Dark Side of the Moon. |
+| **The loop** | Coins, tearing paper, a till, spliced into seven beats. |
+| **The ruler** | Alan Parsons measures the tape so it stays in time. |
+| **K'Town · 6:45** | Henry at the ticket machine. He wants his change. |
+| **Emmy's question** | Which everyday sound would you put on a record? |
+
+### Auf Deutsch
+
+1972 baute Pink Floyd in Abbey Road den Anfang von „Money“ aus Münzen, zerreißendem Papier und einer Registrierkasse zu einer Bandschleife von sieben Schlägen, mit Lineal und Klebeband. 1973 wurde es der erste US-Hit der Band, Platz 13. In K'Town hat der Fahrkartenautomat Henrys Münzen geschluckt, er wartet auf sein Wechselgeld.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Money |
+| **Band** | Pink Floyd |
+| **Album** | The Dark Side of the Moon |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | Coins, paper, a cash register. Cut with a razor blade. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Walk This Way
 
 **Run-DMC** · *1986 · Profile Records · US #4*

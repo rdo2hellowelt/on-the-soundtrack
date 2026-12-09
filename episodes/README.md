@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Wednesday 9 December 2026 | **[Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md)** | Lou Reed | Two basses. One player. |
+| Wednesday 9 December 2026 | **[Time of the Season](../stories/time-of-the-season-the-zombies.md)** | The Zombies | The hit arrived after the band had left. |
+| Wednesday 9 December 2026 | **[Sugar Man](../stories/sugar-man-rodriguez.md)** | Rodriguez | A star on one continent. A stranger on his own. |
+| Wednesday 9 December 2026 | **[Rockin' Around the Christmas Tree](../stories/rockin-around-the-christmas-tree-brenda-lee.md)** | Brenda Lee | A Christmas song recorded in October. |
+| Wednesday 9 December 2026 | **[Money](../stories/money-pink-floyd.md)** | Pink Floyd | Coins, paper, a cash register. Cut with a razor blade. |
 | Tuesday 8 December 2026 | **[Walk This Way](../stories/walk-this-way-run-dmc.md)** | Run-DMC | A DJ loops the first seconds of a rock record. |
 | Tuesday 8 December 2026 | **[Tequila](../stories/tequila-the-champs.md)** | The Champs | One word. One flip side. Number one. |
 | Tuesday 8 December 2026 | **[Rock Me Amadeus](../stories/rock-me-amadeus-falco.md)** | Falco | A song in German tops the American chart. |

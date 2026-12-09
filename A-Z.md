@@ -95,6 +95,7 @@
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
+- **[Money](stories/money-pink-floyd.md)** · Pink Floyd · *Emmy's 6:45*
 - **[Moon River](stories/moon-river-henry-mancini.md)** · Henry Mancini · *Emmy's 6:45*
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
 - **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
@@ -122,6 +123,7 @@
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
 - **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
+- **[Rockin' Around the Christmas Tree](stories/rockin-around-the-christmas-tree-brenda-lee.md)** · Brenda Lee · *Emmy's 6:45*
 
 ## S
 
@@ -136,6 +138,7 @@
 - **[Stand by Me](stories/stand-by-me-ben-e-king.md)** · Ben E. King · *Emmy's 6:45*
 - **[Stayin' Alive](stories/stayin-alive-bee-gees.md)** · Bee Gees · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
+- **[Sugar Man](stories/sugar-man-rodriguez.md)** · Rodriguez · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 - **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
 
@@ -148,6 +151,7 @@
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
 - **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*
 - **[Tequila](stories/tequila-the-champs.md)** · The Champs · *Emmy's 6:45*
+- **[Time of the Season](stories/time-of-the-season-the-zombies.md)** · The Zombies · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 - **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
@@ -166,6 +170,7 @@
 
 ## W
 
+- **[Walk on the Wild Side](stories/walk-on-the-wild-side-lou-reed.md)** · Lou Reed · *Emmy's 6:45*
 - **[Walk This Way](stories/walk-this-way-run-dmc.md)** · Run-DMC · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*

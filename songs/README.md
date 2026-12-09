@@ -19,6 +19,7 @@
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
+| **Brenda Lee** | [Rockin' Around the Christmas Tree](../stories/rockin-around-the-christmas-tree-brenda-lee.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
@@ -53,6 +54,7 @@
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
+| **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
@@ -66,6 +68,7 @@
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
+| **Pink Floyd** | [Money](../stories/money-pink-floyd.md) |
 | **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
@@ -73,6 +76,7 @@
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |
+| **Rodriguez** | [Sugar Man](../stories/sugar-man-rodriguez.md) |
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Run-DMC** | [Walk This Way](../stories/walk-this-way-run-dmc.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
@@ -94,3 +98,4 @@
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
+| **The Zombies** | [Time of the Season](../stories/time-of-the-season-the-zombies.md) |

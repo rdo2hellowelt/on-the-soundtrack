@@ -85,3 +85,13 @@ Door 7. Renchen. 350 years ago Grimmelshausen wrote here about a boy surviving a
 Door 8. Emergency stop. Something white stands on the track: horns, beard, zero respect for Deutsche Bahn punctuality. A gentleman claims seat 43 and says goats travel free. Wrong federal state, wrong folklore — nobody corrects him. Mystery of seat 43: solved. 🐐
 
 > Türchen 8. Notbremse. Etwas Weißes steht mitten auf dem Gleis: Hörner, Bart, null Respekt vor dem Fahrplan. Ein Herr beansprucht Platz 43 und erklärt, Geißen führen umsonst. Falsches Bundesland, falsches Lied – keiner widerspricht ihm. Rätsel um Platz 43: gelöst.
+
+---
+
+## Door 9 · Appenweier
+
+*Wednesday 9 December 2026 · 06:45* · Song: **Appenweier (RE2)**
+
+Door 9. Appenweier, where the tracks split: one line goes straight to Strasbourg, ours climbs into the Black Forest. Everyone on the platform stares at their phone as if it might rescue them from a 1996 regional train. Henry looks at the firs. 🏔️
+
+> Türchen 9. Appenweier, die Weiche: Ein Gleis fährt nach Straßburg, unseres klettert in den Schwarzwald. Am Bahnsteig starren alle aufs Handy, als könnte eine App sie vor einem 96er-Regionalzug retten. Henry schaut in die Tannen.
