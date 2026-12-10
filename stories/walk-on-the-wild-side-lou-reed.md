@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Time of the Season · The Zombies](time-of-the-season-the-zombies.md) →
+**Read on · Weiterlesen:** ← [Eye of the Tiger · Survivor](eye-of-the-tiger-survivor.md) · [📖 Contents · Inhalt](../README.md) · [Time of the Season · The Zombies](time-of-the-season-the-zombies.md) →

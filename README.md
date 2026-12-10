@@ -27,6 +27,9 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Sultans of Swing · Dire Straits](stories/sultans-of-swing-dire-straits.md) · *1978 · Vertigo · US #4*
+- [Mony Mony · Tommy James and the Shondells](stories/mony-mony-tommy-james-and-the-shondells.md) · *1968 · Roulette · UK #1*
+- [Eye of the Tiger · Survivor](stories/eye-of-the-tiger-survivor.md) · *1982 · Scotti Brothers · US #1*
 - [Walk on the Wild Side · Lou Reed](stories/walk-on-the-wild-side-lou-reed.md) · *1972 · RCA · US #16*
 - [Time of the Season · The Zombies](stories/time-of-the-season-the-zombies.md) · *1968 · CBS · US #3*
 - [Sugar Man · Rodriguez](stories/sugar-man-rodriguez.md) · *1970 · Sussex*
@@ -98,6 +101,8 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [The House of the Rising Sun · The Animals](stories/the-house-of-the-rising-sun-the-animals.md) · *1964 · Columbia · UK #1, US #1*
+- [I Shot the Sheriff · Eric Clapton](stories/i-shot-the-sheriff-eric-clapton.md) · *1974 · RSO · US #1*
 - [Walk on the Wild Side · Lou Reed](stories/walk-on-the-wild-side-lou-reed.md) · *1972 · RCA · US #16*
 - [Time of the Season · The Zombies](stories/time-of-the-season-the-zombies.md) · *1968 · CBS · US #3*
 - [Rockin' Around the Christmas Tree · Brenda Lee](stories/rockin-around-the-christmas-tree-brenda-lee.md) · *1958 · Decca · US #1*
@@ -163,6 +168,8 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [The House of the Rising Sun · The Animals](stories/the-house-of-the-rising-sun-the-animals.md) · *1964 · Columbia · UK #1, US #1*
+- [I Shot the Sheriff · Eric Clapton](stories/i-shot-the-sheriff-eric-clapton.md) · *1974 · RSO · US #1*
 - [Walk This Way · Run-DMC](stories/walk-this-way-run-dmc.md) · *1986 · Profile Records · US #4*
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
 - [Amen, Brother · The Winstons](stories/amen-brother-the-winstons.md) · *1969 · Metromedia · US #7 (A-side „Color Him Father“)*
@@ -202,6 +209,7 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Eye of the Tiger · Survivor](stories/eye-of-the-tiger-survivor.md) · *1982 · Scotti Brothers · US #1*
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
 - [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
 - [Ode to Billie Joe · Bobbie Gentry](stories/ode-to-billie-joe-bobbie-gentry.md) · *1967 · Capitol · US #1*

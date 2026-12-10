@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ The House of the Rising Sun
+
+**The Animals** · *1964 · Columbia · UK #1, US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> An old folk song. One take. One morning.
+
+### The story · Die Geschichte
+
+London, 18 May 1964. The Animals, five lads from Newcastle, have a short session booked with producer Mickie Most. They play an old folk song, „The House of the Rising Sun“, and by the drummer's account they play it once. That take is the record. The engineer worries it runs far too long for a single; Most says it is the single. By September it is number one in Britain and in America.
+
+In K'Town the baker at the station gets the morning rolls right on the first go, and nobody asks for a second take. Henry waits anyway. He says nothing.
+
+**Emmy asks:** What did you get right on the first try?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | An old folk song. One take. One morning. |
+| **London · 18 May 1964** | Five lads from Newcastle book a short studio session. |
+| **The take** | They play it through once. The drummer remembers: that was it. |
+| **Too long?** | The engineer worries. The producer says: single. |
+| **K'Town · 6:45** | One take at the bakery counter. Henry waits for a second. |
+| **Emmy's question** | What did you get right on the first try? |
+
+### Auf Deutsch
+
+Mai 1964, London: Die Animals aus Newcastle spielen ein altes Folk-Lied ein, nach Aussage des Schlagzeugers in einem einzigen Durchgang. Der Toningenieur findet es zu lang, der Produzent nennt es die Single, und sie steht in Großbritannien und Amerika auf Platz eins. In K'Town sitzen die Brötchen am Bahnhof auf Anhieb, Henry wartet trotzdem auf eine zweite.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The House of the Rising Sun |
+| **Band** | The Animals |
+| **Album** | The Animals |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | An old folk song. One take. One morning. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sultans of Swing
+
+**Dire Straits** · *1978 · Vertigo · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A pub band nobody came to hear. And one man who listened.
+
+### The story · Die Geschichte
+
+Deptford, South London, the late seventies. A little Dixieland band plays in the corner of an almost empty pub, and Mark Knopfler is paying attention. He writes a song about it. In the summer of 1977 Dire Straits record a demo at Pathway Studios in North London. The tape reaches Charlie Gillett, who presents „Honky Tonk“ on BBC Radio London, and he simply plays it. By early 1979 the song is in the American top five.
+
+In K'Town three musicians play in the station café at 6:45, and the audience is one pug under a table. Henry listens to the whole set. He says nothing.
+
+**Emmy asks:** Who was your best tiny audience?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A pub band nobody came to hear. And one man who listened. |
+| **Deptford · 1970s** | A Dixieland band plays to an almost empty pub. |
+| **The listener** | Mark Knopfler watches, then goes home and writes. |
+| **Summer 1977** | A demo tape reaches a DJ. He plays it on the radio. |
+| **K'Town · 6:45** | Three musicians in the station café. Henry is the whole audience. |
+| **Emmy's question** | Who was your best tiny audience? |
+
+### Auf Deutsch
+
+Mark Knopfler sah in einem Pub in Deptford eine Dixieland-Band vor fast leerem Raum spielen und schrieb ein Lied darüber. 1977 landete das Demo bei Charlie Gillett von BBC Radio London, der es einfach spielte. 1979 war es in den US-Top-Five. In K'Town spielen drei Musiker im Bahnhofscafé, das Publikum ist Henry.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sultans of Swing |
+| **Band** | Dire Straits |
+| **Album** | Dire Straits |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | A pub band nobody came to hear. And one man who listened. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mony Mony
+
+**Tommy James and the Shondells** · *1968 · Roulette · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A great riff. And no title.
+
+### The story · Die Geschichte
+
+New York, 1968. Tommy James and his co-writers have a song with a fine groove and no title. James steps out for some air, looks across the rooftops and sees the lit sign of the Mutual of New York building: M-O-N-Y. That is the title, and nobody has to say it twice. Roulette Records even felt the need to set the record straight later: no, not Mutual of Omaha. The song reaches number one in Britain and the top three in America.
+
+In K'Town the savings bank sign blinks above the market square at 6:45. Henry reads it twice. He says nothing, but he does look at the baker.
+
+**Emmy asks:** Which sign gave you an idea?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A great riff. And no title. |
+| **New York · 1968** | Tommy James has the groove. He needs a name for it. |
+| **Stuck** | He steps outside for some air. |
+| **Look up** | Across the rooftops: the Mutual of New York sign. |
+| **K'Town · 6:45** | The bank sign blinks above the square. Henry reads it twice. |
+| **Emmy's question** | Which sign did you once mistake for an idea? |
+
+### Auf Deutsch
+
+New York, 1968: Tommy James hat einen starken Groove und keinen Titel. Auf dem Dach gegenüber leuchtet das Schild der Mutual of New York: MONY. Damit hat das Lied seinen Namen. In Großbritannien Platz eins, in den USA Platz drei. In K'Town blinkt das Sparkassenschild überm Marktplatz, Henry liest es zweimal.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mony Mony |
+| **Band** | Tommy James and the Shondells |
+| **Album** | Mony Mony |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A great riff. And no title. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I Shot the Sheriff
+
+**Eric Clapton** · *1974 · RSO · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He didn't want to release it. The room outvoted him.
+
+### The story · Die Geschichte
+
+Miami, 1974. Eric Clapton is making „461 Ocean Boulevard“, and guitarist George Terry nudges him toward a song from Bob Marley and the Wailers' 1973 album „Burnin'“. Clapton records it, but by his own later account he does not think it is quite right and does not want it released. Studio staff and the label disagree, and it goes out as the lead single. On 14 September 1974 it is number one in America, the only US number one of Clapton's solo career. Marley, Clapton writes, called afterwards and seemed pretty happy with it.
+
+In K'Town the kiosk at the station votes on the radio at 6:45. Henry loses three to one. He says nothing, but the radio is on.
+
+**Emmy asks:** What did you almost keep in the drawer?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He didn't want to release it. The room outvoted him. |
+| **Miami · 1974** | Eric Clapton records an album at a house on Ocean Boulevard. |
+| **The cover** | A guitarist in the band suggests a Bob Marley song. |
+| **Doubt** | Clapton says it isn't quite right. Studio and label say: release it. |
+| **K'Town · 6:45** | A vote at the station kiosk: radio on. Henry loses 3 to 1. |
+| **Emmy's question** | What did you almost keep in the drawer? |
+
+### Auf Deutsch
+
+Miami, 1974: Eric Clapton nimmt auf Anregung seines Gitarristen ein Lied von Bob Marley auf und will es nach eigener Aussage nicht veröffentlichen. Studio und Label setzen sich durch, am 14. September 1974 ist es in den USA auf Platz eins. Marley rief später an und war laut Clapton ganz zufrieden. In K'Town stimmt der Bahnhofskiosk über das Radio ab, Henry verliert 3 zu 1.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I Shot the Sheriff |
+| **Band** | Eric Clapton |
+| **Album** | 461 Ocean Boulevard |
+| **Released · Erschienen** | 1974 |
+| **In short · Kurz** | He didn't want to release it. The room outvoted him. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Eye of the Tiger
+
+**Survivor** · *1982 · Scotti Brothers · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The film wanted a Queen song. It didn't get one.
+
+### The story · Die Geschichte
+
+Hollywood, 1981. Sylvester Stallone is cutting a fight scene for „Rocky III“, and the rough cut runs to a Queen song. Most accounts say Queen would not give permission to use it. So Stallone asks Survivor, a rock band from Chicago, for something with the same punch. Jim Peterik and Frankie Sullivan write it, and the stuttering riff turns up while Peterik is driving. The film uses an early demo; the finished single goes to number one in America.
+
+In K'Town a jogger takes the station stairs two at a time at 6:45. Henry takes the lift. He says nothing, and he is not sorry.
+
+**Emmy asks:** What did you make because the first choice said no?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The film wanted a Queen song. It didn't get one. |
+| **Hollywood · 1981** | Sylvester Stallone cuts a fight scene to a Queen track. |
+| **No permission** | Queen's song is not available. He calls Survivor instead. |
+| **The brief** | Write something with the same punch. A riff arrives while driving. |
+| **K'Town · 6:45** | A jogger on the station stairs. Henry takes the lift. |
+| **Emmy's question** | What did you write because the first choice said no? |
+
+### Auf Deutsch
+
+Stallone schnitt eine Kampfszene für „Rocky III“ zu einem Queen-Lied. Die Freigabe kam nach den meisten Berichten nicht, also bat er Survivor um etwas mit demselben Schlag. Jim Peterik und Frankie Sullivan schrieben es, das Riff kam Peterik beim Autofahren. Der Film nutzt das Demo, die Single wurde in den USA Nummer eins. In K'Town nimmt jemand die Bahnhofstreppe im Laufschritt, Henry den Aufzug.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Eye of the Tiger |
+| **Band** | Survivor |
+| **Album** | Eye of the Tiger |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | The film wanted a Queen song. It didn't get one. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Walk on the Wild Side
 
 **Lou Reed** · *1972 · RCA · US #16*

@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Thursday 10 December 2026 | **[The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md)** | The Animals | An old folk song. One take. One morning. |
+| Thursday 10 December 2026 | **[Sultans of Swing](../stories/sultans-of-swing-dire-straits.md)** | Dire Straits | A pub band nobody came to hear. And one man who listened. |
+| Thursday 10 December 2026 | **[Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md)** | Tommy James and the Shondells | A great riff. And no title. |
+| Thursday 10 December 2026 | **[I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md)** | Eric Clapton | He didn't want to release it. The room outvoted him. |
+| Thursday 10 December 2026 | **[Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md)** | Survivor | The film wanted a Queen song. It didn't get one. |
 | Wednesday 9 December 2026 | **[Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md)** | Lou Reed | Two basses. One player. |
 | Wednesday 9 December 2026 | **[Time of the Season](../stories/time-of-the-season-the-zombies.md)** | The Zombies | The hit arrived after the band had left. |
 | Wednesday 9 December 2026 | **[Sugar Man](../stories/sugar-man-rodriguez.md)** | Rodriguez | A star on one continent. A stranger on his own. |

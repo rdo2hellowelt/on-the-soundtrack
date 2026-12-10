@@ -39,6 +39,7 @@
 ## E
 
 - **[Everybody's Talkin'](stories/everybody-s-talkin-harry-nilsson.md)** · Harry Nilsson · *Emmy's 6:45*
+- **[Eye of the Tiger](stories/eye-of-the-tiger-survivor.md)** · Survivor · *Emmy's 6:45*
 
 ## F
 
@@ -59,11 +60,13 @@
 - **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 - **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
+- **[The House of the Rising Sun](stories/the-house-of-the-rising-sun-the-animals.md)** · The Animals · *Emmy's 6:45*
 - **[Hurt](stories/hurt-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 
 ## I
 
 - **[(I Can't Get No) Satisfaction](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md)** · The Rolling Stones · *Emmy's 6:45*
+- **[I Shot the Sheriff](stories/i-shot-the-sheriff-eric-clapton.md)** · Eric Clapton · *Emmy's 6:45*
 - **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 - **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
 - **[Ice Ice Baby](stories/ice-ice-baby-vanilla-ice.md)** · Vanilla Ice · *Emmy's 6:45*
@@ -96,6 +99,7 @@
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
 - **[Money](stories/money-pink-floyd.md)** · Pink Floyd · *Emmy's 6:45*
+- **[Mony Mony](stories/mony-mony-tommy-james-and-the-shondells.md)** · Tommy James and the Shondells · *Emmy's 6:45*
 - **[Moon River](stories/moon-river-henry-mancini.md)** · Henry Mancini · *Emmy's 6:45*
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
 - **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
@@ -139,6 +143,7 @@
 - **[Stayin' Alive](stories/stayin-alive-bee-gees.md)** · Bee Gees · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Sugar Man](stories/sugar-man-rodriguez.md)** · Rodriguez · *Emmy's 6:45*
+- **[Sultans of Swing](stories/sultans-of-swing-dire-straits.md)** · Dire Straits · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 - **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
 

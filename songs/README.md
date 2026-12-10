@@ -8,6 +8,7 @@
 | Artist | Songs |
 | :-- | :-- |
 | **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
+| **The Animals** | [The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
@@ -31,8 +32,10 @@
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
 | **Dick Dale** | [Misirlou](../stories/misirlou-dick-dale.md) |
+| **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
+| **Eric Clapton** | [I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
@@ -86,9 +89,11 @@
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
 | **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |
 | **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
+| **Survivor** | [Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md) |
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
+| **Tommy James and the Shondells** | [Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md) |
 | **The Tornados** | [Telstar](../stories/telstar-the-tornados.md) |
 | **Toto** | [Africa](../stories/africa-toto.md) |
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |

@@ -95,3 +95,13 @@ Door 8. Emergency stop. Something white stands on the track: horns, beard, zero 
 Door 9. Appenweier, where the tracks split: one line goes straight to Strasbourg, ours climbs into the Black Forest. Everyone on the platform stares at their phone as if it might rescue them from a 1996 regional train. Henry looks at the firs. 🏔️
 
 > Türchen 9. Appenweier, die Weiche: Ein Gleis fährt nach Straßburg, unseres klettert in den Schwarzwald. Am Bahnsteig starren alle aufs Handy, als könnte eine App sie vor einem 96er-Regionalzug retten. Henry schaut in die Tannen.
+
+---
+
+## Door 10 · Offenburg
+
+*Thursday 10 December 2026 · 06:45* · Song: **Offenburg (RE2)**
+
+Door 10. Offenburg. In 1873, engineer Robert Gerwig looked at a wall of granite and decided a railway could climb it anyway. He was right, though our brakes sound like they still hold a grudge. Hold on to your coffee. 🚂
+
+> Türchen 10. Offenburg. 1873 schaute Ingenieur Robert Gerwig auf eine Wand aus Granit und beschloss, dass da trotzdem eine Bahnlinie hochpasst. Er hatte recht – auch wenn unsere Bremsen klingen, als wären sie ihm bis heute böse. Kaffee festhalten.
