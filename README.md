@@ -37,6 +37,7 @@
 - [Dueling Banjos · Eric Weissberg & Steve Mandell](stories/dueling-banjos-eric-weissberg-steve-mandell.md) · *1972 · Warner Bros. · US #2*
 - [Bohemian Rhapsody · Queen](stories/bohemian-rhapsody-queen.md) · *1975 · EMI · UK #1*
 - [Ain't No Sunshine · Bill Withers](stories/ain-t-no-sunshine-bill-withers.md) · *1971 · Sussex · US #3*
+- [Der Sarg auf der Bühne](features/der-sarg-auf-der-buehne.md)
 - [White Rabbit · Jefferson Airplane](stories/white-rabbit-jefferson-airplane.md) · *1967 · RCA Victor · US #8*
 - [Once in a Lifetime · Talking Heads](stories/once-in-a-lifetime-talking-heads.md) · *1980 · Sire · UK #14, US #91 (live)*
 - [Crazy · Gnarls Barkley](stories/crazy-gnarls-barkley.md) · *2006 · Warner Bros. · UK #1, US #2*

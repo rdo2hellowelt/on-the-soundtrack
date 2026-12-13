@@ -148,6 +148,7 @@
 ## S
 
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
+- **[Der Sarg auf der Bühne](features/der-sarg-auf-der-buehne.md)** · *Long read*
 - **[Seven Nation Army](stories/seven-nation-army-the-white-stripes.md)** · The White Stripes · *Emmy's 6:45*
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
 - **[Smells Like Teen Spirit](stories/smells-like-teen-spirit-nirvana.md)** · Nirvana · *Emmy's 6:45*

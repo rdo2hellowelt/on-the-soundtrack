@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Bohemian Rhapsody · Queen](bohemian-rhapsody-queen.md) · [📖 Contents · Inhalt](../README.md) · [White Rabbit · Jefferson Airplane](white-rabbit-jefferson-airplane.md) →
+**Read on · Weiterlesen:** ← [Bohemian Rhapsody · Queen](bohemian-rhapsody-queen.md) · [📖 Contents · Inhalt](../README.md) · [Der Sarg auf der Bühne](../features/der-sarg-auf-der-buehne.md) →

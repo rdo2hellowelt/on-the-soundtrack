@@ -7,6 +7,7 @@
 
 | Date | Article | | |
 | :-- | :-- | :-- | :-- |
+| Sunday 13 December 2026 | **[Der Sarg auf der Bühne](der-sarg-auf-der-buehne.md)** |  |  |
 | Sunday 4 October 2026 | **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** | How a studio accident and a refusal to follow the Motown rules created the most hauntingly beautiful record in soul history. | [Medium](https://emmyfromthecouncil.medium.com/the-brilliance-of-marvin-gayes-what-s-going-on-80e9ea0f61aa) |
 | Sunday 19 April 2026 | **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** | “We didn’t want to leave a trail. | [Medium](https://emmyfromthecouncil.medium.com/why-the-klfs-what-time-is-love-was-engineered-to-disappear-405327784ac7) |
 | Sunday 22 March 2026 | **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** | How Richard D. James used inverse FFT synthesis to turn sound into a canvas for the digital grotesque | [Medium](https://emmyfromthecouncil.medium.com/the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin-bec4d03ea735) |

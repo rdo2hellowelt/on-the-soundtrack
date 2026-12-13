@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Ain't No Sunshine · Bill Withers](ain-t-no-sunshine-bill-withers.md) · [📖 Contents · Inhalt](../README.md) · [Once in a Lifetime · Talking Heads](once-in-a-lifetime-talking-heads.md) →
+**Read on · Weiterlesen:** ← [Der Sarg auf der Bühne](../features/der-sarg-auf-der-buehne.md) · [📖 Contents · Inhalt](../README.md) · [Once in a Lifetime · Talking Heads](once-in-a-lifetime-talking-heads.md) →
