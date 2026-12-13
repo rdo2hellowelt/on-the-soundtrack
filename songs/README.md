@@ -26,28 +26,38 @@
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
+| **Daft Punk** | [Around the World](../stories/around-the-world-daft-punk.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
 | **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
+| **Depeche Mode** | [Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
+| **Dexys Midnight Runners** | [Come On Eileen](../stories/come-on-eileen-dexys-midnight-runners.md) |
 | **Dick Dale** | [Misirlou](../stories/misirlou-dick-dale.md) |
 | **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
+| **Donna Summer** | [I Feel Love](../stories/i-feel-love-donna-summer.md) |
+| **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eric Clapton** | [I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
+| **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
+| **Gerry Rafferty** | [Baker Street](../stories/baker-street-gerry-rafferty.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
+| **Gnarls Barkley** | [Crazy](../stories/crazy-gnarls-barkley.md) |
 | **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
 | **Harry Nilsson** | [Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
+| **Jefferson Airplane** | [White Rabbit](../stories/white-rabbit-jefferson-airplane.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
+| **John Denver** | [Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
@@ -59,6 +69,7 @@
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
+| **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
@@ -76,7 +87,9 @@
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
 | **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
+| **Queen** | [Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
+| **Ray Parker Jr.** | [Ghostbusters](../stories/ghostbusters-ray-parker-jr.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |
 | **Rodriguez** | [Sugar Man](../stories/sugar-man-rodriguez.md) |
@@ -91,11 +104,13 @@
 | **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
 | **Survivor** | [Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md) |
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
+| **Talking Heads** | [Once in a Lifetime](../stories/once-in-a-lifetime-talking-heads.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
 | **Tommy James and the Shondells** | [Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md) |
 | **The Tornados** | [Telstar](../stories/telstar-the-tornados.md) |
 | **Toto** | [Africa](../stories/africa-toto.md) |
+| **U2** | [With or Without You](../stories/with-or-without-you-u2.md) |
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
 | **Ultravox** | [Vienna](../stories/vienna-ultravox.md) |
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |

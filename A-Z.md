@@ -14,14 +14,19 @@
 - **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
 - **[Always Look on the Bright Side of Life](stories/always-look-on-the-bright-side-of-life-monty-python.md)** · Monty Python · *Emmy's 6:45*
 - **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
+- **[Around the World](stories/around-the-world-daft-punk.md)** · Daft Punk · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
 ## B
 
+- **[Baker Street](stories/baker-street-gerry-rafferty.md)** · Gerry Rafferty · *Emmy's 6:45*
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Because the Night](stories/because-the-night-patti-smith-group.md)** · Patti Smith Group · *Emmy's 6:45*
+- **[Billie Jean](stories/billie-jean-michael-jackson.md)** · Michael Jackson · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
 - **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
+- **[Blueberry Hill](stories/blueberry-hill-fats-domino.md)** · Fats Domino · *Emmy's 6:45*
+- **[Bohemian Rhapsody](stories/bohemian-rhapsody-queen.md)** · Queen · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -29,6 +34,8 @@
 - **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
 - **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
+- **[Come On Eileen](stories/come-on-eileen-dexys-midnight-runners.md)** · Dexys Midnight Runners · *Emmy's 6:45*
+- **[Crazy](stories/crazy-gnarls-barkley.md)** · Gnarls Barkley · *Emmy's 6:45*
 
 ## D
 
@@ -38,6 +45,7 @@
 
 ## E
 
+- **[Enjoy the Silence](stories/enjoy-the-silence-depeche-mode.md)** · Depeche Mode · *Emmy's 6:45*
 - **[Everybody's Talkin'](stories/everybody-s-talkin-harry-nilsson.md)** · Harry Nilsson · *Emmy's 6:45*
 - **[Eye of the Tiger](stories/eye-of-the-tiger-survivor.md)** · Survivor · *Emmy's 6:45*
 
@@ -50,6 +58,7 @@
 
 - **[Gangsta's Paradise](stories/gangsta-s-paradise-coolio.md)** · Coolio · *Emmy's 6:45*
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
+- **[Ghostbusters](stories/ghostbusters-ray-parker-jr.md)** · Ray Parker Jr. · *Emmy's 6:45*
 - **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 
 ## H
@@ -66,6 +75,7 @@
 ## I
 
 - **[(I Can't Get No) Satisfaction](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md)** · The Rolling Stones · *Emmy's 6:45*
+- **[I Feel Love](stories/i-feel-love-donna-summer.md)** · Donna Summer · *Emmy's 6:45*
 - **[I Shot the Sheriff](stories/i-shot-the-sheriff-eric-clapton.md)** · Eric Clapton · *Emmy's 6:45*
 - **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 - **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
@@ -84,6 +94,7 @@
 
 ## L
 
+- **[La Vie en rose](stories/la-vie-en-rose-edith-piaf.md)** · Édith Piaf · *Emmy's 6:45*
 - **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
@@ -112,6 +123,7 @@
 ## O
 
 - **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
+- **[Once in a Lifetime](stories/once-in-a-lifetime-talking-heads.md)** · Talking Heads · *Emmy's 6:45*
 
 ## P
 
@@ -151,6 +163,7 @@
 
 - **[Tainted Love](stories/tainted-love-soft-cell.md)** · Soft Cell · *Emmy's 6:45*
 - **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
+- **[Take Me Home, Country Roads](stories/take-me-home-country-roads-john-denver.md)** · John Denver · *Emmy's 6:45*
 - **[Take On Me](stories/take-on-me-a-ha.md)** · a-ha · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
@@ -179,8 +192,10 @@
 - **[Walk This Way](stories/walk-this-way-run-dmc.md)** · Run-DMC · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
+- **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
+- **[With or Without You](stories/with-or-without-you-u2.md)** · U2 · *Emmy's 6:45*
 - **[Wuthering Heights](stories/wuthering-heights-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
 
 ## Y

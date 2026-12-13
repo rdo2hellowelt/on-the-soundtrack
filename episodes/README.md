@@ -6,6 +6,21 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 13 December 2026 | **[Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md)** | John Denver | The anthem of West Virginia was written on a road in Maryland. |
+| Sunday 13 December 2026 | **[I Feel Love](../stories/i-feel-love-donna-summer.md)** | Donna Summer | Recorded in Munich in 1977. Originally tucked away on a B-side. |
+| Sunday 13 December 2026 | **[Ghostbusters](../stories/ghostbusters-ray-parker-jr.md)** | Ray Parker Jr. | Stuck on a movie deadline. Saved by a 4 a.m. TV commercial. |
+| Sunday 13 December 2026 | **[Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md)** | Depeche Mode | It started as a slow ballad played on a harmonium. |
+| Sunday 13 December 2026 | **[Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md)** | Queen | Recorded onto analog tape so many times it literally turned transparent. |
+| Saturday 12 December 2026 | **[White Rabbit](../stories/white-rabbit-jefferson-airplane.md)** | Jefferson Airplane | Composed on a second-hand upright piano missing eight keys at the top. |
+| Saturday 12 December 2026 | **[Once in a Lifetime](../stories/once-in-a-lifetime-talking-heads.md)** | Talking Heads | Brian Eno hid the beat so half the band heard a different 'one'. |
+| Saturday 12 December 2026 | **[Crazy](../stories/crazy-gnarls-barkley.md)** | Gnarls Barkley | Number one in Britain before a single CD reached the shops. |
+| Saturday 12 December 2026 | **[Blueberry Hill](../stories/blueberry-hill-fats-domino.md)** | Fats Domino | His producer hated the idea. It became his biggest hit. |
+| Saturday 12 December 2026 | **[Billie Jean](../stories/billie-jean-michael-jackson.md)** | Michael Jackson | 91 studio mixes. And a six-foot cardboard tube. |
+| Friday 11 December 2026 | **[With or Without You](../stories/with-or-without-you-u2.md)** | U2 | That endless shimmering sound is not a synthesizer. |
+| Friday 11 December 2026 | **[La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md)** | Édith Piaf | Written on scrap paper in a Paris café. Her closest friends told her not to sing it. |
+| Friday 11 December 2026 | **[Come On Eileen](../stories/come-on-eileen-dexys-midnight-runners.md)** | Dexys Midnight Runners | No synthesizers. Just fiddles, banjos, and dungarees. |
+| Friday 11 December 2026 | **[Baker Street](../stories/baker-street-gerry-rafferty.md)** | Gerry Rafferty | One of pop's greatest sax solos was paid with a £27 cheque. |
+| Friday 11 December 2026 | **[Around the World](../stories/around-the-world-daft-punk.md)** | Daft Punk | Three words, repeated 144 times. Seven minutes of pure machinery. |
 | Thursday 10 December 2026 | **[The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md)** | The Animals | An old folk song. One take. One morning. |
 | Thursday 10 December 2026 | **[Sultans of Swing](../stories/sultans-of-swing-dire-straits.md)** | Dire Straits | A pub band nobody came to hear. And one man who listened. |
 | Thursday 10 December 2026 | **[Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md)** | Tommy James and the Shondells | A great riff. And no title. |

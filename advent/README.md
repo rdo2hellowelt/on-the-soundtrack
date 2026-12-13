@@ -105,3 +105,33 @@ Door 9. Appenweier, where the tracks split: one line goes straight to Strasbourg
 Door 10. Offenburg. In 1873, engineer Robert Gerwig looked at a wall of granite and decided a railway could climb it anyway. He was right, though our brakes sound like they still hold a grudge. Hold on to your coffee. 🚂
 
 > Türchen 10. Offenburg. 1873 schaute Ingenieur Robert Gerwig auf eine Wand aus Granit und beschloss, dass da trotzdem eine Bahnlinie hochpasst. Er hatte recht – auch wenn unsere Bremsen klingen, als wären sie ihm bis heute böse. Kaffee festhalten.
+
+---
+
+## Door 11 · Haslach
+
+*Friday 11 December 2026 · 06:45* · Song: **Haslach (RE2)**
+
+Door 11. Haslach. Half-timbered houses leaning so close to the track you could hand out flyers from the upper deck. At the level crossing, Dub United blasts out of a waiting car radio — louder than Hans's whistle, which is an achievement. 🌊
+
+> Türchen 11. Haslach im Kinzigtal. Fachwerkhäuser so nah am Gleis, dass man aus dem Oberdeck fast Post verteilen könnte. Am Bahnübergang dröhnt Dub United aus einem wartenden Autoradio – lauter als Hans' Trillerpfeife, was echt eine Leistung ist.
+
+---
+
+## Door 12 · Hornberg
+
+*Saturday 12 December 2026 · 06:45* · Song: **Hornberg (RE2)**
+
+Door 12. Hornberg, 1564. The town loaded every cannon for a visiting duke, fired at a cloud of dust, and realised it was just a cart. By the time the duke arrived, they had nothing left. Remind you of any train announcements? 💥
+
+> Türchen 12. Hornberg, 1564. Die Stadt lud alle Kanonen für einen Herzog, feuerte auf eine Staubwolke und merkte zu spät, dass es nur ein Karren war. Als der Herzog kam, war das Pulver weg. Erinnert irgendwie an manche Durchsagen hier im Zug.
+
+---
+
+## Door 13 · Das Viadukt
+
+*Sunday 13 December 2026 · 06:45* · Song: **Das Viadukt (RE2)**
+
+Door 13, third Advent. Look straight down: a stone viaduct high above the treetops. For five seconds this rusty tin can floats in thin air, and the ceiling turns half-translucent like a submarine in the mist. Breathe. LP 3 is out today. 🌉
+
+> Türchen 13, dritter Advent. Schaut nach unten: ein Steinviadukt hoch über den Baumwipfeln. Für fünf Sekunden schwebt diese Blechkiste einfach in der Luft, und die Decke wirkt kurz durchsichtig wie bei einem U-Boot im Nebel. Durchatmen. LP 3 ist heute draußen.

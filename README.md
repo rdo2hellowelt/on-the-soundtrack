@@ -27,6 +27,18 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Take Me Home, Country Roads · John Denver](stories/take-me-home-country-roads-john-denver.md) · *1971 · RCA · US #2*
+- [Ghostbusters · Ray Parker Jr.](stories/ghostbusters-ray-parker-jr.md) · *1984 · Arista · US #1, UK #2*
+- [Enjoy the Silence · Depeche Mode](stories/enjoy-the-silence-depeche-mode.md) · *1990 · Mute · UK #6, US #8*
+- [Bohemian Rhapsody · Queen](stories/bohemian-rhapsody-queen.md) · *1975 · EMI · UK #1*
+- [White Rabbit · Jefferson Airplane](stories/white-rabbit-jefferson-airplane.md) · *1967 · RCA Victor · US #8*
+- [Crazy · Gnarls Barkley](stories/crazy-gnarls-barkley.md) · *2006 · Warner Bros. · UK #1, US #2*
+- [Blueberry Hill · Fats Domino](stories/blueberry-hill-fats-domino.md) · *1956 · Imperial · US R&B #1, US #2*
+- [Billie Jean · Michael Jackson](stories/billie-jean-michael-jackson.md) · *1983 · Epic · US #1, UK #1*
+- [With or Without You · U2](stories/with-or-without-you-u2.md) · *1987 · Island · US #1, UK #4*
+- [La Vie en rose · Édith Piaf](stories/la-vie-en-rose-edith-piaf.md) · *1947 · Columbia*
+- [Come On Eileen · Dexys Midnight Runners](stories/come-on-eileen-dexys-midnight-runners.md) · *1982 · Mercury · UK #1, US #1*
+- [Baker Street · Gerry Rafferty](stories/baker-street-gerry-rafferty.md) · *1978 · United Artists · US #2, UK #3*
 - [Sultans of Swing · Dire Straits](stories/sultans-of-swing-dire-straits.md) · *1978 · Vertigo · US #4*
 - [Mony Mony · Tommy James and the Shondells](stories/mony-mony-tommy-james-and-the-shondells.md) · *1968 · Roulette · UK #1*
 - [Eye of the Tiger · Survivor](stories/eye-of-the-tiger-survivor.md) · *1982 · Scotti Brothers · US #1*
@@ -90,6 +102,7 @@
 - [Into My Arms · Nick Cave & the Bad Seeds](stories/into-my-arms-nick-cave-the-bad-seeds.md) · *1997 · Mute*
 - [Homeward Bound · Simon & Garfunkel](stories/homeward-bound-simon-garfunkel.md) · *1966 · Columbia · US #5*
 - [Downtown Train · Tom Waits](stories/downtown-train-tom-waits.md) · *1985 · Island*
+- [Chattanooga Choo Choo · Glenn Miller and His Orchestra](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) · *1941 · Bluebird · US #1*
 - [City of New Orleans · Arlo Guthrie](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) · *1972 · Reprise · US #18*
 - [Midnight Train to Georgia · Gladys Knight & the Pips](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) · *1973 · Buddah · US #1*
 - [If It's Monday Morning · Lee Hazlewood](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) · *1971*
@@ -101,6 +114,15 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [I Feel Love · Donna Summer](stories/i-feel-love-donna-summer.md) · *1977 · Casablanca · UK #1, US #6*
+- [Enjoy the Silence · Depeche Mode](stories/enjoy-the-silence-depeche-mode.md) · *1990 · Mute · UK #6, US #8*
+- [Bohemian Rhapsody · Queen](stories/bohemian-rhapsody-queen.md) · *1975 · EMI · UK #1*
+- [White Rabbit · Jefferson Airplane](stories/white-rabbit-jefferson-airplane.md) · *1967 · RCA Victor · US #8*
+- [Once in a Lifetime · Talking Heads](stories/once-in-a-lifetime-talking-heads.md) · *1980 · Sire · UK #14, US #91 (live)*
+- [Billie Jean · Michael Jackson](stories/billie-jean-michael-jackson.md) · *1983 · Epic · US #1, UK #1*
+- [With or Without You · U2](stories/with-or-without-you-u2.md) · *1987 · Island · US #1, UK #4*
+- [Baker Street · Gerry Rafferty](stories/baker-street-gerry-rafferty.md) · *1978 · United Artists · US #2, UK #3*
+- [Around the World · Daft Punk](stories/around-the-world-daft-punk.md) · *1997 · Virgin · US Dance #1, UK #5*
 - [The House of the Rising Sun · The Animals](stories/the-house-of-the-rising-sun-the-animals.md) · *1964 · Columbia · UK #1, US #1*
 - [I Shot the Sheriff · Eric Clapton](stories/i-shot-the-sheriff-eric-clapton.md) · *1974 · RSO · US #1*
 - [Walk on the Wild Side · Lou Reed](stories/walk-on-the-wild-side-lou-reed.md) · *1972 · RCA · US #16*
@@ -138,8 +160,10 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Once in a Lifetime · Talking Heads](stories/once-in-a-lifetime-talking-heads.md) · *1980 · Sire · UK #14, US #91 (live)*
+- [Around the World · Daft Punk](stories/around-the-world-daft-punk.md) · *1997 · Virgin · US Dance #1, UK #5*
 - [Sugar Man · Rodriguez](stories/sugar-man-rodriguez.md) · *1970 · Sussex*
-- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
+- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · Warner Bros. · UK #3*
 - [A Whiter Shade of Pale · Procol Harum](stories/a-whiter-shade-of-pale-procol-harum.md) · *1967 · Deram · UK #1*
 - [Telstar · The Tornados](stories/telstar-the-tornados.md) · *1962 · Decca · UK #1 · US #1*
 - [Stayin' Alive · Bee Gees](stories/stayin-alive-bee-gees.md) · *1977 · RSO · US #1, UK #4*
@@ -159,7 +183,6 @@
 - [Sandstorm · Darude](stories/sandstorm-darude.md) · *1999 · 16 Inch Records · UK #3*
 - [Heart of Gold · Neil Young](stories/heart-of-gold-neil-young.md) · *1972 · Reprise · US #1*
 - [Good Vibrations · The Beach Boys](stories/good-vibrations-the-beach-boys.md) · *1966 · Capitol · US #1, UK #1*
-- [Chattanooga Choo Choo · Glenn Miller and His Orchestra](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) · *1941 · Bluebird · US #1*
 - [Bitter Sweet Symphony · The Verve](stories/bitter-sweet-symphony-the-verve.md) · *1997 · Hut Recordings · UK #2*
 - [Folsom Prison Blues · Johnny Cash](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · *1955 · Sun · US Country #4*
 - [The Loco-Motion · Little Eva](episodes/2026-11/2026-11-25_02_the-loco-motion.md) · *1962 · Dimension · US #1*
@@ -168,6 +191,7 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Blueberry Hill · Fats Domino](stories/blueberry-hill-fats-domino.md) · *1956 · Imperial · US R&B #1, US #2*
 - [The House of the Rising Sun · The Animals](stories/the-house-of-the-rising-sun-the-animals.md) · *1964 · Columbia · UK #1, US #1*
 - [I Shot the Sheriff · Eric Clapton](stories/i-shot-the-sheriff-eric-clapton.md) · *1974 · RSO · US #1*
 - [Walk This Way · Run-DMC](stories/walk-this-way-run-dmc.md) · *1986 · Profile Records · US #4*
@@ -209,9 +233,10 @@
 
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
+- [Ghostbusters · Ray Parker Jr.](stories/ghostbusters-ray-parker-jr.md) · *1984 · Arista · US #1, UK #2*
 - [Eye of the Tiger · Survivor](stories/eye-of-the-tiger-survivor.md) · *1982 · Scotti Brothers · US #1*
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
-- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · UK #3*
+- [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · Warner Bros. · UK #3*
 - [Ode to Billie Joe · Bobbie Gentry](stories/ode-to-billie-joe-bobbie-gentry.md) · *1967 · Capitol · US #1*
 - [Misirlou · Dick Dale](stories/misirlou-dick-dale.md) · *1962 · Deltone*
 - [Where Is My Mind? · Pixies](stories/where-is-my-mind-pixies.md) · *1988 · 4AD*
@@ -237,6 +262,7 @@
 
 ### ☝️ [One-Hit Wonders](https://rdo2hellowelt.github.io/on-the-soundtrack/onehit.html)
 
+- [Come On Eileen · Dexys Midnight Runners](stories/come-on-eileen-dexys-midnight-runners.md) · *1982 · Mercury · UK #1, US #1*
 - [Tequila · The Champs](stories/tequila-the-champs.md) · *1958 · Challenge Records · US #1*
 - [Rock Me Amadeus · Falco](stories/rock-me-amadeus-falco.md) · *1985 · GiG / A&M · US #1*
 - [Kung Fu Fighting · Carl Douglas](stories/kung-fu-fighting-carl-douglas.md) · *1974 · Pye (UK) / 20th Century (US) · UK #1, US #1*

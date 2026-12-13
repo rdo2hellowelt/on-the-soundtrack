@@ -7,13 +7,14 @@ hook: "A cheerful tune sung from a cross."
 question: "What do you whistle when the train is late?"
 rubriken: ["screen","strange"]
 genre: "Pop"
+label: "Warner Bros."
 chart: "UK #3"
 jahr: 1979
 ---
 
 # 🎙️ Always Look on the Bright Side of Life
 
-**Monty Python** · *1979 · UK #3*
+**Monty Python** · *1979 · Warner Bros. · UK #3*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 

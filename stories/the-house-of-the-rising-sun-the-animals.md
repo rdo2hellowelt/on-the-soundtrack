@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Sultans of Swing · Dire Straits](sultans-of-swing-dire-straits.md) →
+**Read on · Weiterlesen:** ← [Around the World · Daft Punk](around-the-world-daft-punk.md) · [📖 Contents · Inhalt](../README.md) · [Sultans of Swing · Dire Straits](sultans-of-swing-dire-straits.md) →

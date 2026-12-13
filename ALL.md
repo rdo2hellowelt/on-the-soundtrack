@@ -2,6 +2,725 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Take Me Home, Country Roads
+
+**John Denver** · *1971 · RCA · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The anthem of West Virginia was written on a road in Maryland.
+
+### The story · Die Geschichte
+
+Late 1970. Driving along Clopper Road in Montgomery County, Maryland, toward a family reunion, songwriters Bill Danoff and Taffy Nivert start sketching a song about rural roads. Neither of them had ever set foot in West Virginia; they briefly considered 'Massachusetts' because it had the same four syllables, before settling on West Virginia for its sound. They finished the track with John Denver in Washington, D.C., and RCA took it to US number two in 1971.
+
+In K'Town, an old paper road map lies spread across the kitchen table. Sir Henry places one paw firmly on the wrong border and says nothing.
+
+**Emmy asks:** Which place do you love even though you've barely been there?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The anthem of West Virginia was written on a road in Maryland. |
+| **Maryland · 1970** | Bill Danoff and Taffy Nivert drive to a family reunion. Clopper Road in Montgomery County. |
+| **Never been there** | Neither writer had visited West Virginia. They almost chose 'Massachusetts' instead. |
+| **Washington, D.C.** | They play the unfinished draft for John Denver. The three finish it past midnight. |
+| **K'Town · 6:45** | A paper road map unfolded on the table. Henry puts one paw on the wrong town. |
+| **Emmy's question** | Which place do you love even though you've barely been there? |
+
+### Auf Deutsch
+
+Die berühmte Hymne auf West Virginia entstand auf einer Straße in Maryland – die Autoren Bill Danoff und Taffy Nivert waren noch nie dort gewesen und hatten fast „Massachusetts“ genommen, bevor sie das Lied mit John Denver vollendeten. In K'Town setzt Sir Henry seine Pfote auf die falsche Stadt der Landkarte.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Take Me Home, Country Roads |
+| **Band** | John Denver |
+| **Album** | Poems, Prayers & Promises |
+| **Released · Erschienen** | 1971 |
+| **Duration · Dauer** | 3:10 |
+| **In short · Kurz** | The anthem of West Virginia was written on a road in Maryland. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I Feel Love
+
+**Donna Summer** · *1977 · Casablanca · UK #1, US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Recorded in Munich in 1977. Originally tucked away on a B-side.
+
+### The story · Die Geschichte
+
+Munich, 1977. For the futuristic finale of Donna Summer's concept album, Giorgio Moroder rents a modular Moog synthesizer and builds a pulsing sequencer groove with technician Robby Wedel—no live band except Summer's vocals. In Berlin, Brian Eno runs into David Bowie's studio with the record, declaring it will change club music for the next fifteen years. Initially released as a B-side on Casablanca Records, DJs flip the single over and send it to number one in the UK.
+
+In K'Town, the utility-room washing machine hits a steady 120-BPM spin cycle at 6:45. Sir Henry sits beside it and says nothing.
+
+**Emmy asks:** Which B-side turned out better than the A-side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Recorded in Munich in 1977. Originally tucked away on a B-side. |
+| **Musicland Studios · Munich** | Giorgio Moroder rents a modular Moog to build the sound of the future. |
+| **No live band** | Only Donna Summer's voice and a sequencer. Recorded with technician Robby Wedel. |
+| **Berlin · Brian Eno** | Eno rushes into David Bowie's session: this will change club music for fifteen years. |
+| **K'Town · 6:45** | The washing machine hits its spin cycle. Henry listens to the steady pulse. |
+| **Emmy's question** | Which B-side turned out better than the A-side? |
+
+### Auf Deutsch
+
+1977 mietete Giorgio Moroder in München einen modularen Moog für Donna Summer. Brian Eno sagte David Bowie in Berlin, das werde die Clubmusik für 15 Jahre verändern. Eigentlich nur die B-Seite, drehten DJs die Single um – Platz 1 in Großbritannien. In K'Town lauscht Sir Henry dem Schleudergang.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I Feel Love |
+| **Band** | Donna Summer |
+| **Album** | I Remember Yesterday |
+| **Released · Erschienen** | 1977 |
+| **Duration · Dauer** | 5:53 |
+| **In short · Kurz** | Recorded in Munich in 1977. Originally tucked away on a B-side. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Ghostbusters
+
+**Ray Parker Jr.** · *1984 · Arista · US #1, UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Stuck on a movie deadline. Saved by a 4 a.m. TV commercial.
+
+### The story · Die Geschichte
+
+1984, Los Angeles. Given just a few days to deliver a theme song for Ivan Reitman's ghost comedy, Ray Parker Jr. hits a creative wall—until 4:00 a.m., when a low-budget local TV commercial inspires him to structure the track like a late-night service jingle. He loops his rhythm section to reach four minutes, and Arista Records takes it to number one on the US Hot 100 for three weeks.
+
+In K'Town, a white sheet catches the wind on the garden line at 6:45. Sir Henry stares at it calmly and says nothing.
+
+**Emmy asks:** What's the strangest place a good idea ever found you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Stuck on a movie deadline. Saved by a 4 a.m. TV commercial. |
+| **Los Angeles · 1984** | Ray Parker Jr. has only days to write a theme for a comedy about ghosts. |
+| **Four in the morning** | He spots a late-night pest-control ad. A cheesy local jingle sparks the whole hook. |
+| **Tight deadline** | He loops his rhythm tracks to hit four minutes. The film's stars shout the response. |
+| **K'Town · 6:45** | A stray bedsheet on the washing line. Henry is not fooled for a second. |
+| **Emmy's question** | What's the strangest place a good idea ever found you? |
+
+### Auf Deutsch
+
+Unter extremem Zeitdruck fand Ray Parker Jr. 1984 die rettende Idee um vier Uhr morgens im Nachtprogramm: Ein billiger Werbespot lieferte die Struktur für den Kino-Hit, der drei Wochen auf Platz 1 der US-Charts stand. In K'Town lässt sich Sir Henry von keinem Bettlaken auf der Leine erschrecken.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Ghostbusters |
+| **Band** | Ray Parker Jr. |
+| **Album** | Ghostbusters (Original Soundtrack) |
+| **Released · Erschienen** | 1984 |
+| **Duration · Dauer** | 4:04 |
+| **In short · Kurz** | Stuck on a movie deadline. Saved by a 4 a.m. TV commercial. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Enjoy the Silence
+
+**Depeche Mode** · *1990 · Mute · UK #6, US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It started as a slow ballad played on a harmonium.
+
+### The story · Die Geschichte
+
+1989. Martin Gore brings a quiet, slow demo recorded on a harmonium into the Violator sessions. Alan Wilder and producer Flood hear hit potential if they lift the tempo and add a driving beat. Gore resists at first, worried it clashes with the song's calm mood, before adding the crisp guitar riff that ties it together. Released on Mute Records in February 1990, it reaches UK number six and becomes Depeche Mode's only US Top 10 single.
+
+In K'Town, nobody speaks before the kettle boils. Sir Henry sits in the kitchen at 6:45, practicing what he preaches—and saying nothing.
+
+**Emmy asks:** Are you a morning talker or do you prefer the quiet?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It started as a slow ballad played on a harmonium. |
+| **1989 · Martin Gore's demo** | Quiet, melancholy, barely a beat. Just Martin's voice and a reed organ. |
+| **Alan Wilder steps in** | He and producer Flood hear a hit. They speed it up into a dance groove. |
+| **Gore comes around** | At first he resists the fast tempo. Then he adds the signature guitar riff. |
+| **K'Town · 6:45** | Nobody speaks before coffee. Henry is the master of quiet. |
+| **Emmy's question** | Are you a morning talker or do you prefer the quiet? |
+
+### Auf Deutsch
+
+Martin Gore schrieb das Stück 1989 als ruhige Harmonium-Ballade. Alan Wilder und Produzent Flood machten daraus ein schnelles Tanzstück, Gore steuerte widerstrebend das Gitarrenriff bei – es wurde Depeche Modes einziger US-Top-10-Hit. In K'Town wahrt Sir Henry die Morgenruhe.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Enjoy the Silence |
+| **Band** | Depeche Mode |
+| **Album** | Violator |
+| **Released · Erschienen** | 1990 |
+| **Duration · Dauer** | 4:16 |
+| **In short · Kurz** | It started as a slow ballad played on a harmonium. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Bohemian Rhapsody
+
+**Queen** · *1975 · EMI · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Recorded onto analog tape so many times it literally turned transparent.
+
+### The story · Die Geschichte
+
+Autumn 1975. Queen spend weeks layering roughly 180 vocal overdubs onto 24-track analog tape, singing up to twelve hours a day until the tape wears so thin you can see through it. EMI executives worry that a nearly six-minute suite with no pop chorus won't get radio play. So Freddie Mercury hands an advance reel-to-reel copy to Capital Radio DJ Kenny Everett, who plays it repeatedly over one weekend. Record shops are flooded, and it spends nine weeks at UK number one.
+
+In K'Town, a worn cassette ribbon rests beside the stereo. Sir Henry steps over it at 6:45 and says nothing.
+
+**Emmy asks:** What did someone say was 'too long' that turned out just right?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Recorded onto analog tape so many times it literally turned transparent. |
+| **Wales · 1975** | 180 vocal overdubs. Ten to twelve hours a day. |
+| **EMI doubts the single** | Six minutes long, no real chorus. Executives want another track instead. |
+| **Kenny Everett's weekend** | Freddie Mercury slips him a reel-to-reel tape. The DJ plays it on air all weekend. |
+| **K'Town · 6:45** | An old cassette ribbon near the turntable. Henry steps over it without a sound. |
+| **Emmy's question** | What did someone say was 'too long' that turned out just right? |
+
+### Auf Deutsch
+
+1975 sangen Queen rund 180 Gesangsspuren auf Analogband, bis das Band durchsichtig wurde. EMI hielt das sechsminütige Stück ohne Refrain für zu lang fürs Radio – also spielte DJ Kenny Everett ein Vorabband ein ganzes Wochenende lang. In K'Town steigt Sir Henry schweigend über ein altes Kassettenband.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Bohemian Rhapsody |
+| **Band** | Queen |
+| **Album** | A Night at the Opera |
+| **Released · Erschienen** | 1975 |
+| **Duration · Dauer** | 5:55 |
+| **In short · Kurz** | Recorded onto analog tape so many times it literally turned transparent. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ White Rabbit
+
+**Jefferson Airplane** · *1967 · RCA Victor · US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Composed on a second-hand upright piano missing eight keys at the top.
+
+### The story · Die Geschichte
+
+San Francisco, early 1966. Grace Slick buys a battered, bright-red upright piano from a furniture warehouse for next to nothing. Eight to ten keys in the upper register are completely missing, which doesn't bother her—she hears the missing notes in her head. Built on a driving bolero rhythm and Lewis Carroll imagery, the track clocks in at just two and a half minutes, making it easy for radio DJs to play, and reaches number eight on the US Hot 100 on RCA Victor in 1967.
+
+In K'Town, the living-room piano has one sticking key. Sir Henry rests his chin on the bench at 6:45, saying nothing.
+
+**Emmy asks:** What broken tool did you use to make something that worked?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Composed on a second-hand upright piano missing eight keys at the top. |
+| **San Francisco · 1966** | Grace Slick buys a cheap red-painted piano at a local warehouse store. |
+| **Missing keys** | Eight to ten upper keys are gone. She hears the missing notes in her head. |
+| **Ravel meets Carroll** | Built like a Spanish bolero. Lyrics drawn from Alice in Wonderland. |
+| **K'Town · 6:45** | The living-room upright has a sticky F-sharp. Henry rests his chin on the bench. |
+| **Emmy's question** | What broken tool did you use to make something that worked? |
+
+### Auf Deutsch
+
+Grace Slick komponierte den Klassiker 1966 auf einem billigen roten Klavier, dem rund acht hohe Tasten fehlten – die fehlenden Töne hörte sie einfach im Kopf. Mit zweieinhalb Minuten Länge lief es perfekt im Radio und stieg 1967 auf Platz 8 der US-Charts. In K'Town stützt Sir Henry sein Kinn auf die Klavierbank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | White Rabbit |
+| **Band** | Jefferson Airplane |
+| **Album** | Surrealistic Pillow |
+| **Released · Erschienen** | 1967 |
+| **Duration · Dauer** | 2:31 |
+| **In short · Kurz** | Composed on a second-hand upright piano missing eight keys at the top. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Once in a Lifetime
+
+**Talking Heads** · *1980 · Sire · UK #14, US #91 (live)*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Brian Eno hid the beat so half the band heard a different 'one'.
+
+### The story · Die Geschichte
+
+1980, Compass Point Studios in the Bahamas. Talking Heads and producer Brian Eno build tracks out of long, Afrobeat-inspired studio jams. Eno deliberately shifts the rhythmic emphasis so different musicians hear a different downbeat—creating two centers of gravity at once. David Byrne delivers his lines like a bewildered radio preacher. Released by Sire Records, the 1981 single peaks at number 14 in the UK and misses the US Hot 100 entirely, only to become one of the most iconic songs of the decade.
+
+In K'Town, the kitchen clock and the hallway clock are three minutes apart. Sir Henry follows neither and says nothing.
+
+**Emmy asks:** When did two people in the same room hear completely different beats?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Brian Eno hid the beat so half the band heard a different 'one'. |
+| **Bahamas · 1980** | Compass Point Studios. Talking Heads build loops from studio jams. |
+| **Two centers of gravity** | Brian Eno shifts the rhythmic count. Different players feel the downbeat elsewhere. |
+| **David Byrne's sermon** | He improvises like a radio preacher. The original 1981 US single misses the Hot 100. |
+| **K'Town · 6:45** | Two clocks on the kitchen wall. Henry follows neither of them. |
+| **Emmy's question** | When did two people in the same room hear completely different beats? |
+
+### Auf Deutsch
+
+1980 auf den Bahamas verschob Produzent Brian Eno bei den Talking Heads den Takt so geschickt, dass Teile der Band die „Eins“ an verschiedenen Stellen hörten. Die Single verpasste 1981 die US-Charts, wurde aber zum Klassiker. In K'Town ignoriert Sir Henry beide Uhren im Flur.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Once in a Lifetime |
+| **Band** | Talking Heads |
+| **Album** | Remain in Light |
+| **Released · Erschienen** | 1980 |
+| **Duration · Dauer** | 4:19 |
+| **In short · Kurz** | Brian Eno hid the beat so half the band heard a different 'one'. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Crazy
+
+**Gnarls Barkley** · *2006 · Warner Bros. · UK #1, US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Number one in Britain before a single CD reached the shops.
+
+### The story · Die Geschichte
+
+April 2006. Danger Mouse and CeeLo Green—recording as Gnarls Barkley—reach number one on the UK Singles Chart purely on digital downloads, a full week before the physical CD arrives in shops. It stays at the top for nine consecutive weeks, until the duo and Warner Bros. voluntarily pull the CD from retail shelves so people won't grow sick of hearing it. Even deleted, it finishes 2006 as Britain's biggest-selling single of the year.
+
+In K'Town, the turntable has no download button. Sir Henry sits in front of the record shelf at 6:45, saying nothing.
+
+**Emmy asks:** Have you ever walked away from success just to keep it from wearing thin?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Number one in Britain before a single CD reached the shops. |
+| **April 2006 · UK** | Danger Mouse and CeeLo Green. First UK #1 on downloads alone. |
+| **Nine weeks at the top** | It stays #1 for over two months. Everyone plays it everywhere. |
+| **The deletion** | The band pulls the physical CD from stores so people won't get sick of the song. |
+| **K'Town · 6:45** | Only vinyl and CDs in the rack. Henry guards the physical shelf. |
+| **Emmy's question** | Have you ever walked away from success just to keep it from wearing thin? |
+
+### Auf Deutsch
+
+Im April 2006 erreichten Gnarls Barkley als Erste allein durch Downloads Platz 1 in Großbritannien, noch bevor die CD im Laden stand. Nach neun Wochen nahmen sie die physische Single selbst vom Markt, damit sich niemand daran satthört. In K'Town hütet Sir Henry das Plattenregal.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Crazy |
+| **Band** | Gnarls Barkley |
+| **Album** | St. Elsewhere |
+| **Released · Erschienen** | 2006 |
+| **Duration · Dauer** | 2:58 |
+| **In short · Kurz** | Number one in Britain before a single CD reached the shops. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Blueberry Hill
+
+**Fats Domino** · *1956 · Imperial · US R&B #1, US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> His producer hated the idea. It became his biggest hit.
+
+### The story · Die Geschichte
+
+Los Angeles, 1956. Short on material during a recording session, Fats Domino suggests cutting an old 1940 standard previously recorded by Glenn Miller and Louis Armstrong. Producer Dave Bartholomew strongly objects, calling it tired and overdone. Fats insists anyway; engineer Bunny Robyn splices together the best fragments, and Imperial Records releases his biggest career hit—eleven weeks at number one on the US R&B chart and number two Pop.
+
+In K'Town, there is frost on the hill behind the tracks. Sir Henry sits at the bottom and declines to budge until breakfast is served.
+
+**Emmy asks:** When were you right even though everyone told you to drop it?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | His producer hated the idea. It became his biggest hit. |
+| **1940 · A cowboy tune** | Written as a traditional pop song. Glenn Miller and Louis Armstrong recorded it. |
+| **Los Angeles · 1956** | Running low on songs in the studio. Fats Domino suggests Blueberry Hill. |
+| **Dave Bartholomew says no** | Too old-fashioned, already done to death. Fats insists. Engineer Bunny Robyn splices the takes. |
+| **K'Town · 6:45** | Frost on the hill behind the station. Henry refuses to climb it before breakfast. |
+| **Emmy's question** | When were you right even though everyone told you to drop it? |
+
+### Auf Deutsch
+
+1956 wollte Fats Domino einen alten Schlager von 1940 aufnehmen. Sein Produzent Dave Bartholomew lehnte ab, das Stück sei ausgelutscht. Fats bestand darauf – und landete seinen größten Hit. In K'Town verweigert Sir Henry vor dem Frühstück jeden Schritt bergauf.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Blueberry Hill |
+| **Band** | Fats Domino |
+| **Album** | This Is Fats Domino! |
+| **Released · Erschienen** | 1956 |
+| **Duration · Dauer** | 2:21 |
+| **In short · Kurz** | His producer hated the idea. It became his biggest hit. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Billie Jean
+
+**Michael Jackson** · *1983 · Epic · US #1, UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> 91 studio mixes. And a six-foot cardboard tube.
+
+### The story · Die Geschichte
+
+Los Angeles, 1982. During the Thriller sessions at Westlake Studios, Quincy Jones wants to trim the 29-second drum intro, but Michael Jackson insists on keeping it. For vocal overdubs, engineer Bruce Swedien has Jackson sing through a five-to-six-foot cardboard tube to shape the resonance naturally. Swedien famously mixes the track 91 times—only to return to Mix No. 2 for the final Epic Records release, which hits number one in both the US and the UK.
+
+In K'Town, an empty cardboard tube lies by the hallway radiator. Sir Henry sniffs it once and moves on in silence.
+
+**Emmy asks:** When was your second attempt better than your ninety-first?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | 91 studio mixes. And a six-foot cardboard tube. |
+| **Los Angeles · 1982** | Westlake Recording Studios. Quincy Jones wants to cut the long intro. |
+| **The drum intro** | Jackson refuses to trim those 29 seconds. It's the part that makes him want to dance. |
+| **The cardboard tube** | Engineer Bruce Swedien hands him a long tube. Jackson sings vocal ad-libs right through it. |
+| **K'Town · 6:45** | An empty wrapping-paper tube on the rug. Henry sniffs one end, ignores the other. |
+| **Emmy's question** | When was your second attempt better than your ninety-first? |
+
+### Auf Deutsch
+
+1982 ließ Toningenieur Bruce Swedien Michael Jackson Teile des Gesangs durch eine lange Papprolle singen und kämpfte mit ihm um das 29-Sekunden-Intro. Nach 91 Mischungen nahm er am Ende wieder Mix Nummer 2. In K'Town beschnuppert Sir Henry eine leere Geschenkpapierrolle.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Billie Jean |
+| **Band** | Michael Jackson |
+| **Album** | Thriller |
+| **Released · Erschienen** | 1983 |
+| **Duration · Dauer** | 4:54 |
+| **In short · Kurz** | 91 studio mixes. And a six-foot cardboard tube. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ With or Without You
+
+**U2** · *1987 · Island · US #1, UK #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> That endless shimmering sound is not a synthesizer.
+
+### The story · Die Geschichte
+
+1986, Dublin. U2 are struggling to finish a song until producers Brian Eno and Daniel Lanois introduce The Edge to a rare prototype: the Infinite Guitar, built by Canadian musician Michael Brook with a feedback circuit that holds a note indefinitely. That shimmering bed gives the track its spine, and in March 1987 Island Records releases it as the lead single from The Joshua Tree—giving U2 their very first US number one.
+
+In K'Town, morning mist lingers over the garden fence. Sir Henry holds one unbroken, infinite gaze toward the gate and says nothing.
+
+**Emmy asks:** Which sound in a song surprised you when you learned how it was made?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | That endless shimmering sound is not a synthesizer. |
+| **Dublin · 1986** | The band is stuck on the track. Bono writes at home, then brings it back. |
+| **Michael Brook's prototype** | A modified guitar called the Infinite Guitar. Notes sustain forever via feedback. |
+| **The Edge plugs in** | Daniel Lanois and Brian Eno hand it over. The shimmering bed locks the song in. |
+| **K'Town · 6:45** | Morning fog hangs over the tracks. Henry holds one long, steady stare. |
+| **Emmy's question** | Which sound in a song surprised you when you learned how it was made? |
+
+### Auf Deutsch
+
+Der schwebende Dauerton ist kein Synthesizer, sondern ein Prototyp namens Infinite Guitar des Kanadiers Michael Brook, der Töne endlos hält. Mit ihm fand The Edge den Klang für U2s ersten US-Nummer-eins-Hit 1987. In K'Town hält Sir Henry einen ebenso endlosen Blick Richtung Gartentor.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | With or Without You |
+| **Band** | U2 |
+| **Album** | The Joshua Tree |
+| **Released · Erschienen** | 1987 |
+| **Duration · Dauer** | 4:56 |
+| **In short · Kurz** | That endless shimmering sound is not a synthesizer. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ La Vie en rose
+
+**Édith Piaf** · *1947 · Columbia*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Written on scrap paper in a Paris café. Her closest friends told her not to sing it.
+
+### The story · Die Geschichte
+
+Paris, 1945. Sitting at a café terrace just after the war, Édith Piaf jots down lyrics on a piece of scrap paper. Composer Louiguy sets them to music, though her circle—including songwriter Marguerite Monnot—doubts the song is strong enough. Piaf insists on singing it anyway. Released by Columbia in 1947, it becomes her defining classic and reaches the US charts through versions by Louis Armstrong and Bing Crosby.
+
+In K'Town, the corner bakery puts out fresh napkins at 6:45. Sir Henry sits beside the counter, unimpressed by croissants, saying nothing.
+
+**Emmy asks:** What did you scribble on a napkin that actually worked out?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Written on scrap paper in a Paris café. Her closest friends told her not to sing it. |
+| **Paris · 1945** | Just after the war. Édith Piaf scribbles lyrics on a napkin. |
+| **Louiguy's melody** | Louis Guglielmi writes the tune. Marguerite Monnot thinks it's too weak. |
+| **1947 · Columbia** | Released on 78 rpm. It becomes her signature song. |
+| **K'Town · 6:45** | A coffee cup and a paper napkin. Henry leaves a single paw print. |
+| **Emmy's question** | What did you scribble on a napkin that actually worked out? |
+
+### Auf Deutsch
+
+1945 in Paris kritzelte Édith Piaf den Text auf ein Stück Papier im Café. Ihre Vertrauten hielten das Lied für zu schwach, doch 1947 auf Columbia wurde es ihre unsterbliche Erkennungsmelodie. In K'Town sitzt Sir Henry schweigend neben den frischen Servietten beim Bäcker.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | La Vie en rose |
+| **Band** | Édith Piaf |
+| **Released · Erschienen** | 1947 |
+| **Duration · Dauer** | 3:07 |
+| **In short · Kurz** | Written on scrap paper in a Paris café. Her closest friends told her not to sing it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Hans Müller |
+
+---
+
+## 🎙️ Come On Eileen
+
+**Dexys Midnight Runners** · *1982 · Mercury · UK #1, US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No synthesizers. Just fiddles, banjos, and dungarees.
+
+### The story · Die Geschichte
+
+Summer 1982. While the rest of British pop is buying synthesizers, Kevin Rowland puts Dexys Midnight Runners in scruffy dungarees and brings in fiddles, banjos, and accordions. The song is about a real girl from his strictly Catholic childhood. It becomes the UK's biggest-selling single of 1982, and in April 1983 it reaches number one in the US—the band's only American smash, briefly interrupting Michael Jackson's run at the top.
+
+In K'Town, someone left a pair of denim overalls by the front door. Sir Henry inspects them and walks away in silence.
+
+**Emmy asks:** Which 80s outfit should stay in the 80s?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No synthesizers. Just fiddles, banjos, and dungarees. |
+| **Birmingham · 1982** | Kevin Rowland changes the band. Soul meets Celtic folk. |
+| **The inspiration** | A childhood sweetheart named Eileen. Growing up under strict rules. |
+| **Summer 1982** | Biggest-selling UK single of the year. One-hit wonder in America. |
+| **K'Town · 6:45** | Henry spots a pair of overalls. He refuses to wear them. |
+| **Emmy's question** | Which 80s outfit should stay in the 80s? |
+
+### Auf Deutsch
+
+Statt auf Synthesizer setzte Kevin Rowland 1982 auf Geigen, Banjos und Latzhosen. Das Lied über eine Jugendliebe wurde 1982 die meistverkaufte Single Großbritanniens und 1983 der einzige US-Nummer-eins-Hit der Band. In K'Town lässt Sir Henry die Latzhose links liegen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Come On Eileen |
+| **Band** | Dexys Midnight Runners |
+| **Album** | Too-Rye-Ay |
+| **Released · Erschienen** | 1982 |
+| **Duration · Dauer** | 4:47 |
+| **In short · Kurz** | No synthesizers. Just fiddles, banjos, and dungarees. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Baker Street
+
+**Gerry Rafferty** · *1978 · United Artists · US #2, UK #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One of pop's greatest sax solos was paid with a £27 cheque.
+
+### The story · Die Geschichte
+
+Late seventies, between Glasgow and London. Gerry Rafferty is tangled in legal battles after Stealers Wheel splits up, taking overnight trains down south to see lawyers and staying at a friend's flat just off Baker Street. At Chipping Norton Studios, session saxophonist Raphael Ravenscroft records the soaring riff for a standard union fee of £27. The cheque allegedly bounced and was framed on a lawyer's wall, while the song climbed to number two in the US.
+
+In K'Town, the 6:45 local pulls into the station. Sir Henry sits on the cold bench, watching the doors open, saying nothing.
+
+**Emmy asks:** Which instrument solo do you recognise in two seconds?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One of pop's greatest sax solos was paid with a £27 cheque. |
+| **London · 1977** | Gerry Rafferty is stuck in legal fights after leaving Stealers Wheel. |
+| **Overnight trains** | Glasgow to London for lawyers. Sleeping at a friend's flat off Baker Street. |
+| **Chipping Norton Studios** | Raphael Ravenscroft plays the sax. Union session fee: £27. |
+| **K'Town · 6:45** | A cold morning train rolls in. Henry waits on the platform, unpaid. |
+| **Emmy's question** | Which instrument solo do you recognise in two seconds? |
+
+### Auf Deutsch
+
+Gerry Rafferty schrieb das Lied zwischen Nachtzügen von Glasgow nach London und AnwaltsTerminen nahe der Baker Street. Saxophonist Raphael Ravenscroft bekam für das weltberühmte Solo 27 Pfund Honorar – der Scheck soll geplatzt und gerahmt worden sein. In K'Town wartet Sir Henry schweigend am Bahnsteig.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Baker Street |
+| **Band** | Gerry Rafferty |
+| **Album** | City to City |
+| **Released · Erschienen** | 1978 |
+| **Duration · Dauer** | 6:01 |
+| **In short · Kurz** | One of pop's greatest sax solos was paid with a £27 cheque. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Around the World
+
+**Daft Punk** · *1997 · Virgin · US Dance #1, UK #5*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Three words, repeated 144 times. Seven minutes of pure machinery.
+
+### The story · Die Geschichte
+
+1997. On their debut album Homework, Daft Punk put a single three-word phrase through a talkbox and repeat it 144 times—even the radio edit still clocks 80 loops. Director Michel Gondry builds a giant vinyl-shaped stage for the video, assigning each instrument to a different group: robots, athletes, synchronized swimmers, and skeletons walking in endless circles.
+
+In K'Town, Sir Henry completes one slow circle around the garden lamppost at 6:45 and sits back down. No extra words needed.
+
+**Emmy asks:** Which loop in your head never gets old?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Three words, repeated 144 times. Seven minutes of pure machinery. |
+| **Paris · 1997** | Daft Punk record Homework. One talkbox phrase, 144 loops. |
+| **The radio edit** | Still 80 repetitions. Not a single extra word added. |
+| **Michel Gondry** | Robots, skeletons, swimmers, athletes. Each group dances one instrument. |
+| **K'Town · 6:45** | Henry walks once round the lamppost. Then sits down. Loop complete. |
+| **Emmy's question** | Which loop in your head never gets old? |
+
+### Auf Deutsch
+
+1997 wiederholten Daft Punk drei Worte durch eine Talkbox exakt 144-mal. Michel Gondry ließ dazu Roboter, Schwimmerinnen und Skelette auf einer riesigen Schallplatte im Kreis tanzen. In K'Town dreht Sir Henry eine Runde um die Laterne und setzt sich schweigend wieder hin.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Around the World |
+| **Band** | Daft Punk |
+| **Album** | Homework |
+| **Released · Erschienen** | 1997 |
+| **Duration · Dauer** | 7:09 |
+| **In short · Kurz** | Three words, repeated 144 times. Seven minutes of pure machinery. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ The House of the Rising Sun
 
 **The Animals** · *1964 · Columbia · UK #1, US #1*
@@ -846,7 +1565,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ## 🎙️ Always Look on the Bright Side of Life
 
-**Monty Python** · *1979 · UK #3*
+**Monty Python** · *1979 · Warner Bros. · UK #3*
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
