@@ -6,11 +6,16 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 13 December 2026 | **[Wind of Change](../stories/wind-of-change-scorpions.md)** | Scorpions | A hard rock band. A boat. A whistle. |
+| Sunday 13 December 2026 | **[The Girl from Ipanema](../stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md)** | Stan Getz & João Gilberto | A girl walks past a café. Two men write it down. |
 | Sunday 13 December 2026 | **[Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md)** | John Denver | The anthem of West Virginia was written on a road in Maryland. |
+| Sunday 13 December 2026 | **[Last Christmas](../stories/last-christmas-wham.md)** | Wham! | A Christmas hit that waited 36 years. |
 | Sunday 13 December 2026 | **[I Feel Love](../stories/i-feel-love-donna-summer.md)** | Donna Summer | Recorded in Munich in 1977. Originally tucked away on a B-side. |
 | Sunday 13 December 2026 | **[Ghostbusters](../stories/ghostbusters-ray-parker-jr.md)** | Ray Parker Jr. | Stuck on a movie deadline. Saved by a 4 a.m. TV commercial. |
 | Sunday 13 December 2026 | **[Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md)** | Depeche Mode | It started as a slow ballad played on a harmonium. |
+| Sunday 13 December 2026 | **[Dueling Banjos](../stories/dueling-banjos-eric-weissberg-steve-mandell.md)** | Eric Weissberg & Steve Mandell | A film tune everyone knows. A name nobody printed. |
 | Sunday 13 December 2026 | **[Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md)** | Queen | Recorded onto analog tape so many times it literally turned transparent. |
+| Sunday 13 December 2026 | **[Ain't No Sunshine](../stories/ain-t-no-sunshine-bill-withers.md)** | Bill Withers | A factory worker writes a soul classic. |
 | Saturday 12 December 2026 | **[White Rabbit](../stories/white-rabbit-jefferson-airplane.md)** | Jefferson Airplane | Composed on a second-hand upright piano missing eight keys at the top. |
 | Saturday 12 December 2026 | **[Once in a Lifetime](../stories/once-in-a-lifetime-talking-heads.md)** | Talking Heads | Brian Eno hid the beat so half the band heard a different 'one'. |
 | Saturday 12 December 2026 | **[Crazy](../stories/crazy-gnarls-barkley.md)** | Gnarls Barkley | Number one in Britain before a single CD reached the shops. |

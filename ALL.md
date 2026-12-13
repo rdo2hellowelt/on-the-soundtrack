@@ -2,6 +2,100 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Wind of Change
+
+**Scorpions** · *1990 · Mercury · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A hard rock band. A boat. A whistle.
+
+### The story · Die Geschichte
+
+Moscow, August 1989. The Scorpions play the Moscow Music Peace Festival in Lenin Stadium, and the bands take a boat down the Moskva to Gorky Park. Klaus Meine has no guitar with him, so he whistles the tune he is carrying around. Later the record company asks him to take the whistle out. He refuses. The song, „Wind of Change“, is on the album „Crazy World“, comes out as a single in 1991 and reaches number four in the US. In 2020 a podcast asks whether the CIA secretly wrote it. Meine's answer is a flat no.
+
+In K'Town someone whistles on platform 1 at 6:45. Henry looks up. Says nothing.
+
+**Emmy asks:** Which tune do you whistle when nobody listens?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A hard rock band. A boat. A whistle. |
+| **Moscow · August 1989** | The Scorpions play a peace festival in Lenin Stadium. |
+| **On the river** | The bands take a boat down the Moskva. |
+| **The whistle** | No guitar at hand, so Klaus Meine whistles. |
+| **K'Town · 6:45** | Someone whistles on platform 1. Henry looks up. Says nothing. |
+| **Emmy's question** | Which tune do you whistle when nobody listens? |
+
+### Auf Deutsch
+
+Moskau, August 1989: Die Scorpions spielen ein Friedensfestival, die Bands fahren mit dem Boot die Moskwa hinunter, und Klaus Meine pfeift seine Melodie, weil er keine Gitarre dabeihat. Die Plattenfirma wollte das Pfeifen später streichen, er hat abgelehnt. 2020 fragt ein Podcast, ob die CIA das Lied geschrieben hat. Meine sagt: nein. In K'Town pfeift jemand auf Gleis 1, Henry schaut auf und sagt nichts.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Wind of Change |
+| **Band** | Scorpions |
+| **Album** | Crazy World |
+| **Released · Erschienen** | 1990 |
+| **In short · Kurz** | A hard rock band. A boat. A whistle. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Girl from Ipanema
+
+**Stan Getz & João Gilberto** · *1964 · Verve · US #5*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A girl walks past a café. Two men write it down.
+
+### The story · Die Geschichte
+
+Rio de Janeiro, 1962. Antônio Carlos Jobim and Vinícius de Moraes sit in the Veloso bar in Ipanema and watch a teenager called Helô Pinheiro walk past. Their first title is „Menina que Passa“, the girl who passes by. In New York, for the Getz/Gilberto sessions, someone has to sing in English, and João Gilberto's wife Astrud is the only Brazilian in the room who speaks it well enough. She has an untrained voice and it is exactly right. The single reaches number five in the US. In 2001 Helô Pinheiro opens a boutique under the song's name, the composers' heirs take her to court, and she keeps the name.
+
+In K'Town a girl on a bike passes the bakery at 6:45. Henry watches from the window. Writes nothing.
+
+**Emmy asks:** Who walks past your window at the same time every day?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A girl walks past a café. Two men write it down. |
+| **Rio · 1962** | Jobim and de Moraes at the Veloso bar. First title: „Menina que Passa“. |
+| **The girl** | Helô Pinheiro, a teenager from Ipanema. |
+| **New York · 1963** | Someone must sing in English. Astrud Gilberto is the one who can. |
+| **K'Town · 6:45** | A girl on her bike passes the bakery. Henry watches. Writes nothing. |
+| **Emmy's question** | Who walks past your window at the same time every day? |
+
+### Auf Deutsch
+
+Rio, 1962: Jobim und de Moraes sitzen in der Bar Veloso und sehen ein Mädchen vorbeigehen, Helô Pinheiro. Bei den Aufnahmen in New York singt Astrud Gilberto, João Gilbertos Frau, die englische Fassung: unausgebildete Stimme, genau richtig. 2001 eröffnet Helô Pinheiro eine Boutique mit dem Namen des Liedes, die Erben klagen, sie darf den Namen behalten. In K'Town fährt ein Mädchen am Bäcker vorbei, Henry sieht zu und schweigt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Girl from Ipanema |
+| **Band** | Stan Getz & João Gilberto |
+| **Album** | Getz/Gilberto |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | A girl walks past a café. Two men write it down. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Take Me Home, Country Roads
 
 **John Denver** · *1971 · RCA · US #2*
@@ -45,6 +139,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Released · Erschienen** | 1971 |
 | **Duration · Dauer** | 3:10 |
 | **In short · Kurz** | The anthem of West Virginia was written on a road in Maryland. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Last Christmas
+
+**Wham!** · *1984 · Epic · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Christmas hit that waited 36 years.
+
+### The story · Die Geschichte
+
+London, August 1984. Advision Studios, decorated for Christmas in high summer. George Michael writes, produces and plays everything on „Last Christmas“ himself, with a LinnDrum, a Roland Juno-60 and sleigh bells. Wham! release it in December and it sits at number two in the UK for five weeks, held off the top by Band Aid's „Do They Know It's Christmas?“, which Michael also sings on. Wham! give their royalties to Ethiopian famine relief. The video is shot in the Swiss ski village of Saas-Fee. It reaches UK number one on 1 January 2021, 36 years after release, and becomes the Christmas number one in 2023.
+
+In K'Town there is an Advent wreath on platform 1 at 6:45. Henry wears a tiny scarf.
+
+**Emmy asks:** Which song is still waiting for its turn?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Christmas hit that waited 36 years. |
+| **London · August 1984** | Advision Studios, decorated for Christmas. George Michael plays everything. |
+| **The kit** | A LinnDrum, a Juno-60 and sleigh bells. |
+| **December 1984** | Number two for five weeks. Band Aid sits on top. |
+| **K'Town · 6:45** | Advent wreath on platform 1. Henry wears a tiny scarf. |
+| **Emmy's question** | Which song is still waiting for its turn? |
+
+### Auf Deutsch
+
+London, August 1984: George Michael schreibt, produziert und spielt alles selbst, mit LinnDrum, Juno-60 und Schlittenglocken. Die Single bleibt fünf Wochen auf Platz zwei, hinter Band Aid, wo er ebenfalls singt; seine Tantiemen gehen an die Hungerhilfe für Äthiopien. Erst am 1. Januar 2021 erreicht sie Platz eins, 36 Jahre später, Weihnachts-Nummer-eins 2023. In K'Town hängt ein Adventskranz auf Gleis 1, Henry trägt einen winzigen Schal.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Last Christmas |
+| **Band** | Wham! |
+| **Album** | Last Christmas / Everything She Wants (single) |
+| **Released · Erschienen** | 1984 |
+| **In short · Kurz** | A Christmas hit that waited 36 years. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 
@@ -194,6 +335,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ---
 
+## 🎙️ Dueling Banjos
+
+**Eric Weissberg & Steve Mandell** · *1972 · Warner Bros. · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A film tune everyone knows. A name nobody printed.
+
+### The story · Die Geschichte
+
+In 1955 Arthur Smith and Don Reno record a banjo piece called „Feudin' Banjos“. In 1972 the film Deliverance uses it as „Dueling Banjos“, played by Eric Weissberg and Steve Mandell, and Smith's name is not on it. He takes Warner to court and the case ends in a settlement: songwriting credit and back royalties. The single reaches number two on the US Hot 100, held off the top for four weeks by „Killing Me Softly with His Song“.
+
+In K'Town two buskers share platform 1 at 6:45, one with a banjo, one with a guitar. Henry judges the duel. Silently.
+
+**Emmy asks:** Which tune do you know by heart but not by name?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A film tune everyone knows. A name nobody printed. |
+| **1955** | Arthur Smith and Don Reno record „Feudin' Banjos“. |
+| **1972 · Deliverance** | The film uses it as „Dueling Banjos“, played by Weissberg & Mandell. |
+| **The credit** | Smith's name is missing. He takes Warner to court. |
+| **K'Town · 6:45** | Two buskers, one platform. Henry judges the duel. Silently. |
+| **Emmy's question** | Which tune do you know by heart but not by name? |
+
+### Auf Deutsch
+
+1955 nehmen Arthur Smith und Don Reno „Feudin' Banjos“ auf. 1972 nutzt der Film Deliverance das Stück als „Dueling Banjos“, gespielt von Weissberg und Mandell, Smiths Name fehlt. Er verklagt Warner, am Ende steht ein Vergleich mit Songwriter-Credit und Tantiemen. In K'Town duellieren sich zwei Straßenmusiker auf Gleis 1, Henry ist die Jury und schweigt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Dueling Banjos |
+| **Band** | Eric Weissberg & Steve Mandell |
+| **Album** | Deliverance (Original Soundtrack) |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | A film tune everyone knows. A name nobody printed. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Bohemian Rhapsody
 
 **Queen** · *1975 · EMI · UK #1*
@@ -237,6 +425,53 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 | **Released · Erschienen** | 1975 |
 | **Duration · Dauer** | 5:55 |
 | **In short · Kurz** | Recorded onto analog tape so many times it literally turned transparent. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Ain't No Sunshine
+
+**Bill Withers** · *1971 · Sussex · US #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A factory worker writes a soul classic.
+
+### The story · Die Geschichte
+
+Los Angeles, 1970. Bill Withers, after nine years in the US Navy, works in a factory making toilets for airplanes and writes songs on the side. A 1962 film, „Days of Wine and Roses“, gives him the idea for „Ain't No Sunshine“. In the studio, with Booker T. Jones producing and Donald „Duck“ Dunn, Al Jackson Jr. and Stephen Stills on the session, Withers wants to cut the long stretch in the middle where one phrase repeats. Jones tells him to leave it, and the room agrees. Sussex Records puts the song out as the B-side of „Harlem“. DJs flip the record, it reaches number three in the US, and it wins the Grammy for Best R&B Song. A teenage Michael Jackson covers it in 1972.
+
+In K'Town it is grey over platform 1 at 6:45. Henry stays under the bench.
+
+**Emmy asks:** What did you almost cut that turned out to be the best part?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A factory worker writes a soul classic. |
+| **1970 · Los Angeles** | Bill Withers builds airplane toilets by day and writes songs after. |
+| **The film** | A 1962 movie, „Days of Wine and Roses“, gives him the idea. |
+| **The studio** | He wants to cut the long middle part. Booker T. Jones: leave it. |
+| **K'Town · 6:45** | Grey sky over platform 1. Henry stays under the bench. |
+| **Emmy's question** | What did you almost cut that turned out to be the best part? |
+
+### Auf Deutsch
+
+Los Angeles, 1970: Bill Withers baut in einer Fabrik Flugzeugtoiletten und schreibt nebenher Lieder. Im Studio will er den langen Mittelteil kürzen, Produzent Booker T. Jones sagt: lass ihn. Als B-Seite erscheint das Lied bei Sussex, DJs drehen die Platte um, es erreicht Platz drei in den USA und gewinnt einen Grammy. In K'Town ist der Himmel grau, Henry bleibt unter der Bank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Ain't No Sunshine |
+| **Band** | Bill Withers |
+| **Album** | Just As I Am |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | A factory worker writes a soul classic. |
 | **Host** | Emmy |
 | **Guests · Gäste** | Sir Henry |
 

@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Take Me Home, Country Roads · John Denver](take-me-home-country-roads-john-denver.md) · [📖 Contents · Inhalt](../README.md) · [Ghostbusters · Ray Parker Jr.](ghostbusters-ray-parker-jr.md) →
+**Read on · Weiterlesen:** ← [Last Christmas · Wham!](last-christmas-wham.md) · [📖 Contents · Inhalt](../README.md) · [Ghostbusters · Ray Parker Jr.](ghostbusters-ray-parker-jr.md) →

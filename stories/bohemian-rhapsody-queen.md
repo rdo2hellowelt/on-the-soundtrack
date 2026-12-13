@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Enjoy the Silence · Depeche Mode](enjoy-the-silence-depeche-mode.md) · [📖 Contents · Inhalt](../README.md) · [White Rabbit · Jefferson Airplane](white-rabbit-jefferson-airplane.md) →
+**Read on · Weiterlesen:** ← [Dueling Banjos · Eric Weissberg & Steve Mandell](dueling-banjos-eric-weissberg-steve-mandell.md) · [📖 Contents · Inhalt](../README.md) · [Ain't No Sunshine · Bill Withers](ain-t-no-sunshine-bill-withers.md) →

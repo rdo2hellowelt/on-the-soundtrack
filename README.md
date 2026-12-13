@@ -27,10 +27,13 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Wind of Change · Scorpions](stories/wind-of-change-scorpions.md) · *1990 · Mercury · US #4*
+- [The Girl from Ipanema · Stan Getz & João Gilberto](stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md) · *1964 · Verve · US #5*
 - [Take Me Home, Country Roads · John Denver](stories/take-me-home-country-roads-john-denver.md) · *1971 · RCA · US #2*
 - [Ghostbusters · Ray Parker Jr.](stories/ghostbusters-ray-parker-jr.md) · *1984 · Arista · US #1, UK #2*
 - [Enjoy the Silence · Depeche Mode](stories/enjoy-the-silence-depeche-mode.md) · *1990 · Mute · UK #6, US #8*
 - [Bohemian Rhapsody · Queen](stories/bohemian-rhapsody-queen.md) · *1975 · EMI · UK #1*
+- [Ain't No Sunshine · Bill Withers](stories/ain-t-no-sunshine-bill-withers.md) · *1971 · Sussex · US #3*
 - [White Rabbit · Jefferson Airplane](stories/white-rabbit-jefferson-airplane.md) · *1967 · RCA Victor · US #8*
 - [Crazy · Gnarls Barkley](stories/crazy-gnarls-barkley.md) · *2006 · Warner Bros. · UK #1, US #2*
 - [Blueberry Hill · Fats Domino](stories/blueberry-hill-fats-domino.md) · *1956 · Imperial · US R&B #1, US #2*
@@ -114,6 +117,7 @@
 
 ### 🎛️ [Studio Stories](https://rdo2hellowelt.github.io/on-the-soundtrack/studio.html)
 
+- [Last Christmas · Wham!](stories/last-christmas-wham.md) · *1984 · Epic · UK #1*
 - [I Feel Love · Donna Summer](stories/i-feel-love-donna-summer.md) · *1977 · Casablanca · UK #1, US #6*
 - [Enjoy the Silence · Depeche Mode](stories/enjoy-the-silence-depeche-mode.md) · *1990 · Mute · UK #6, US #8*
 - [Bohemian Rhapsody · Queen](stories/bohemian-rhapsody-queen.md) · *1975 · EMI · UK #1*
@@ -160,6 +164,7 @@
 
 ### 🌀 [Strange but True](https://rdo2hellowelt.github.io/on-the-soundtrack/strange.html)
 
+- [Wind of Change · Scorpions](stories/wind-of-change-scorpions.md) · *1990 · Mercury · US #4*
 - [Once in a Lifetime · Talking Heads](stories/once-in-a-lifetime-talking-heads.md) · *1980 · Sire · UK #14, US #91 (live)*
 - [Around the World · Daft Punk](stories/around-the-world-daft-punk.md) · *1997 · Virgin · US Dance #1, UK #5*
 - [Sugar Man · Rodriguez](stories/sugar-man-rodriguez.md) · *1970 · Sussex*
@@ -191,6 +196,8 @@
 
 ### 💿 [Covers & Samples](https://rdo2hellowelt.github.io/on-the-soundtrack/covers.html)
 
+- [Dueling Banjos · Eric Weissberg & Steve Mandell](stories/dueling-banjos-eric-weissberg-steve-mandell.md) · *1972 · Warner Bros. · US #2*
+- [Ain't No Sunshine · Bill Withers](stories/ain-t-no-sunshine-bill-withers.md) · *1971 · Sussex · US #3*
 - [Blueberry Hill · Fats Domino](stories/blueberry-hill-fats-domino.md) · *1956 · Imperial · US R&B #1, US #2*
 - [The House of the Rising Sun · The Animals](stories/the-house-of-the-rising-sun-the-animals.md) · *1964 · Columbia · UK #1, US #1*
 - [I Shot the Sheriff · Eric Clapton](stories/i-shot-the-sheriff-eric-clapton.md) · *1974 · RSO · US #1*
@@ -234,6 +241,7 @@
 ### 🎬 [On Screen](https://rdo2hellowelt.github.io/on-the-soundtrack/screen.html)
 
 - [Ghostbusters · Ray Parker Jr.](stories/ghostbusters-ray-parker-jr.md) · *1984 · Arista · US #1, UK #2*
+- [Dueling Banjos · Eric Weissberg & Steve Mandell](stories/dueling-banjos-eric-weissberg-steve-mandell.md) · *1972 · Warner Bros. · US #2*
 - [Eye of the Tiger · Survivor](stories/eye-of-the-tiger-survivor.md) · *1982 · Scotti Brothers · US #1*
 - [Everybody's Talkin' · Harry Nilsson](stories/everybody-s-talkin-harry-nilsson.md) · *1968 · RCA Victor · US #6*
 - [Always Look on the Bright Side of Life · Monty Python](stories/always-look-on-the-bright-side-of-life-monty-python.md) · *1979 · Warner Bros. · UK #3*

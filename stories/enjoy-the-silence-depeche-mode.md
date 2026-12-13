@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** ← [Ghostbusters · Ray Parker Jr.](ghostbusters-ray-parker-jr.md) · [📖 Contents · Inhalt](../README.md) · [Bohemian Rhapsody · Queen](bohemian-rhapsody-queen.md) →
+**Read on · Weiterlesen:** ← [Ghostbusters · Ray Parker Jr.](ghostbusters-ray-parker-jr.md) · [📖 Contents · Inhalt](../README.md) · [Dueling Banjos · Eric Weissberg & Steve Mandell](dueling-banjos-eric-weissberg-steve-mandell.md) →

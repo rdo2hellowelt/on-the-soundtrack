@@ -17,6 +17,7 @@
 | **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
+| **Bill Withers** | [Ain't No Sunshine](../stories/ain-t-no-sunshine-bill-withers.md) |
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
@@ -41,6 +42,7 @@
 | **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eric Clapton** | [I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md) |
+| **Eric Weissberg & Steve Mandell** | [Dueling Banjos](../stories/dueling-banjos-eric-weissberg-steve-mandell.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
@@ -95,10 +97,12 @@
 | **Rodriguez** | [Sugar Man](../stories/sugar-man-rodriguez.md) |
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Run-DMC** | [Walk This Way](../stories/walk-this-way-run-dmc.md) |
+| **Scorpions** | [Wind of Change](../stories/wind-of-change-scorpions.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
+| **Stan Getz & João Gilberto** | [The Girl from Ipanema](../stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md) |
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
 | **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |
 | **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
@@ -116,6 +120,7 @@
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
+| **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
 | **The Zombies** | [Time of the Season](../stories/time-of-the-season-the-zombies.md) |

@@ -11,6 +11,7 @@
 ## A
 
 - **[Africa](stories/africa-toto.md)** · Toto · *Emmy's 6:45*
+- **[Ain't No Sunshine](stories/ain-t-no-sunshine-bill-withers.md)** · Bill Withers · *Emmy's 6:45*
 - **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
 - **[Always Look on the Bright Side of Life](stories/always-look-on-the-bright-side-of-life-monty-python.md)** · Monty Python · *Emmy's 6:45*
 - **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
@@ -42,6 +43,7 @@
 - **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
+- **[Dueling Banjos](stories/dueling-banjos-eric-weissberg-steve-mandell.md)** · Eric Weissberg & Steve Mandell · *Emmy's 6:45*
 
 ## E
 
@@ -59,6 +61,7 @@
 - **[Gangsta's Paradise](stories/gangsta-s-paradise-coolio.md)** · Coolio · *Emmy's 6:45*
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
 - **[Ghostbusters](stories/ghostbusters-ray-parker-jr.md)** · Ray Parker Jr. · *Emmy's 6:45*
+- **[The Girl from Ipanema](stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md)** · Stan Getz & João Gilberto · *Emmy's 6:45*
 - **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 
 ## H
@@ -95,6 +98,7 @@
 ## L
 
 - **[La Vie en rose](stories/la-vie-en-rose-edith-piaf.md)** · Édith Piaf · *Emmy's 6:45*
+- **[Last Christmas](stories/last-christmas-wham.md)** · Wham! · *Emmy's 6:45*
 - **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
@@ -195,6 +199,7 @@
 - **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
+- **[Wind of Change](stories/wind-of-change-scorpions.md)** · Scorpions · *Emmy's 6:45*
 - **[With or Without You](stories/with-or-without-you-u2.md)** · U2 · *Emmy's 6:45*
 - **[Wuthering Heights](stories/wuthering-heights-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
 

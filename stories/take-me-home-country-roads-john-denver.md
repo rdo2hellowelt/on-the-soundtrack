@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [I Feel Love · Donna Summer](i-feel-love-donna-summer.md) →
+**Read on · Weiterlesen:** ← [The Girl from Ipanema · Stan Getz & João Gilberto](the-girl-from-ipanema-stan-getz-joao-gilberto.md) · [📖 Contents · Inhalt](../README.md) · [Last Christmas · Wham!](last-christmas-wham.md) →
