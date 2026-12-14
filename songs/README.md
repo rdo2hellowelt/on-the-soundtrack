@@ -48,6 +48,8 @@
 | **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
+| **Gary Numan** | [Cars](../stories/cars-gary-numan.md) |
+| **George Jones** | [He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md) |
 | **Gerry Rafferty** | [Baker Street](../stories/baker-street-gerry-rafferty.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
@@ -74,6 +76,7 @@
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
+| **Neil Diamond** | [Sweet Caroline](../stories/sweet-caroline-neil-diamond.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |
 | **New Order** | [Blue Monday](../stories/blue-monday-new-order.md) |
@@ -84,6 +87,7 @@
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
+| **Piero Umiliani** | [Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md) |
 | **Pink Floyd** | [Money](../stories/money-pink-floyd.md) |
 | **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
@@ -91,6 +95,7 @@
 | **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
 | **Queen** | [Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
+| **Radiohead** | [Creep](../stories/creep-radiohead.md) |
 | **Ray Parker Jr.** | [Ghostbusters](../stories/ghostbusters-ray-parker-jr.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |

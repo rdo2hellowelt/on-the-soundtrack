@@ -2,6 +2,244 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Sweet Caroline
+
+**Neil Diamond** · *1969 · Uni · US #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A secret kept for decades.
+
+### The story · Die Geschichte
+
+In the early 1960s a young, broke songwriter named Neil Diamond looks at a magazine photograph of a little girl in riding gear, standing next to her pony. She is Caroline Kennedy. Years later, in a Memphis hotel room in 1969, he writes „Sweet Caroline“, and it reaches number four in the US. He keeps quiet about the girl for decades. In 2007 he sings it to her by satellite at her 50th birthday party, and tells the press. In the meantime Fenway Park in Boston has played the song in the middle of the eighth inning at every home game since 2002.
+
+In K'Town the little ground by the tracks does the same with a borrowed speaker. Henry sits on the bench and waits for the chorus. He says nothing.
+
+**Emmy asks:** Which old picture is still working on you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A secret kept for decades. |
+| **Early 1960s** | A young, broke songwriter flips through a magazine. |
+| **The photo** | A little girl in riding gear, standing next to her pony. |
+| **Memphis · 1969** | The song comes together in a hotel room. |
+| **K'Town · 6:45** | Eighth inning in the park by the tracks. Henry waits for the chorus. |
+| **Emmy's question** | Which old picture is still working on you? |
+
+### Auf Deutsch
+
+Neil Diamond sah als junger, klammer Songwriter ein Magazinfoto von Caroline Kennedy als kleines Mädchen mit ihrem Pony. 1969 schrieb er in einem Hotelzimmer in Memphis „Sweet Caroline“. Öffentlich sagte er es erst 2007. Seit 2002 läuft das Lied in Boston im Fenway Park in jedem Heimspiel im achten Inning. In K'Town wartet Henry auf den Refrain.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sweet Caroline |
+| **Band** | Neil Diamond |
+| **Album** | Brother Love's Travelling Salvation Show |
+| **Released · Erschienen** | 1969 |
+| **Duration · Dauer** | 2:51 |
+| **In short · Kurz** | A secret kept for decades. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mah Nà Mah Nà
+
+**Piero Umiliani** · *1968*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A sauna scene in Italy. A puppet on American TV.
+
+### The story · Die Geschichte
+
+Italy, 1968. The composer Piero Umiliani writes a catchy tune for „Sweden: Heaven and Hell“, an exploitation documentary about Swedish habits, and it scores a scene set in a sauna. In late 1969 American television picks it up. Sesame Street shows a Muppet version in November, and on 30 November 1969 it is on the Ed Sullivan Show, with a wild orange-haired Muppet and two pink creatures called the Snowths. Later it turns up on The Muppet Show and under the slapstick chases of The Benny Hill Show.
+
+In K'Town there is a sauna at the swimming pool, and Henry hums something he cannot place. He says nothing.
+
+**Emmy asks:** Where did you first hear it, and from whom?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A sauna scene in Italy. A puppet on American TV. |
+| **Italy · 1968** | Piero Umiliani writes a tune for a film about Sweden. |
+| **The film** | „Sweden: Heaven and Hell“. The tune scores a sauna scene. |
+| **Late 1969** | Sesame Street borrows it. Then the Ed Sullivan Show. |
+| **K'Town · 6:45** | The sauna at the swimming pool. Henry hums. Nobody knows why. |
+| **Emmy's question** | Where did you first hear it, and from whom? |
+
+### Auf Deutsch
+
+Piero Umiliani schrieb die Melodie 1968 für den italienischen Film „Sweden: Heaven and Hell“, wo sie eine Saunaszene begleitet. 1969 liefen die Muppets damit in der Sesamstraße und am 30. November in der Ed Sullivan Show. In K'Town summt Henry sie im Schwimmbad, niemand weiß, woher.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mah Nà Mah Nà |
+| **Band** | Piero Umiliani |
+| **Album** | Svezia, inferno e paradiso (Soundtrack) |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A sauna scene in Italy. A puppet on American TV. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ He Stopped Loving Her Today
+
+**George Jones** · *1980 · Epic · US Country #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A singer who hated a song. It became his name.
+
+### The story · Die Geschichte
+
+Nashville, 1978. The producer Billy Sherrill plays George Jones a new song by Bobby Braddock and Curly Putman. Jones does not like it. He thinks it is too long, too sad and too depressing, and that nobody will ever play it. He keeps singing it to the tune of another song. According to Sherrill, the spoken part was recorded 18 months after the first verse. The record came out in April 1980, went to number one on the country chart, and was named Song of the Year by the Country Music Association in 1980 and 1981. When Jones died in 2013, his friend Alan Jackson sang it at the funeral service in the Grand Ole Opry.
+
+In K'Town a slow song is on the kitchen radio at 6:45. Henry stops chewing and says nothing.
+
+**Emmy asks:** Which song did you nearly skip, and now can't?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A singer who hated a song. It became his name. |
+| **Nashville · 1978** | Producer Billy Sherrill plays George Jones a new ballad. |
+| **Jones says no** | Too long, too sad. Nobody will play it. |
+| **The studio** | The spoken part is recorded 18 months after the first verse. |
+| **K'Town · 6:45** | A slow song on the kitchen radio. Henry stops chewing. |
+| **Emmy's question** | Which song did you nearly skip, and now can't? |
+
+### Auf Deutsch
+
+1978 spielte Billy Sherrill George Jones eine neue Ballade vor. Jones fand sie zu lang und zu traurig und glaubte, niemand würde sie spielen. Der gesprochene Teil entstand laut Sherrill 18 Monate nach der ersten Strophe. 1980 wurde sie Nummer eins der Country-Charts. In K'Town läuft sie langsam im Küchenradio, Henry hört auf zu kauen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | He Stopped Loving Her Today |
+| **Band** | George Jones |
+| **Album** | I Am What I Am |
+| **Released · Erschienen** | 1980 |
+| **Duration · Dauer** | 3:15 |
+| **In short · Kurz** | A singer who hated a song. It became his name. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Creep
+
+**Radiohead** · *1992 · Parlophone · UK #7*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A quiet song. One guitarist who disagrees.
+
+### The story · Die Geschichte
+
+Oxfordshire, 1992. Radiohead play a new song in the studio, and the guitarist Jonny Greenwood finds it too quiet. So he hits the guitar hard, three blasts of noise before the chorus. His bandmate Ed O'Brien says he tried to spoil the song, and that it made the song. The single flopped in 1992 and reached number seven in the UK when it was reissued in 1993. There is a second twist: the chord progression is the same as in „The Air That I Breathe“, so the writers Albert Hammond and Mike Hazlewood were added to the credits after legal action by the publisher.
+
+In K'Town the neighbour's radio is playing softly at 6:45. Then the leaf blower starts. Henry puts his paws over his ears and says nothing.
+
+**Emmy asks:** What did you ruin on purpose and were glad of later?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A quiet song. One guitarist who disagrees. |
+| **Oxfordshire · 1992** | Radiohead play a new song in the studio. |
+| **Jonny Greenwood** | He finds it too quiet and hits the guitar hard. |
+| **Three blasts** | Noise before the chorus. It made the song. |
+| **K'Town · 6:45** | The neighbour's radio is quiet. Then the leaf blower starts. |
+| **Emmy's question** | What did you ruin on purpose and was glad of later? |
+
+### Auf Deutsch
+
+Jonny Greenwood fand den Song zu leise und schlug vor dem Refrain dreimal hart in die Gitarre. Laut Ed O'Brien wollte er ihn damit verderben, und genau das machte ihn aus. Die Akkorde gleichen „The Air That I Breathe“, daher stehen Hammond und Hazlewood bei den Autoren. In K'Town startet das Laubgebläse, Henry hält sich die Ohren zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Creep |
+| **Band** | Radiohead |
+| **Album** | Pablo Honey |
+| **Released · Erschienen** | 1992 |
+| **In short · Kurz** | A quiet song. One guitarist who disagrees. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Cars
+
+**Gary Numan** · *1979 · Beggars Banquet · UK #1, US #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A traffic jam in London. A man locks his doors.
+
+### The story · Die Geschichte
+
+London, the late 1970s. Gary Numan is stuck in traffic when some people start peering in through his window. He locks the doors, swerves up onto the pavement and drives away. Afterwards, he says, he began to see the car as the tank of modern society. The song that came out of it, „Cars“, began with a bass riff, the first thing he played on a newly bought bass guitar, and it went to number one in the UK in 1979 and number nine in the US in 1980.
+
+In K'Town the ring road is jammed again. Henry rides in the back with the windows up and says nothing at all.
+
+**Emmy asks:** Where do you feel safest on your way to work?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A traffic jam in London. A man locks his doors. |
+| **London · 1979** | Gary Numan sits in traffic. Strangers peer in the window. |
+| **The escape** | He swerves up the pavement and gets away. |
+| **After that** | The car becomes his tank. A song follows. |
+| **K'Town · 6:45** | Rush hour on the ring road. Henry rides with the windows up. |
+| **Emmy's question** | Where do you feel safest on your way to work? |
+
+### Auf Deutsch
+
+Gary Numan steckte in London im Stau, als Fremde ins Auto starrten. Er verriegelte die Türen, fuhr über den Bürgersteig davon und sah das Auto fortan wie einen Panzer. Daraus wurde „Cars“, ein Bass-Riff auf dem ersten neuen Bass. In K'Town ist die Ringstraße dicht, Henry sitzt hinten, Fenster zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Cars |
+| **Band** | Gary Numan |
+| **Album** | The Pleasure Principle |
+| **Released · Erschienen** | 1979 |
+| **Duration · Dauer** | 3:45 |
+| **In short · Kurz** | A traffic jam in London. A man locks his doors. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Wind of Change
 
 **Scorpions** · *1990 · Mercury · US #4*

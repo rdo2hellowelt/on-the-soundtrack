@@ -135,3 +135,13 @@ Door 12. Hornberg, 1564. The town loaded every cannon for a visiting duke, fired
 Door 13, third Advent. Look straight down: a stone viaduct high above the treetops. For five seconds this rusty tin can floats in thin air, and the ceiling turns half-translucent like a submarine in the mist. Breathe. LP 3 is out today. 🌉
 
 > Türchen 13, dritter Advent. Schaut nach unten: ein Steinviadukt hoch über den Baumwipfeln. Für fünf Sekunden schwebt diese Blechkiste einfach in der Luft, und die Decke wirkt kurz durchsichtig wie bei einem U-Boot im Nebel. Durchatmen. LP 3 ist heute draußen.
+
+---
+
+## Door 14 · Tunnelblick
+
+*Monday 14 December 2026 · 06:45* · Song: **Tunnelblick (RE2)**
+
+Door 14. The mountain swallows the train. Pitch black, ears pop, mobile signal dies — and for once nobody in the carriage has anything clever to say. In the dark, the brass lamp reflection appears before the real bulb does. Then: one pinpoint of light. 🕳️
+
+> Türchen 14. Der Berg schluckt den Zug. Stockdunkel, die Ohren knacken, das Handynetz stirbt – und ausnahmsweise hat im Abteil niemand einen schlauen Spruch parat. Im Dunkeln spiegelt sich kurz eine Messinglampe im Fenster, die eigentlich gar nicht da ist. Dann: ein Lichtpunkt.

@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Monday 14 December 2026 | **[Sweet Caroline](../stories/sweet-caroline-neil-diamond.md)** | Neil Diamond | A secret kept for decades. |
+| Monday 14 December 2026 | **[Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md)** | Piero Umiliani | A sauna scene in Italy. A puppet on American TV. |
+| Monday 14 December 2026 | **[He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md)** | George Jones | A singer who hated a song. It became his name. |
+| Monday 14 December 2026 | **[Creep](../stories/creep-radiohead.md)** | Radiohead | A quiet song. One guitarist who disagrees. |
+| Monday 14 December 2026 | **[Cars](../stories/cars-gary-numan.md)** | Gary Numan | A traffic jam in London. A man locks his doors. |
 | Sunday 13 December 2026 | **[Wind of Change](../stories/wind-of-change-scorpions.md)** | Scorpions | A hard rock band. A boat. A whistle. |
 | Sunday 13 December 2026 | **[The Girl from Ipanema](../stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md)** | Stan Getz & João Gilberto | A girl walks past a café. Two men write it down. |
 | Sunday 13 December 2026 | **[Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md)** | John Denver | The anthem of West Virginia was written on a road in Maryland. |

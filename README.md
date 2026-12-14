@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Sweet Caroline · Neil Diamond](stories/sweet-caroline-neil-diamond.md) · *1969 · Uni · US #4*
+- [Mah Nà Mah Nà · Piero Umiliani](stories/mah-na-mah-na-piero-umiliani.md) · *1968*
+- [He Stopped Loving Her Today · George Jones](stories/he-stopped-loving-her-today-george-jones.md) · *1980 · Epic · US Country #1*
+- [Creep · Radiohead](stories/creep-radiohead.md) · *1992 · Parlophone · UK #7*
+- [Cars · Gary Numan](stories/cars-gary-numan.md) · *1979 · Beggars Banquet · UK #1, US #9*
 - [Wind of Change · Scorpions](stories/wind-of-change-scorpions.md) · *1990 · Mercury · US #4*
 - [The Girl from Ipanema · Stan Getz & João Gilberto](stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md) · *1964 · Verve · US #5*
 - [Take Me Home, Country Roads · John Denver](stories/take-me-home-country-roads-john-denver.md) · *1971 · RCA · US #2*

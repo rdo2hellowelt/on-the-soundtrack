@@ -32,11 +32,13 @@
 
 ## C
 
+- **[Cars](stories/cars-gary-numan.md)** · Gary Numan · *Emmy's 6:45*
 - **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
 - **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
 - **[Come On Eileen](stories/come-on-eileen-dexys-midnight-runners.md)** · Dexys Midnight Runners · *Emmy's 6:45*
 - **[Crazy](stories/crazy-gnarls-barkley.md)** · Gnarls Barkley · *Emmy's 6:45*
+- **[Creep](stories/creep-radiohead.md)** · Radiohead · *Emmy's 6:45*
 
 ## D
 
@@ -67,6 +69,7 @@
 ## H
 
 - **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
+- **[He Stopped Loving Her Today](stories/he-stopped-loving-her-today-george-jones.md)** · George Jones · *Emmy's 6:45*
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Heroes](stories/heroes-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
@@ -110,6 +113,7 @@
 - **[Mack the Knife](stories/mack-the-knife-bobby-darin.md)** · Bobby Darin · *Emmy's 6:45*
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Maggie May](stories/maggie-may-rod-stewart.md)** · Rod Stewart · *Emmy's 6:45*
+- **[Mah Nà Mah Nà](stories/mah-na-mah-na-piero-umiliani.md)** · Piero Umiliani · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
@@ -162,6 +166,7 @@
 - **[Sugar Man](stories/sugar-man-rodriguez.md)** · Rodriguez · *Emmy's 6:45*
 - **[Sultans of Swing](stories/sultans-of-swing-dire-straits.md)** · Dire Straits · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
+- **[Sweet Caroline](stories/sweet-caroline-neil-diamond.md)** · Neil Diamond · *Emmy's 6:45*
 - **[Sweet Dreams (Are Made of This)](stories/sweet-dreams-are-made-of-this-eurythmics.md)** · Eurythmics · *Emmy's 6:45*
 
 ## T

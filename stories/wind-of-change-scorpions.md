@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Girl from Ipanema · Stan Getz & João Gilberto](the-girl-from-ipanema-stan-getz-joao-gilberto.md) →
+**Read on · Weiterlesen:** ← [Cars · Gary Numan](cars-gary-numan.md) · [📖 Contents · Inhalt](../README.md) · [The Girl from Ipanema · Stan Getz & João Gilberto](the-girl-from-ipanema-stan-getz-joao-gilberto.md) →
