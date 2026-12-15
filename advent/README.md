@@ -145,3 +145,13 @@ Door 13, third Advent. Look straight down: a stone viaduct high above the treeto
 Door 14. The mountain swallows the train. Pitch black, ears pop, mobile signal dies — and for once nobody in the carriage has anything clever to say. In the dark, the brass lamp reflection appears before the real bulb does. Then: one pinpoint of light. 🕳️
 
 > Türchen 14. Der Berg schluckt den Zug. Stockdunkel, die Ohren knacken, das Handynetz stirbt – und ausnahmsweise hat im Abteil niemand einen schlauen Spruch parat. Im Dunkeln spiegelt sich kurz eine Messinglampe im Fenster, die eigentlich gar nicht da ist. Dann: ein Lichtpunkt.
+
+---
+
+## Door 15 · Steigung bei Triberg und die Tannen tanzen
+
+*Tuesday 15 December 2026 · 06:45* · Song: **Steigung bei Triberg und die Tannen tanzen (RE2)**
+
+Door 15. Triberg: 39 tunnels, double loops, snow everywhere. The train twists around itself to climb 400 metres while the firs sway in 126-BPM time. Even the white goat on seat 43 looks mildly impressed. 🌲
+
+> Türchen 15. Triberg: 39 Tunnel, Kehrschleifen, Schnee überall. Der Zug schraubt sich um sich selbst, um 400 Meter zu klettern, während die Tannen draußen im Takt mitwiegen. Sogar die weiße Geis auf Platz 43 schaut kurz beeindruckt.

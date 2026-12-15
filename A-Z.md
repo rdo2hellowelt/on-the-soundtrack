@@ -28,6 +28,7 @@
 - **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
 - **[Blueberry Hill](stories/blueberry-hill-fats-domino.md)** · Fats Domino · *Emmy's 6:45*
 - **[Bohemian Rhapsody](stories/bohemian-rhapsody-queen.md)** · Queen · *Emmy's 6:45*
+- **[Born Slippy .NUXX](stories/born-slippy-nuxx-underworld.md)** · Underworld · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -42,8 +43,10 @@
 
 ## D
 
+- **[Dominique](stories/dominique-the-singing-nun.md)** · The Singing Nun · *Emmy's 6:45*
 - **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
+- **[Down Under](stories/down-under-men-at-work.md)** · Men at Work · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
 - **[Dueling Banjos](stories/dueling-banjos-eric-weissberg-steve-mandell.md)** · Eric Weissberg & Steve Mandell · *Emmy's 6:45*
 
@@ -103,6 +106,7 @@
 - **[La Vie en rose](stories/la-vie-en-rose-edith-piaf.md)** · Édith Piaf · *Emmy's 6:45*
 - **[Last Christmas](stories/last-christmas-wham.md)** · Wham! · *Emmy's 6:45*
 - **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
+- **[Le Freak](stories/le-freak-chic.md)** · Chic · *Emmy's 6:45*
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
 - **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
@@ -147,6 +151,7 @@
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
 - **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
+- **[Rock the Casbah](stories/rock-the-casbah-the-clash.md)** · The Clash · *Emmy's 6:45*
 - **[Rockin' Around the Christmas Tree](stories/rockin-around-the-christmas-tree-brenda-lee.md)** · Brenda Lee · *Emmy's 6:45*
 
 ## S

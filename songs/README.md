@@ -26,6 +26,8 @@
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
+| **Chic** | [Le Freak](../stories/le-freak-chic.md) |
+| **The Clash** | [Rock the Casbah](../stories/rock-the-casbah-the-clash.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Daft Punk** | [Around the World](../stories/around-the-world-daft-punk.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
@@ -73,6 +75,7 @@
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
+| **Men at Work** | [Down Under](../stories/down-under-men-at-work.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
@@ -106,6 +109,7 @@
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
+| **The Singing Nun** | [Dominique](../stories/dominique-the-singing-nun.md) |
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
 | **Stan Getz & João Gilberto** | [The Girl from Ipanema](../stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md) |
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
@@ -123,6 +127,7 @@
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
 | **Ultravox** | [Vienna](../stories/vienna-ultravox.md) |
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
+| **Underworld** | [Born Slippy .NUXX](../stories/born-slippy-nuxx-underworld.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |

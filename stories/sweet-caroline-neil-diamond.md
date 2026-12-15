@@ -61,4 +61,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Mah Nà Mah Nà · Piero Umiliani](mah-na-mah-na-piero-umiliani.md) →
+**Read on · Weiterlesen:** ← [Born Slippy .NUXX · Underworld](born-slippy-nuxx-underworld.md) · [📖 Contents · Inhalt](../README.md) · [Mah Nà Mah Nà · Piero Umiliani](mah-na-mah-na-piero-umiliani.md) →

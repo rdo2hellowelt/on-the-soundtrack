@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Rock the Casbah
+
+**The Clash** · *1982 · CBS · US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The band is late. The drummer isn't.
+
+### The story · Die Geschichte
+
+1982, a studio session for Combat Rock. The rest of The Clash turn up late, so drummer Topper Headon starts without them: drums first, then piano, then bass. When the others arrive, the music of „Rock the Casbah“ is essentially finished. Headon had also brought words about his girlfriend, but Joe Strummer set those aside and wrote new ones, partly inspired by their manager Bernie Rhodes grumbling that the songs ran too long, and by reports that Iran had banned Western music. The record became the band's biggest US hit, number 8.
+
+In K'Town the baker on Bahnhofstraße opened at five and baked everything alone. By 6:45 the queue arrives and finds it finished. Henry takes the crust and says nothing.
+
+**Emmy asks:** What did you finish before anyone arrived?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The band is late. The drummer isn't. |
+| **The studio · 1982** | The Clash are recording Combat Rock. Topper Headon arrives first. |
+| **Alone in the studio** | Drums, then piano, then bass. All him. |
+| **Then** | The others arrive and the track is basically done. |
+| **K'Town · 6:45** | The baker opened at five and baked alone. Queue arrives, finished. Henry takes the crust. |
+| **Emmy's question** | What did you finish before anyone arrived? |
+
+### Auf Deutsch
+
+1982 kommen die anderen Clash-Mitglieder zu spät ins Studio, also nimmt Schlagzeuger Topper Headon allein Schlagzeug, Klavier und Bass für „Rock the Casbah“ auf. Als die anderen eintreffen, ist die Musik im Kern fertig. Joe Strummer legt Headons eigene Worte beiseite und schreibt neue. In den USA wird es der größte Hit der Band, Platz 8. In K'Town hat der Bäcker um fünf aufgemacht und alles allein gebacken, Henry nimmt das Endstück.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rock the Casbah |
+| **Band** | The Clash |
+| **Album** | Combat Rock |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | The band is late. The drummer isn't. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Le Freak
+
+**Chic** · *1978 · Atlantic · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> New Year's Eve, 1977. The door stays shut.
+
+### The story · Die Geschichte
+
+New York, New Year's Eve 1977. Grace Jones has invited Nile Rodgers and Bernard Edwards to Studio 54, but she forgot to tell the staff, and the door stays shut. The two go home, open some champagne and write a song in reply. The first draft is far too rude for the radio, so it gets softened. Recorded in January 1978 at the Power Station, „Le Freak“ goes on to reach number one in the US.
+
+In K'Town there is a handwritten list on the kiosk door at platform 1. Henry's name isn't on it. He sits down anyway, and nobody says a word.
+
+**Emmy asks:** What did a closed door ever make you write?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | New Year's Eve, 1977. The door stays shut. |
+| **New York · 1977** | Grace Jones invites two musicians to Studio 54. |
+| **At the door** | Nobody told the staff. Nile Rodgers and Bernard Edwards stay outside. |
+| **Then** | They go home, open champagne and write a very rude answer. |
+| **K'Town · 6:45** | A handwritten list on the kiosk door. Henry's name isn't on it. He sits down anyway. |
+| **Emmy's question** | What did a closed door ever make you write? |
+
+### Auf Deutsch
+
+Silvester 1977 lädt Grace Jones Nile Rodgers und Bernard Edwards ins Studio 54 ein, vergisst aber, dem Personal Bescheid zu sagen. Die Tür bleibt zu. Die beiden gehen heim, machen Champagner auf und schreiben die Antwort, zuerst viel zu derb fürs Radio. 1978 steht „Le Freak“ auf Platz 1 der US-Charts. In K'Town klebt eine handgeschriebene Liste an der Kiosktür, Henry steht nicht drauf. Er setzt sich trotzdem.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Le Freak |
+| **Band** | Chic |
+| **Album** | C'est Chic |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | New Year's Eve, 1977. The door stays shut. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Down Under
+
+**Men at Work** · *1981 · Columbia · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A flute line. A very old tune.
+
+### The story · Die Geschichte
+
+Australia, 1979. Greg Ham joins Men at Work, and a year after Colin Hay wrote the first version of „Down Under“, he adds a flute line to it. Hay later said Ham had unconsciously touched on two bars of „Kookaburra“, a round written by Marion Sinclair in the early 1930s. In February 2010 the Federal Court of Australia, Justice Peter Jacobson presiding, found that part of the flute line reproduced part of that old tune. The record itself, from the 1981 album Business as Usual, had long since gone to number one in Australia, the UK and the US.
+
+In K'Town somebody whistles in the queue at the bakery on Bahnhofstraße. Half the queue knows the tune, the other half is sure it knows a different one. Henry tilts his head and says nothing.
+
+**Emmy asks:** Which tune do you whistle without knowing where it is from?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A flute line. A very old tune. |
+| **Australia · 1979** | Greg Ham joins Men at Work and adds a flute line. |
+| **The old tune** | A round written by Marion Sinclair in the early 1930s. |
+| **2010** | A federal court finds the two share a few bars. |
+| **K'Town · 6:45** | Someone whistles in the bakery queue. Half know the tune. Henry tilts his head. |
+| **Emmy's question** | Which tune do you whistle without knowing where from? |
+
+### Auf Deutsch
+
+1979 kommt Greg Ham zu Men at Work und fügt „Down Under“ eine Flötenlinie hinzu. Colin Hay sagte später, Ham habe unbewusst zwei Takte von „Kookaburra“ angespielt, einem Kanon, den Marion Sinclair in den frühen 1930ern schrieb. 2010 stellte ein australisches Bundesgericht fest, dass ein Teil der Flötenlinie einen Teil dieser alten Melodie übernimmt. In K'Town pfeift jemand in der Bäckerschlange, Henry legt den Kopf schief.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Down Under |
+| **Band** | Men at Work |
+| **Album** | Business as Usual |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | A flute line. A very old tune. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Dominique
+
+**The Singing Nun** · *1963 · Philips · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A nun. A guitar. A song in French.
+
+### The story · Die Geschichte
+
+Brussels. A Belgian Dominican nun, Deckers, records songs with her guitar, sung in French and written about Saint Dominic, the founder of her order. They are meant for the convent's own circle. Philips executives hear more in them, and release the record under the name Soeur Sourire, Sister Smile. On 7 December 1963 „Dominique“ reaches number one on the US Billboard Hot 100 and stays there for four weeks.
+
+In K'Town somebody tunes a guitar in the church by the station. Henry takes the back pew and says nothing.
+
+**Emmy asks:** What did you make for a few people that reached the whole world?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A nun. A guitar. A song in French. |
+| **Brussels** | Sister Deckers records songs with her guitar. |
+| **Just for home** | Meant for the convent's own circle. A label hears more. |
+| **Then** | Philips releases it as Soeur Sourire, Sister Smile. |
+| **K'Town · 6:45** | A guitar being tuned in the church by the station. Henry takes the back pew. |
+| **Emmy's question** | What did you make for a few people that reached the whole world? |
+
+### Auf Deutsch
+
+Eine belgische Dominikanerin namens Deckers nimmt in Brüssel Lieder mit ihrer Gitarre auf, auf Französisch, über den heiligen Dominikus, den Gründer ihres Ordens. Gedacht sind sie für den Kreis des Klosters. Philips hört mehr darin und bringt die Platte 1963 als Soeur Sourire, Schwester Lächeln, heraus. Am 7. Dezember 1963 steht „Dominique“ auf Platz 1 der US-Charts, vier Wochen lang. In K'Town stimmt jemand in der Kirche am Bahnhof eine Gitarre, Henry nimmt die letzte Bank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Dominique |
+| **Band** | The Singing Nun |
+| **Album** | The Singing Nun |
+| **Released · Erschienen** | 1963 |
+| **In short · Kurz** | A nun. A guitar. A song in French. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Born Slippy .NUXX
+
+**Underworld** · *1995 · Junior Boy's Own · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The B-side. Nobody planned it.
+
+### The story · Die Geschichte
+
+May 1995. Underworld put out a techno instrumental called „Born Slippy“, named after a greyhound the duo had recently won money on. The B-side is a different piece, „Born Slippy .NUXX“, with words Karl Hyde wrote after a night out around Wardour Street in Soho. Then film director Danny Boyle hears it, calls it the heartbeat of his film Trainspotting, and the band, who hesitated at first, agree after seeing some of the footage. The single is re-released on 1 July 1996 and reaches number two in the UK.
+
+In K'Town a greyhound from the next street sprints past the kiosk at platform 1. Henry watches it go. He does not bet.
+
+**Emmy asks:** Which B-side became your A-side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The B-side. Nobody planned it. |
+| **UK · 1995** | Underworld release a techno track named after a greyhound. |
+| **The flip side** | Karl Hyde's words, written after a night out in Soho. |
+| **Then** | Danny Boyle hears it and finds the heartbeat of Trainspotting. |
+| **K'Town · 6:45** | A greyhound sprints past the kiosk. Henry does not bet. |
+| **Emmy's question** | Which B-side became your A-side? |
+
+### Auf Deutsch
+
+Im Mai 1995 bringen Underworld ein Techno-Stück namens „Born Slippy“ heraus, benannt nach einem Windhund, auf den die beiden gewettet und gewonnen hatten. Auf der B-Seite liegt „Born Slippy .NUXX“, mit Worten, die Karl Hyde nach einer Nacht in Soho schrieb. Danny Boyle nennt es den Herzschlag von Trainspotting, die Band sagt nach einem Blick auf das Filmmaterial zu. Im Juli 1996 neu veröffentlicht, Platz 2 in Großbritannien. In K'Town rennt ein Windhund am Kiosk vorbei, Henry wettet nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Born Slippy .NUXX |
+| **Band** | Underworld |
+| **Album** | Born Slippy (single) |
+| **Released · Erschienen** | 1995 |
+| **In short · Kurz** | The B-side. Nobody planned it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Sweet Caroline
 
 **Neil Diamond** · *1969 · Uni · US #4*

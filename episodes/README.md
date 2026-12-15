@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Tuesday 15 December 2026 | **[Rock the Casbah](../stories/rock-the-casbah-the-clash.md)** | The Clash | The band is late. The drummer isn't. |
+| Tuesday 15 December 2026 | **[Le Freak](../stories/le-freak-chic.md)** | Chic | New Year's Eve, 1977. The door stays shut. |
+| Tuesday 15 December 2026 | **[Down Under](../stories/down-under-men-at-work.md)** | Men at Work | A flute line. A very old tune. |
+| Tuesday 15 December 2026 | **[Dominique](../stories/dominique-the-singing-nun.md)** | The Singing Nun | A nun. A guitar. A song in French. |
+| Tuesday 15 December 2026 | **[Born Slippy .NUXX](../stories/born-slippy-nuxx-underworld.md)** | Underworld | The B-side. Nobody planned it. |
 | Monday 14 December 2026 | **[Sweet Caroline](../stories/sweet-caroline-neil-diamond.md)** | Neil Diamond | A secret kept for decades. |
 | Monday 14 December 2026 | **[Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md)** | Piero Umiliani | A sauna scene in Italy. A puppet on American TV. |
 | Monday 14 December 2026 | **[He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md)** | George Jones | A singer who hated a song. It became his name. |

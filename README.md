@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Rock the Casbah · The Clash](stories/rock-the-casbah-the-clash.md) · *1982 · CBS · US #8*
+- [Le Freak · Chic](stories/le-freak-chic.md) · *1978 · Atlantic · US #1*
+- [Down Under · Men at Work](stories/down-under-men-at-work.md) · *1981 · Columbia · US #1*
+- [Dominique · The Singing Nun](stories/dominique-the-singing-nun.md) · *1963 · Philips · US #1*
+- [Born Slippy .NUXX · Underworld](stories/born-slippy-nuxx-underworld.md) · *1995 · Junior Boy's Own · UK #2*
 - [Sweet Caroline · Neil Diamond](stories/sweet-caroline-neil-diamond.md) · *1969 · Uni · US #4*
 - [Mah Nà Mah Nà · Piero Umiliani](stories/mah-na-mah-na-piero-umiliani.md) · *1968*
 - [He Stopped Loving Her Today · George Jones](stories/he-stopped-loving-her-today-george-jones.md) · *1980 · Epic · US Country #1*
