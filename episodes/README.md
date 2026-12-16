@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Wednesday 16 December 2026 | **[Wild Thing](../stories/wild-thing-the-troggs.md)** | The Troggs | One single. Two record companies. |
+| Wednesday 16 December 2026 | **[Kiss](../stories/kiss-prince-and-the-revolution.md)** | Prince and the Revolution | A song given away. And taken back. |
+| Wednesday 16 December 2026 | **[In the Year 2525](../stories/in-the-year-2525-zager-and-evans.md)** | Zager and Evans | A song about the far future. Number one on the day of the Moon. |
+| Wednesday 16 December 2026 | **[Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md)** | ABBA | ABBA almost never lend out their music. |
+| Wednesday 16 December 2026 | **[Crazy](../stories/crazy-patsy-cline.md)** | Patsy Cline | A young songwriter. A singer on crutches. |
 | Tuesday 15 December 2026 | **[Rock the Casbah](../stories/rock-the-casbah-the-clash.md)** | The Clash | The band is late. The drummer isn't. |
 | Tuesday 15 December 2026 | **[Le Freak](../stories/le-freak-chic.md)** | Chic | New Year's Eve, 1977. The door stays shut. |
 | Tuesday 15 December 2026 | **[Down Under](../stories/down-under-men-at-work.md)** | Men at Work | A flute line. A very old tune. |

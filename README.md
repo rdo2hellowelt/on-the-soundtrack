@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Wild Thing · The Troggs](stories/wild-thing-the-troggs.md) · *1966 · Fontana · US #1*
+- [Kiss · Prince and the Revolution](stories/kiss-prince-and-the-revolution.md) · *1986 · Paisley Park / Warner Bros. · US #1*
+- [In the Year 2525 · Zager and Evans](stories/in-the-year-2525-zager-and-evans.md) · *1969 · Truth · US #1*
+- [Gimme! Gimme! Gimme! (A Man After Midnight) · ABBA](stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) · *1979 · Polar · UK #3*
+- [Crazy · Patsy Cline](stories/crazy-patsy-cline.md) · *1961 · Decca · US #9*
 - [Rock the Casbah · The Clash](stories/rock-the-casbah-the-clash.md) · *1982 · CBS · US #8*
 - [Le Freak · Chic](stories/le-freak-chic.md) · *1978 · Atlantic · US #1*
 - [Down Under · Men at Work](stories/down-under-men-at-work.md) · *1981 · Columbia · US #1*

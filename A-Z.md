@@ -38,6 +38,7 @@
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
 - **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
 - **[Come On Eileen](stories/come-on-eileen-dexys-midnight-runners.md)** · Dexys Midnight Runners · *Emmy's 6:45*
+- **[Crazy](stories/crazy-patsy-cline.md)** · Patsy Cline · *Emmy's 6:45*
 - **[Crazy](stories/crazy-gnarls-barkley.md)** · Gnarls Barkley · *Emmy's 6:45*
 - **[Creep](stories/creep-radiohead.md)** · Radiohead · *Emmy's 6:45*
 
@@ -66,6 +67,7 @@
 - **[Gangsta's Paradise](stories/gangsta-s-paradise-coolio.md)** · Coolio · *Emmy's 6:45*
 - **[The Geometries of Malice: Deciphering the Algorithmic Cryptography of Aphex Twin](features/2026-03-22_the-geometries-of-malice-deciphering-the-algorithmic-cryptography-of-aphex-twin.md)** · *Long read*
 - **[Ghostbusters](stories/ghostbusters-ray-parker-jr.md)** · Ray Parker Jr. · *Emmy's 6:45*
+- **[Gimme! Gimme! Gimme! (A Man After Midnight)](stories/gimme-gimme-gimme-a-man-after-midnight-abba.md)** · ABBA · *Emmy's 6:45*
 - **[The Girl from Ipanema](stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md)** · Stan Getz & João Gilberto · *Emmy's 6:45*
 - **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 
@@ -91,6 +93,7 @@
 - **[Ice Ice Baby](stories/ice-ice-baby-vanilla-ice.md)** · Vanilla Ice · *Emmy's 6:45*
 - **[If It's Monday Morning](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md)** · Lee Hazlewood · *Emmy's 6:45*
 - **[In the Air Tonight](stories/in-the-air-tonight-phil-collins.md)** · Phil Collins · *Emmy's 6:45*
+- **[In the Year 2525](stories/in-the-year-2525-zager-and-evans.md)** · Zager and Evans · *Emmy's 6:45*
 - **[Into My Arms](stories/into-my-arms-nick-cave-the-bad-seeds.md)** · Nick Cave & the Bad Seeds · *Emmy's 6:45*
 
 ## J
@@ -99,6 +102,7 @@
 
 ## K
 
+- **[Kiss](stories/kiss-prince-and-the-revolution.md)** · Prince and the Revolution · *Emmy's 6:45*
 - **[Kung Fu Fighting](stories/kung-fu-fighting-carl-douglas.md)** · Carl Douglas · *Emmy's 6:45*
 
 ## L
@@ -210,6 +214,7 @@
 - **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
+- **[Wild Thing](stories/wild-thing-the-troggs.md)** · The Troggs · *Emmy's 6:45*
 - **[Wind of Change](stories/wind-of-change-scorpions.md)** · Scorpions · *Emmy's 6:45*
 - **[With or Without You](stories/with-or-without-you-u2.md)** · U2 · *Emmy's 6:45*
 - **[Wuthering Heights](stories/wuthering-heights-kate-bush.md)** · Kate Bush · *Emmy's 6:45*

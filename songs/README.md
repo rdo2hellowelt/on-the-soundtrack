@@ -8,6 +8,7 @@
 | Artist | Songs |
 | :-- | :-- |
 | **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
+| **ABBA** | [Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) |
 | **The Animals** | [The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
@@ -88,6 +89,7 @@
 | **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
 | **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
+| **Patsy Cline** | [Crazy](../stories/crazy-patsy-cline.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
 | **Piero Umiliani** | [Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md) |
@@ -95,6 +97,7 @@
 | **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
+| **Prince and the Revolution** | [Kiss](../stories/kiss-prince-and-the-revolution.md) |
 | **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
 | **Queen** | [Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
@@ -123,6 +126,7 @@
 | **Tommy James and the Shondells** | [Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md) |
 | **The Tornados** | [Telstar](../stories/telstar-the-tornados.md) |
 | **Toto** | [Africa](../stories/africa-toto.md) |
+| **The Troggs** | [Wild Thing](../stories/wild-thing-the-troggs.md) |
 | **U2** | [With or Without You](../stories/with-or-without-you-u2.md) |
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |
 | **Ultravox** | [Vienna](../stories/vienna-ultravox.md) |
@@ -133,4 +137,5 @@
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
+| **Zager and Evans** | [In the Year 2525](../stories/in-the-year-2525-zager-and-evans.md) |
 | **The Zombies** | [Time of the Season](../stories/time-of-the-season-the-zombies.md) |

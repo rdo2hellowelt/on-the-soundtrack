@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Le Freak · Chic](le-freak-chic.md) →
+**Read on · Weiterlesen:** ← [Crazy · Patsy Cline](crazy-patsy-cline.md) · [📖 Contents · Inhalt](../README.md) · [Le Freak · Chic](le-freak-chic.md) →

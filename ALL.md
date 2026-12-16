@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Wild Thing
+
+**The Troggs** · *1966 · Fontana · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One single. Two record companies.
+
+### The story · Die Geschichte
+
+A songwriter called Chip Taylor, born James Voight, brother of the actor Jon Voight and later uncle of Angelina Jolie, writes „Wild Thing“. The first recording, by Jordan Christopher and the Wild Ones in 1965, goes nowhere. In 1966 the Troggs from England pick it up. In America a dispute between distributors means the single comes out on Fontana and on Atco at the same time, from the same master. Billboard adds the sales together, and in July 1966 the song is No. 1 for two record companies at once.
+
+In K'Town the two bakeries on the high street open at the same minute. Henry stands in both queues, in turn, with the same face.
+
+**Emmy asks:** Which song did you love only the second time round?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One single. Two record companies. |
+| **America · 1965** | Chip Taylor's song, first recording: a flop. |
+| **Family** | His brother is Jon Voight. His niece: Angelina Jolie. |
+| **England · 1966** | The Troggs try it. This time it sticks. |
+| **K'Town · 6:45** | Two bakeries, one queue. Henry waits at both. |
+| **Emmy's question** | Which song did you love only the second time round? |
+
+### Auf Deutsch
+
+Chip Taylor, Bruder von Jon Voight, schrieb „Wild Thing“, die erste Aufnahme floppte. 1966 nahmen es die Troggs, und in den USA erschien die Single wegen eines Streits auf zwei Labels zugleich. Billboard zählte beide zusammen: Platz 1 für zwei Plattenfirmen. In K'Town steht Henry an zwei Bäckereien an.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Wild Thing |
+| **Band** | The Troggs |
+| **Album** | Single |
+| **Released · Erschienen** | 1966 |
+| **In short · Kurz** | One single. Two record companies. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Kiss
+
+**Prince and the Revolution** · *1986 · Paisley Park / Warner Bros. · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song given away. And taken back.
+
+### The story · Die Geschichte
+
+Los Angeles, 1985. Prince gives a short, bluesy acoustic sketch to Mazarati, a band he is helping at Sunset Sound. Their producer David Z strips it down and rebuilds it around a drum machine. Prince hears what they have made and takes the song back for himself. He keeps Mazarati's backing vocals on it, credits David Z for the arrangement, and releases „Kiss“ in 1986. There is no bass on it at all, and it goes to No. 1 in America.
+
+In K'Town the umbrella lent to the neighbours last week comes back repaired and better than before. Henry inspects it on the doormat.
+
+**Emmy asks:** What did you give away and want back?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song given away. And taken back. |
+| **Los Angeles · 1985** | Prince hands a short acoustic sketch to a band called Mazarati. |
+| **Sunset Sound** | Producer David Z rebuilds it from scratch. |
+| **Next** | Prince hears it and takes it back. |
+| **K'Town · 6:45** | A lent umbrella comes back repaired. Henry inspects it. |
+| **Emmy's question** | What did you give away and want back? |
+
+### Auf Deutsch
+
+Prince schenkte „Kiss“ als kurze Akustikskizze der Band Mazarati. Produzent David Z baute es neu, Prince hörte es und holte sich das Lied zurück, mit Mazaratis Chor im Hintergrund und ganz ohne Bass. Es wurde Platz 1 in den USA. In K'Town kommt ein verliehener Schirm repariert zurück.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Kiss |
+| **Band** | Prince and the Revolution |
+| **Album** | Parade |
+| **Released · Erschienen** | 1986 |
+| **In short · Kurz** | A song given away. And taken back. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ In the Year 2525
+
+**Zager and Evans** · *1969 · Truth · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song about the far future. Number one on the day of the Moon.
+
+### The story · Die Geschichte
+
+Rick Evans writes „In the Year 2525“ in 1964, a song about where people might end up in the centuries ahead. Years later he and Denny Zager put it out on a small label called Truth, and RCA picks it up. From 12 July 1969 it is No. 1 in America for six weeks, so it is the top song on 20 July, the day Apollo 11 lands on the Moon. Zager and Evans never chart again.
+
+In K'Town a pale half-moon hangs over the S-Bahn bridge at 6:45. Henry looks up for a moment, then back at his breakfast.
+
+**Emmy asks:** Where were you when your one big moment came?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song about the far future. Number one on the day of the Moon. |
+| **1964** | Rick Evans writes it. Then it waits five years. |
+| **Small label** | First pressed on Truth Records. RCA picks it up. |
+| **20 July 1969** | Apollo 11 lands. This is America's No. 1. |
+| **K'Town · 6:45** | A half-moon over the S-Bahn. Henry looks up, then at his bowl. |
+| **Emmy's question** | Where were you when your one big moment came? |
+
+### Auf Deutsch
+
+Rick Evans schrieb „In the Year 2525“ schon 1964. Erst auf einem kleinen Label erschienen, war es im Juli 1969 sechs Wochen lang Nummer 1 in den USA, auch am Tag der Mondlandung. Zager and Evans hatten danach nie wieder einen Hit. In K'Town hängt der Halbmond über der S-Bahn-Brücke.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | In the Year 2525 |
+| **Band** | Zager and Evans |
+| **Album** | 2525 (Exordium & Terminus) |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | A song about the far future. Number one on the day of the Moon. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Gimme! Gimme! Gimme! (A Man After Midnight)
+
+**ABBA** · *1979 · Polar · UK #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> ABBA almost never lend out their music.
+
+### The story · Die Geschichte
+
+Stockholm, 1979. Benny Andersson and Björn Ulvaeus write „Gimme! Gimme! Gimme!“, and it goes to No. 3 in Britain. For decades they turn down nearly everyone who wants to sample their songs. In 2005 Madonna sends them a letter. Björn later called it a very, very nice letter, full of pleases. They do not say yes at once, but in the end they agree, and the riff carries her single „Hung Up“, with both of them credited as writers.
+
+In K'Town there is a handwritten note on the allotment gate asking to borrow a ladder. Henry sits next to it until someone reads it.
+
+**Emmy asks:** Who would you write a proper letter to?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | ABBA almost never lend out their music. |
+| **Stockholm · 1979** | Benny and Björn write a disco single. |
+| **2005** | Madonna wants that riff for a new song. |
+| **The letter** | She writes to them. Very nicely. Please, please. |
+| **K'Town · 6:45** | A handwritten note at the allotment: „May I borrow your ladder?“ Henry delivers. |
+| **Emmy's question** | Who would you write a proper letter to? |
+
+### Auf Deutsch
+
+ABBA lassen fast nie jemanden ihre Lieder samplen. 2005 schrieb Madonna Benny und Björn einen sehr höflichen Brief, nach einer Bedenkzeit sagten sie ja, und aus „Gimme! Gimme! Gimme!“ wurde „Hung Up“. In K'Town hängt ein Zettel am Gartentor, Henry wacht daneben.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Gimme! Gimme! Gimme! (A Man After Midnight) |
+| **Band** | ABBA |
+| **Album** | Greatest Hits Vol. 2 |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | ABBA almost never lend out their music. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Crazy
+
+**Patsy Cline** · *1961 · Decca · US #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A young songwriter. A singer on crutches.
+
+### The story · Die Geschichte
+
+Nashville, 1961. Willie Nelson is a young songwriter, not yet a star, and he has written a slow ballad called „Crazy“. In June, Patsy Cline is badly injured in a car crash. On 21 August she arrives at Owen Bradley's Quonset Hut studio on crutches, ribs still broken. The finished vocal comes at a later session. It reaches No. 2 on the country chart and No. 9 on the pop chart, and it puts Willie Nelson's name on the map.
+
+In K'Town a neighbour on crutches is at the bus stop at 6:45 anyway. Henry sits down beside her and keeps her company.
+
+**Emmy asks:** What did you finish although it hurt?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A young songwriter. A singer on crutches. |
+| **Nashville · 1961** | Willie Nelson writes a ballad nobody has asked for. |
+| **June 1961** | Patsy Cline is badly hurt in a car crash. |
+| **August 1961** | She comes to the studio on crutches. Ribs still broken. |
+| **K'Town · 6:45** | A neighbour on crutches, at the bus stop anyway. Henry sits down beside her. |
+| **Emmy's question** | What did you finish although it hurt? |
+
+### Auf Deutsch
+
+Patsy Cline kam im August 1961 nach einem schweren Autounfall auf Krücken ins Studio, um „Crazy“ aufzunehmen, ein Lied des damals unbekannten Willie Nelson. Es wurde ihr größter Pop-Hit. In K'Town wartet eine Nachbarin auf Krücken an der Bushaltestelle, Henry setzt sich dazu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Crazy |
+| **Band** | Patsy Cline |
+| **Album** | Patsy Cline Showcase |
+| **Released · Erschienen** | 1961 |
+| **In short · Kurz** | A young songwriter. A singer on crutches. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Rock the Casbah
 
 **The Clash** · *1982 · CBS · US #8*
