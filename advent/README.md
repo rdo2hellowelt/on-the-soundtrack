@@ -165,3 +165,13 @@ Door 15. Triberg: 39 tunnels, double loops, snow everywhere. The train twists ar
 Door 16. St. Georgen, over 800 metres up — the roof of the line. In the shop windows, hundreds of cuckoo clocks tick at once and not two of them agree on the time. Much like our timetable. From here on, gravity does the work. ⏰
 
 > Türchen 16. St. Georgen, über 800 Meter hoch – das Dach der Strecke. In den Schaufenstern ticken Hunderte Kuckucksuhren gleichzeitig, und keine ist sich mit der anderen einig, wie spät es ist. Genau wie unser Fahrplan. Ab hier hilft die Schwerkraft.
+
+---
+
+## Door 17 · Villingen
+
+*Thursday 17 December 2026 · 06:45* · Song: **Villingen (RE2)**
+
+Door 17. Villingen. Old city walls, two streets crossing like a plus sign, and in February everyone puts on wooden masks without explaining why. Downhill now: Henry has fallen asleep against the cold glass. Downhill always wins. 😴
+
+> Türchen 17. Villingen. Alte Stadtmauer, zwei Hauptstraßen wie ein Pluszeichen, und im Februar setzen alle Holzmasken auf, ohne es je zu erklären. Es geht bergab: Henry ist an der kalten Scheibe eingeschlafen. Bergab gewinnt immer.

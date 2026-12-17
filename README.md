@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Waterloo · ABBA](stories/waterloo-abba.md) · *1974 · Polar Music · US #6*
+- [Pump Up the Volume · M/A/R/R/S](stories/pump-up-the-volume-m-a-r-r-s.md) · *1987 · 4AD · UK #1*
+- [On the Road Again · Willie Nelson](stories/on-the-road-again-willie-nelson.md) · *1980 · Columbia · US Country #1*
+- [Fly Me to the Moon · Frank Sinatra](stories/fly-me-to-the-moon-frank-sinatra.md) · *1964 · Reprise*
+- [Blue Suede Shoes · Carl Perkins](stories/blue-suede-shoes-carl-perkins.md) · *1956 · Sun · US #2*
 - [Wild Thing · The Troggs](stories/wild-thing-the-troggs.md) · *1966 · Fontana · US #1*
 - [Kiss · Prince and the Revolution](stories/kiss-prince-and-the-revolution.md) · *1986 · Paisley Park / Warner Bros. · US #1*
 - [In the Year 2525 · Zager and Evans](stories/in-the-year-2525-zager-and-evans.md) · *1969 · Truth · US #1*

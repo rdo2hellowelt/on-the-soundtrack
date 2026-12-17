@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Kiss · Prince and the Revolution](kiss-prince-and-the-revolution.md) →
+**Read on · Weiterlesen:** ← [Blue Suede Shoes · Carl Perkins](blue-suede-shoes-carl-perkins.md) · [📖 Contents · Inhalt](../README.md) · [Kiss · Prince and the Revolution](kiss-prince-and-the-revolution.md) →

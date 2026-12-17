@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Waterloo
+
+**ABBA** · *1974 · Polar Music · US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The conductor came as Napoleon.
+
+### The story · Die Geschichte
+
+A year earlier ABBA had tried with „Ring Ring“ and come third in the Swedish heats. On 6 April 1974 they are at the Dome in Brighton for Eurovision, singing „Waterloo“ in English. In front of them, Sven-Olof Walldoff conducts the orchestra for the Swedish entry, dressed as Napoleon. ABBA win, and this once, Napoleon leaves on the winning side.
+
+In K'Town someone left a paper hat from a cracker on the bench at the stop. Henry sits under it. He does not look defeated.
+
+**Emmy asks:** What would you wear to conduct your own song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The conductor came as Napoleon. |
+| **Sweden · 1973** | ABBA try with „Ring Ring“. Third place at home. |
+| **Brighton · 6 April 1974** | Eurovision at the Dome. They sing in English. |
+| **In the pit** | Sven-Olof Walldoff conducts dressed as Napoleon. |
+| **K'Town · 6:45** | Henry in a paper hat. He does not look defeated. |
+| **Emmy's question** | What would you wear to conduct your own song? |
+
+### Auf Deutsch
+
+Brighton, 6. April 1974: ABBA gewinnen den Eurovision Song Contest mit „Waterloo“, auf Englisch, und ihr Dirigent Sven-Olof Walldoff steht als Napoleon verkleidet vor dem Orchester. In K'Town sitzt Henry unter einem Papierhut und sieht nicht besiegt aus.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Waterloo |
+| **Band** | ABBA |
+| **Album** | Waterloo |
+| **Released · Erschienen** | 1974 |
+| **In short · Kurz** | The conductor came as Napoleon. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Pump Up the Volume
+
+**M/A/R/R/S** · *1987 · 4AD · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two bands, one record, and then never again.
+
+### The story · Die Geschichte
+
+London, 1987. Two bands on the independent label 4AD, Colourbox and A.R. Kane, make one record together and call themselves M|A|R|R|S. The DJs Chris „C.J.“ Mackintosh and Dave Dorrell scratch in pieces of other people's records; the title itself comes from Eric B. & Rakim. With the single at number two, Stock Aitken Waterman get an injunction over a sample from their own record „Roadblock“. After a few days a deal is struck: that sample is cut from the overseas releases. In Britain it goes to number one, and M|A|R|R|S never release anything again.
+
+In K'Town a radio is playing far too loud from an open kitchen window. Henry does not move.
+
+**Emmy asks:** Which record do you only know in bits and pieces?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two bands, one record, and then never again. |
+| **London · 1987** | Colourbox and A.R. Kane make one record together. |
+| **The samples** | Two DJs scratch in bits of other records. |
+| **At number two** | Another pop team gets an injunction. |
+| **K'Town · 6:45** | Somebody's radio, too loud. Henry does not move. |
+| **Emmy's question** | Which record do you know only in bits and pieces? |
+
+### Auf Deutsch
+
+1987 machen zwei 4AD-Bands genau eine Platte zusammen, gebaut aus Schnipseln fremder Platten. Auf Platz zwei stoppt eine einstweilige Verfügung von Stock Aitken Waterman die Single, nach ein paar Tagen gibt es eine Einigung. Dann Platz eins in Großbritannien, und nie wieder eine zweite Platte. In K'Town läuft ein Radio zu laut, Henry rührt sich nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Pump Up the Volume |
+| **Band** | M/A/R/R/S |
+| **Album** | Single (4AD) |
+| **Released · Erschienen** | 1987 |
+| **In short · Kurz** | Two bands, one record, and then never again. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ On the Road Again
+
+**Willie Nelson** · *1980 · Columbia · US Country #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A plane, a film crew and a paper bag.
+
+### The story · Die Geschichte
+
+Willie Nelson has just signed on to star in „Honeysuckle Rose“. On a flight, the director Jerry Schatzberg and the executive producer Sydney Pollack ask him for a theme song about life on the road. He writes it on the spot, on the airsickness bag. In 1980 it goes to number one on the country chart, wins him a Grammy for Best Country Song and is nominated for an Oscar.
+
+In K'Town it is bus 7, back row, 6:45. Henry sits next to a paper bag and guards it as if it held a hit.
+
+**Emmy asks:** What is the best thing you ever wrote on scrap?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A plane, a film crew and a paper bag. |
+| **In the air** | Willie Nelson is about to star in a film. |
+| **The request** | The film people want a song about life on the road. |
+| **The paper** | He writes it on the spot, on the airsickness bag. |
+| **K'Town · 6:45** | Bus 7, back row. Henry guards a paper bag. |
+| **Emmy's question** | What is the best thing you ever wrote on scrap? |
+
+### Auf Deutsch
+
+Im Flugzeug bitten die Macher von „Honeysuckle Rose“ Willie Nelson um ein Titellied übers Unterwegssein. Er schreibt es sofort auf die Spucktüte. 1980 Nummer eins der Country-Charts, Grammy, Oscar-Nominierung. In K'Town bewacht Henry im Bus 7 eine Papiertüte.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | On the Road Again |
+| **Band** | Willie Nelson |
+| **Album** | Honeysuckle Rose |
+| **Released · Erschienen** | 1980 |
+| **In short · Kurz** | A plane, a film crew and a paper bag. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Fly Me to the Moon
+
+**Frank Sinatra** · *1964 · Reprise*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song with the wrong name goes a very long way.
+
+### The story · Die Geschichte
+
+New York, 1954. Bart Howard writes a song called „In Other Words“, and Kaye Ballard makes the first recording that same year. People keep calling it by a line from the song instead, and in 1963 Peggy Lee convinces Howard to make the new title official. In 1964 Frank Sinatra records it with Count Basie, arranged by Quincy Jones. In 1969 a tape with it is played on Apollo 10, the mission that circled the Moon.
+
+In K'Town the moon is still up over the allotments at 6:45. Henry sits at the garden gate and looks at it for a long time.
+
+**Emmy asks:** What do people call you that isn't your name?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song with the wrong name goes a very long way. |
+| **New York · 1954** | Bart Howard writes „In Other Words“. |
+| **The nickname** | Everyone calls it by another name. |
+| **1963** | Peggy Lee talks him into making it official. |
+| **K'Town · 6:45** | The moon over the allotments. Henry looks up for a long time. |
+| **Emmy's question** | What do people call you that isn't your name? |
+
+### Auf Deutsch
+
+Bart Howard schrieb das Lied 1954 als „In Other Words“. Alle nannten es anders, 1963 überredete Peggy Lee ihn zum neuen Titel. Sinatras Fassung von 1964 lief 1969 an Bord von Apollo 10 um den Mond. In K'Town schaut Henry am Gartentor lange zum Mond.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Fly Me to the Moon |
+| **Band** | Frank Sinatra |
+| **Album** | It Might as Well Be Swing |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | A song with the wrong name goes a very long way. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Blue Suede Shoes
+
+**Carl Perkins** · *1956 · Sun · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A dance, a pair of shoes and a spelling mistake.
+
+### The story · Die Geschichte
+
+Tennessee, 1955. Johnny Cash tells Carl Perkins about an airman he knew in the Air Force who called his regulation shoes blue suede. Then, at a dance on 21 October, Carl watches a young man fret more about his suede shoes than about his date. He writes the song on scrap paper and spells the title „Blue Swade“. Sun Records puts it out on New Year's Day 1956. In March, on the way to New York for the Perry Como Show, Carl is badly hurt in a car crash, and while he is recovering the record climbs to number two.
+
+In K'Town there is fresh snow on the pavement. Henry steps around every single puddle, very carefully.
+
+**Emmy asks:** Which pair of shoes would you guard like that?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A dance, a pair of shoes and a spelling mistake. |
+| **Tennessee · 1955** | Johnny Cash tells Carl Perkins about an airman and his shoes. |
+| **21 October** | At a dance, a young man frets about his suede shoes. |
+| **That night** | Carl writes it on scrap paper. Title: „Blue Swade“. |
+| **K'Town · 6:45** | Fresh snow on the pavement. Henry steps around every puddle. |
+| **Emmy's question** | Which pair of shoes would you guard like that? |
+
+### Auf Deutsch
+
+Johnny Cash erzählt Carl Perkins von einem Flieger und seinen Schuhen. Auf einem Tanzabend 1955 sieht Carl einen jungen Mann, der um seine Wildlederschuhe bangt, und schreibt das Lied noch in der Nacht, Titel falsch geschrieben: „Blue Swade“. Auf dem Weg zur Perry Como Show verunglückt er, das Lied steigt trotzdem auf Platz zwei. In K'Town umgeht Henry jede Pfütze.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Blue Suede Shoes |
+| **Band** | Carl Perkins |
+| **Album** | Single (Sun 234) |
+| **Released · Erschienen** | 1956 |
+| **In short · Kurz** | A dance, a pair of shoes and a spelling mistake. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Wild Thing
 
 **The Troggs** · *1966 · Fontana · US #1*

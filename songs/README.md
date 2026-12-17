@@ -8,7 +8,7 @@
 | Artist | Songs |
 | :-- | :-- |
 | **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
-| **ABBA** | [Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) |
+| **ABBA** | [Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) · [Waterloo](../stories/waterloo-abba.md) |
 | **The Animals** | [The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
@@ -25,6 +25,7 @@
 | **Brenda Lee** | [Rockin' Around the Christmas Tree](../stories/rockin-around-the-christmas-tree-brenda-lee.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
+| **Carl Perkins** | [Blue Suede Shoes](../stories/blue-suede-shoes-carl-perkins.md) |
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Chic** | [Le Freak](../stories/le-freak-chic.md) |
@@ -50,6 +51,7 @@
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
+| **Frank Sinatra** | [Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gary Numan** | [Cars](../stories/cars-gary-numan.md) |
 | **George Jones** | [He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md) |
@@ -76,6 +78,7 @@
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
+| **M/A/R/R/S** | [Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md) |
 | **Men at Work** | [Down Under](../stories/down-under-men-at-work.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
@@ -136,6 +139,7 @@
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
+| **Willie Nelson** | [On the Road Again](../stories/on-the-road-again-willie-nelson.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
 | **Zager and Evans** | [In the Year 2525](../stories/in-the-year-2525-zager-and-evans.md) |
 | **The Zombies** | [Time of the Season](../stories/time-of-the-season-the-zombies.md) |

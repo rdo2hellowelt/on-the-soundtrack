@@ -26,6 +26,7 @@
 - **[Billie Jean](stories/billie-jean-michael-jackson.md)** · Michael Jackson · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
 - **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
+- **[Blue Suede Shoes](stories/blue-suede-shoes-carl-perkins.md)** · Carl Perkins · *Emmy's 6:45*
 - **[Blueberry Hill](stories/blueberry-hill-fats-domino.md)** · Fats Domino · *Emmy's 6:45*
 - **[Bohemian Rhapsody](stories/bohemian-rhapsody-queen.md)** · Queen · *Emmy's 6:45*
 - **[Born Slippy .NUXX](stories/born-slippy-nuxx-underworld.md)** · Underworld · *Emmy's 6:45*
@@ -60,6 +61,7 @@
 ## F
 
 - **[Fairytale of New York](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md)** · The Pogues & Kirsty MacColl · *Emmy's 6:45*
+- **[Fly Me to the Moon](stories/fly-me-to-the-moon-frank-sinatra.md)** · Frank Sinatra · *Emmy's 6:45*
 - **[Folsom Prison Blues](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md)** · Johnny Cash · *Emmy's 6:45*
 
 ## G
@@ -139,6 +141,7 @@
 ## O
 
 - **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
+- **[On the Road Again](stories/on-the-road-again-willie-nelson.md)** · Willie Nelson · *Emmy's 6:45*
 - **[Once in a Lifetime](stories/once-in-a-lifetime-talking-heads.md)** · Talking Heads · *Emmy's 6:45*
 
 ## P
@@ -146,6 +149,7 @@
 - **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
+- **[Pump Up the Volume](stories/pump-up-the-volume-m-a-r-r-s.md)** · M/A/R/R/S · *Emmy's 6:45*
 
 ## R
 
@@ -209,6 +213,7 @@
 
 - **[Walk on the Wild Side](stories/walk-on-the-wild-side-lou-reed.md)** · Lou Reed · *Emmy's 6:45*
 - **[Walk This Way](stories/walk-this-way-run-dmc.md)** · Run-DMC · *Emmy's 6:45*
+- **[Waterloo](stories/waterloo-abba.md)** · ABBA · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
 - **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*

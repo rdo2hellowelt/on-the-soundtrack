@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Thursday 17 December 2026 | **[Waterloo](../stories/waterloo-abba.md)** | ABBA | The conductor came as Napoleon. |
+| Thursday 17 December 2026 | **[Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md)** | M/A/R/R/S | Two bands, one record, and then never again. |
+| Thursday 17 December 2026 | **[On the Road Again](../stories/on-the-road-again-willie-nelson.md)** | Willie Nelson | A plane, a film crew and a paper bag. |
+| Thursday 17 December 2026 | **[Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md)** | Frank Sinatra | A song with the wrong name goes a very long way. |
+| Thursday 17 December 2026 | **[Blue Suede Shoes](../stories/blue-suede-shoes-carl-perkins.md)** | Carl Perkins | A dance, a pair of shoes and a spelling mistake. |
 | Wednesday 16 December 2026 | **[Wild Thing](../stories/wild-thing-the-troggs.md)** | The Troggs | One single. Two record companies. |
 | Wednesday 16 December 2026 | **[Kiss](../stories/kiss-prince-and-the-revolution.md)** | Prince and the Revolution | A song given away. And taken back. |
 | Wednesday 16 December 2026 | **[In the Year 2525](../stories/in-the-year-2525-zager-and-evans.md)** | Zager and Evans | A song about the far future. Number one on the day of the Moon. |
