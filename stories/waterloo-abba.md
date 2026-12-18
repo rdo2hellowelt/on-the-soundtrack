@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Pump Up the Volume · M/A/R/R/S](pump-up-the-volume-m-a-r-r-s.md) →
+**Read on · Weiterlesen:** ← [Electric Avenue · Eddy Grant](electric-avenue-eddy-grant.md) · [📖 Contents · Inhalt](../README.md) · [Pump Up the Volume · M/A/R/R/S](pump-up-the-volume-m-a-r-r-s.md) →

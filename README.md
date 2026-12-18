@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Sukiyaki · Kyu Sakamoto](stories/sukiyaki-kyu-sakamoto.md) · *1961 · Toshiba · US #1*
+- [Sledgehammer · Peter Gabriel](stories/sledgehammer-peter-gabriel.md) · *1986 · Charisma · US #1*
+- [Seasons in the Sun · Terry Jacks](stories/seasons-in-the-sun-terry-jacks.md) · *1973 · Goldfish Records · US #1*
+- [My Way · Frank Sinatra](stories/my-way-frank-sinatra.md) · *1969 · Reprise Records · UK #5*
+- [Electric Avenue · Eddy Grant](stories/electric-avenue-eddy-grant.md) · *1982 · Ice Records · UK #2, US #2*
 - [Waterloo · ABBA](stories/waterloo-abba.md) · *1974 · Polar Music · US #6*
 - [Pump Up the Volume · M/A/R/R/S](stories/pump-up-the-volume-m-a-r-r-s.md) · *1987 · 4AD · UK #1*
 - [On the Road Again · Willie Nelson](stories/on-the-road-again-willie-nelson.md) · *1980 · Columbia · US Country #1*

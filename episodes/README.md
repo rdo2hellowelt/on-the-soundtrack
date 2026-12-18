@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Friday 18 December 2026 | **[Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md)** | Kyu Sakamoto | A number one named after dinner. |
+| Friday 18 December 2026 | **[Sledgehammer](../stories/sledgehammer-peter-gabriel.md)** | Peter Gabriel | Sixteen hours under a sheet of glass. |
+| Friday 18 December 2026 | **[Seasons in the Sun](../stories/seasons-in-the-sun-terry-jacks.md)** | Terry Jacks | Meant for the Beach Boys. Kept by the producer. |
+| Friday 18 December 2026 | **[My Way](../stories/my-way-frank-sinatra.md)** | Frank Sinatra | A French song, a typewriter, one night. |
+| Friday 18 December 2026 | **[Electric Avenue](../stories/electric-avenue-eddy-grant.md)** | Eddy Grant | A song named after a market street. |
 | Thursday 17 December 2026 | **[Waterloo](../stories/waterloo-abba.md)** | ABBA | The conductor came as Napoleon. |
 | Thursday 17 December 2026 | **[Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md)** | M/A/R/R/S | Two bands, one record, and then never again. |
 | Thursday 17 December 2026 | **[On the Road Again](../stories/on-the-road-again-willie-nelson.md)** | Willie Nelson | A plane, a film crew and a paper bag. |

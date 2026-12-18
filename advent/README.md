@@ -175,3 +175,13 @@ Door 16. St. Georgen, over 800 metres up — the roof of the line. In the shop w
 Door 17. Villingen. Old city walls, two streets crossing like a plus sign, and in February everyone puts on wooden masks without explaining why. Downhill now: Henry has fallen asleep against the cold glass. Downhill always wins. 😴
 
 > Türchen 17. Villingen. Alte Stadtmauer, zwei Hauptstraßen wie ein Pluszeichen, und im Februar setzen alle Holzmasken auf, ohne es je zu erklären. Es geht bergab: Henry ist an der kalten Scheibe eingeschlafen. Bergab gewinnt immer.
+
+---
+
+## Door 18 · Donaueschingen
+
+*Friday 18 December 2026 · 06:45* · Song: **Donaueschingen (RE2)**
+
+Door 18. Donaueschingen, where the Danube begins — nearly 3,000 kilometres to the Black Sea. Eight passengers in identical dark coats board without speaking, looking suspiciously like they belong in the velvet version of this train. 🎶
+
+> Türchen 18. Donaueschingen, die Donauquelle – fast 3.000 Kilometer bis zum Schwarzen Meer. Acht Fahrgäste in identischen dunklen Mänteln steigen wortlos zu und sehen verdächtig danach aus, als würden sie gleich das Samt-Abteil erwarten.

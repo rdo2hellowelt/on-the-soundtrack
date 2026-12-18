@@ -34,9 +34,8 @@ In K'Town a radio is playing far too loud from an open kitchen window. Henry doe
 | :-- | :-- |
 | **6:45 am** | Two bands, one record, and then never again. |
 | **London · 1987** | Colourbox and A.R. Kane make one record together. |
-| **The samples** | Two DJs scratch in bits of other records. |
 | **At number two** | Another pop team gets an injunction. |
-| **K'Town · 6:45** | Somebody's radio, too loud. Henry does not move. |
+| **A few days later** | A deal: their bit is cut from the overseas copies. |
 | **Emmy's question** | Which record do you know only in bits and pieces? |
 
 ## Auf Deutsch

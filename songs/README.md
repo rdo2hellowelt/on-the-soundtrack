@@ -43,6 +43,7 @@
 | **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Donna Summer** | [I Feel Love](../stories/i-feel-love-donna-summer.md) |
+| **Eddy Grant** | [Electric Avenue](../stories/electric-avenue-eddy-grant.md) |
 | **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eric Clapton** | [I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md) |
@@ -51,7 +52,7 @@
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
 | **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
-| **Frank Sinatra** | [Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md) |
+| **Frank Sinatra** | [Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md) · [My Way](../stories/my-way-frank-sinatra.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gary Numan** | [Cars](../stories/cars-gary-numan.md) |
 | **George Jones** | [He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md) |
@@ -72,6 +73,7 @@
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
+| **Kyu Sakamoto** | [Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md) |
 | **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
@@ -94,6 +96,7 @@
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
 | **Patsy Cline** | [Crazy](../stories/crazy-patsy-cline.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
+| **Peter Gabriel** | [Sledgehammer](../stories/sledgehammer-peter-gabriel.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
 | **Piero Umiliani** | [Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md) |
 | **Pink Floyd** | [Money](../stories/money-pink-floyd.md) |
@@ -124,6 +127,7 @@
 | **Survivor** | [Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md) |
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
 | **Talking Heads** | [Once in a Lifetime](../stories/once-in-a-lifetime-talking-heads.md) |
+| **Terry Jacks** | [Seasons in the Sun](../stories/seasons-in-the-sun-terry-jacks.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |
 | **Tommy James and the Shondells** | [Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md) |

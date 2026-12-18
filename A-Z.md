@@ -54,6 +54,7 @@
 
 ## E
 
+- **[Electric Avenue](stories/electric-avenue-eddy-grant.md)** · Eddy Grant · *Emmy's 6:45*
 - **[Enjoy the Silence](stories/enjoy-the-silence-depeche-mode.md)** · Depeche Mode · *Emmy's 6:45*
 - **[Everybody's Talkin'](stories/everybody-s-talkin-harry-nilsson.md)** · Harry Nilsson · *Emmy's 6:45*
 - **[Eye of the Tiger](stories/eye-of-the-tiger-survivor.md)** · Survivor · *Emmy's 6:45*
@@ -133,6 +134,7 @@
 - **[Morning Has Broken](stories/morning-has-broken-cat-stevens.md)** · Cat Stevens · *Emmy's 6:45*
 - **[Mr. Blue Sky](stories/mr-blue-sky-electric-light-orchestra.md)** · Electric Light Orchestra · *Emmy's 6:45*
 - **[Mrs. Robinson](stories/mrs-robinson-the-lemonheads.md)** · The Lemonheads · *Emmy's 6:45*
+- **[My Way](stories/my-way-frank-sinatra.md)** · Frank Sinatra · *Emmy's 6:45*
 
 ## N
 
@@ -166,8 +168,10 @@
 
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
 - **[Der Sarg auf der Bühne](features/der-sarg-auf-der-buehne.md)** · *Long read*
+- **[Seasons in the Sun](stories/seasons-in-the-sun-terry-jacks.md)** · Terry Jacks · *Emmy's 6:45*
 - **[Seven Nation Army](stories/seven-nation-army-the-white-stripes.md)** · The White Stripes · *Emmy's 6:45*
 - **[(Sittin' On) The Dock of the Bay](stories/sittin-on-the-dock-of-the-bay-otis-redding.md)** · Otis Redding · *Emmy's 6:45*
+- **[Sledgehammer](stories/sledgehammer-peter-gabriel.md)** · Peter Gabriel · *Emmy's 6:45*
 - **[Smells Like Teen Spirit](stories/smells-like-teen-spirit-nirvana.md)** · Nirvana · *Emmy's 6:45*
 - **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
 - **[The Sound of Silence](stories/the-sound-of-silence-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
@@ -177,6 +181,7 @@
 - **[Stayin' Alive](stories/stayin-alive-bee-gees.md)** · Bee Gees · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Sugar Man](stories/sugar-man-rodriguez.md)** · Rodriguez · *Emmy's 6:45*
+- **[Sukiyaki](stories/sukiyaki-kyu-sakamoto.md)** · Kyu Sakamoto · *Emmy's 6:45*
 - **[Sultans of Swing](stories/sultans-of-swing-dire-straits.md)** · Dire Straits · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*
 - **[Sweet Caroline](stories/sweet-caroline-neil-diamond.md)** · Neil Diamond · *Emmy's 6:45*

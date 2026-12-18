@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Sukiyaki
+
+**Kyu Sakamoto** · *1961 · Toshiba · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A number one named after dinner.
+
+### The story · Die Geschichte
+
+Japan, 1961. Kyu Sakamoto releases „Ue o Muite Arukō“, which means „I Look Up When I Walk“. A British record executive hears it on a trip to Japan and wants a title English speakers can say, so it becomes „Sukiyaki“, the beef hotpot. The dish appears nowhere in the song and has nothing to do with it. In June 1963 it sits at number 1 in America for three weeks, still sung entirely in Japanese.
+
+In K'Town the bakery on the corner smells of soup this morning. Henry walks past with his nose up.
+
+**Emmy asks:** What would your song be called as a dish?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A number one named after dinner. |
+| **Japan · 1961** | „Ue o Muite Arukō“: „I Look Up When I Walk“. |
+| **A British label boss** | finds the title too long and renames it. |
+| **The new name** | Sukiyaki. A beef hotpot. Not in the song at all. |
+| **K'Town · 6:45** | The bakery smells of soup. Henry looks up as he walks. |
+| **Emmy's question** | What would your song be called as a dish? |
+
+### Auf Deutsch
+
+Kyu Sakamotos „Ue o Muite Arukō“ („Ich schaue beim Gehen nach oben“) bekam im Ausland den Namen eines Rindfleisch-Eintopfs, „Sukiyaki“, der im Lied gar nicht vorkommt. Im Juni 1963 war es drei Wochen Nummer 1 in den USA, auf Japanisch. In K'Town geht Henry mit erhobener Nase an der Bäckerei vorbei.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sukiyaki |
+| **Band** | Kyu Sakamoto |
+| **Released · Erschienen** | 1961 |
+| **In short · Kurz** | A number one named after dinner. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sledgehammer
+
+**Peter Gabriel** · *1986 · Charisma · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Sixteen hours under a sheet of glass.
+
+### The story · Die Geschichte
+
+1986. For „Sledgehammer“ Peter Gabriel wants a video shot one frame at a time. Director Stephen R. Johnson brings in the Brothers Quay and Aardman Animations; a young Nick Park animates the chickens. For one scene Gabriel lies under a sheet of glass for sixteen hours. The video wins nine MTV awards in 1987, is counted among the most-played clips in MTV history, and the song becomes his only number 1 in America.
+
+In K'Town the café has put its glass tables out again. Henry lies under one and holds very still.
+
+**Emmy asks:** How long would you hold still for a song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Sixteen hours under a sheet of glass. |
+| **1986** | Peter Gabriel wants a video made one frame at a time. |
+| **The animators** | Aardman and the Brothers Quay. Nick Park does the chickens. |
+| **For one scene** | Gabriel lies under glass for sixteen hours. |
+| **K'Town · 6:45** | Henry under the glass table. He does not move either. |
+| **Emmy's question** | How long would you hold still for a song? |
+
+### Auf Deutsch
+
+Für das Video zu „Sledgehammer“ wurde Peter Gabriel Bild für Bild gefilmt und lag für eine Szene sechzehn Stunden unter einer Glasplatte. Aardman und die Brothers Quay animierten, es gab neun MTV-Preise und seine einzige US-Nummer-1. In K'Town liegt Henry unter dem Glastisch vom Café und rührt sich nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sledgehammer |
+| **Band** | Peter Gabriel |
+| **Album** | So |
+| **Released · Erschienen** | 1986 |
+| **In short · Kurz** | Sixteen hours under a sheet of glass. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Seasons in the Sun
+
+**Terry Jacks** · *1973 · Goldfish Records · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Meant for the Beach Boys. Kept by the producer.
+
+### The story · Die Geschichte
+
+It starts in 1961 as „Le Moribond“ by Jacques Brel; Rod McKuen turns it into English. Years later the Beach Boys ask the Canadian Terry Jacks to produce a song for them, and he suggests this one. The sessions drag and the track is never finished. Jacks, who has just lost a good friend to leukaemia, rewrites parts of it and records it himself, released on his own label, Goldfish Records. On 2 March 1974 it begins three weeks at number 1 in America.
+
+In K'Town there is a strip of winter sun on the bench at the stop. Henry takes all of it.
+
+**Emmy asks:** Which song did you end up keeping?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Meant for the Beach Boys. Kept by the producer. |
+| **Belgium · 1961** | Jacques Brel writes „Le Moribond“. |
+| **In English** | Rod McKuen translates it. The Kingston Trio sing it. |
+| **The Beach Boys** | ask Terry Jacks to produce. The track never gets finished. |
+| **K'Town · 6:45** | Winter sun on the bench. Henry takes all of it. |
+| **Emmy's question** | Which song did you end up keeping? |
+
+### Auf Deutsch
+
+„Seasons in the Sun“ war zuerst Jacques Brels „Le Moribond“. Die Beach Boys baten Terry Jacks, es für sie zu produzieren, fertig wurde es nie. Also nahm Jacks es selbst auf, auf seinem eigenen Label, und im März 1974 war es drei Wochen Nummer 1 in den USA. In K'Town nimmt Henry die ganze Wintersonne auf der Bank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Seasons in the Sun |
+| **Band** | Terry Jacks |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | Meant for the Beach Boys. Kept by the producer. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ My Way
+
+**Frank Sinatra** · *1969 · Reprise Records · UK #5*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A French song, a typewriter, one night.
+
+### The story · Die Geschichte
+
+It starts as „Comme d'habitude“, a French hit for Claude François. Paul Anka hears it and secures the English rights for a nominal one dollar. Frank Sinatra has told him he is quitting the business, so just after 1 a.m. one night Anka sits down at an old IBM electric typewriter and writes new English words. He is done by morning. On 30 December 1968 Sinatra records it in Los Angeles; in Britain it reaches number 5 and simply refuses to leave the charts.
+
+In K'Town the second-hand shop has an old typewriter in the window. Henry sits in front of it and waits for it to start.
+
+**Emmy asks:** What did you finish before the sun came up?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A French song, a typewriter, one night. |
+| **France · 1967** | Claude François sings „Comme d'habitude“. |
+| **The rights** | Paul Anka gets them for one dollar. |
+| **Just after 1 a.m.** | An electric typewriter. Done by morning. |
+| **K'Town · 6:45** | Typewriter in the shop window. Henry waits for it to start. |
+| **Emmy's question** | What did you finish before the sun came up? |
+
+### Auf Deutsch
+
+„My Way“ war erst „Comme d'habitude“ von Claude François. Paul Anka sicherte sich die englischen Rechte für einen Dollar und schrieb nachts ab ein Uhr an einer elektrischen Schreibmaschine neue Worte für Sinatra, der gerade aufhören wollte. In K'Town sitzt Henry vor einer alten Schreibmaschine im Schaufenster.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | My Way |
+| **Band** | Frank Sinatra |
+| **Album** | My Way |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | A French song, a typewriter, one night. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Electric Avenue
+
+**Eddy Grant** · *1982 · Ice Records · UK #2, US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song named after a market street.
+
+### The story · Die Geschichte
+
+Electric Avenue in Brixton, south London, was the first market street in the city to be lit by electricity. In 1981 Brixton saw riots, and Eddy Grant wrote a song in response, named after that street. It came out on „Killer on the Rampage“ and reached number 2 in Britain and in America. In October 2016, after a refurbishment, Grant came back and switched on the street's new illuminated sign.
+
+In K'Town the lamp over platform 1 flickers twice, then holds. Henry moves into its circle and stays there.
+
+**Emmy asks:** Which street near you deserves a song?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song named after a market street. |
+| **Brixton · London** | Electric Avenue: the first market street lit by electricity. |
+| **1981** | Riots in Brixton. Eddy Grant writes a reply. |
+| **1983** | Number 2 in Britain, number 2 in America. |
+| **K'Town · 6:45** | The station lamp flickers on. Henry stays in its circle. |
+| **Emmy's question** | Which street near you deserves a song? |
+
+### Auf Deutsch
+
+Die Electric Avenue in Brixton war die erste Marktstraße Londons mit elektrischem Licht. Nach den Unruhen von 1981 schrieb Eddy Grant ein Lied über sie, Platz 2 in Großbritannien und den USA. 2016 schaltete er selbst das neue Straßenschild ein. In K'Town flackert die Lampe an Gleis 1, Henry setzt sich in ihren Lichtkreis.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Electric Avenue |
+| **Band** | Eddy Grant |
+| **Album** | Killer on the Rampage |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | A song named after a market street. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Nele & Novak |
+
+---
+
 ## 🎙️ Waterloo
 
 **ABBA** · *1974 · Polar Music · US #6*
@@ -71,9 +304,8 @@ In K'Town a radio is playing far too loud from an open kitchen window. Henry doe
 | :-- | :-- |
 | **6:45 am** | Two bands, one record, and then never again. |
 | **London · 1987** | Colourbox and A.R. Kane make one record together. |
-| **The samples** | Two DJs scratch in bits of other records. |
 | **At number two** | Another pop team gets an injunction. |
-| **K'Town · 6:45** | Somebody's radio, too loud. Henry does not move. |
+| **A few days later** | A deal: their bit is cut from the overseas copies. |
 | **Emmy's question** | Which record do you know only in bits and pieces? |
 
 ### Auf Deutsch
