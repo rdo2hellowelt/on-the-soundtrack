@@ -13,12 +13,14 @@
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
-| **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) |
+| **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) · [Lucy in the Sky with Diamonds](../stories/lucy-in-the-sky-with-diamonds-the-beatles.md) |
 | **Bee Gees** | [Stayin' Alive](../stories/stayin-alive-bee-gees.md) |
 | **Ben E. King** | [Stand by Me](../stories/stand-by-me-ben-e-king.md) |
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **Bill Withers** | [Ain't No Sunshine](../stories/ain-t-no-sunshine-bill-withers.md) |
+| **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
+| **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
@@ -69,6 +71,7 @@
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
 | **John Denver** | [Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
+| **Journey** | [Don't Stop Believin'](../stories/don-t-stop-believin-journey.md) |
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
@@ -78,6 +81,7 @@
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
+| **Lou Bega** | [Mambo No. 5](../stories/mambo-no-5-lou-bega.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **M/A/R/R/S** | [Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md) |

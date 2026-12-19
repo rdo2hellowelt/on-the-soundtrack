@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Paranoid · Black Sabbath](stories/paranoid-black-sabbath.md) · *1970 · Vertigo · UK #4*
+- [Mambo No. 5 · Lou Bega](stories/mambo-no-5-lou-bega.md) · *1999 · Lautstark · UK #1*
+- [Lucy in the Sky with Diamonds · The Beatles](stories/lucy-in-the-sky-with-diamonds-the-beatles.md) · *1967 · Parlophone*
+- [Hooked on a Feeling · Blue Swede](stories/hooked-on-a-feeling-blue-swede.md) · *1973 · EMI · US #1*
+- [Don't Stop Believin' · Journey](stories/don-t-stop-believin-journey.md) · *1981 · Columbia · US #9*
 - [Sukiyaki · Kyu Sakamoto](stories/sukiyaki-kyu-sakamoto.md) · *1961 · Toshiba · US #1*
 - [Sledgehammer · Peter Gabriel](stories/sledgehammer-peter-gabriel.md) · *1986 · Charisma · US #1*
 - [Seasons in the Sun · Terry Jacks](stories/seasons-in-the-sun-terry-jacks.md) · *1973 · Goldfish Records · US #1*

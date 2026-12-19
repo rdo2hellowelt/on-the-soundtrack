@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Sledgehammer · Peter Gabriel](sledgehammer-peter-gabriel.md) →
+**Read on · Weiterlesen:** ← [Don't Stop Believin' · Journey](don-t-stop-believin-journey.md) · [📖 Contents · Inhalt](../README.md) · [Sledgehammer · Peter Gabriel](sledgehammer-peter-gabriel.md) →

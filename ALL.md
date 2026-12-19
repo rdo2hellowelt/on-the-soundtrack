@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Paranoid
+
+**Black Sabbath** · *1970 · Vertigo · UK #4*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The album is nearly done. It needs one more song.
+
+### The story · Die Geschichte
+
+1970. Black Sabbath have nearly finished their second album when it turns out they need one more short song. Tony Iommi comes up with a fast riff and Geezer Butler writes the words in a hurry. The afterthought reaches number four in the UK, and the album, which was going to be called „War Pigs“, is named „Paranoid“ instead.
+
+In K'Town the Saturday shopping is done, the bag is full, one slot is left at the top. Sir Henry looks at the bakery counter and says nothing. He doesn't have to.
+
+**Emmy asks:** What was your best last-minute idea?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The album is nearly done. It needs one more song. |
+| **Studio · 1970** | Black Sabbath in the studio, one short track missing. |
+| **Quickly** | Tony Iommi finds a riff. Geezer Butler writes the words. |
+| **The filler** | goes to number four in the UK. |
+| **K'Town · 6:45** | One slot left in the shopping bag. Henry knows what goes in. |
+| **Emmy's question** | What was your best last-minute idea? |
+
+### Auf Deutsch
+
+1970 fehlte Black Sabbath ein kurzes Lied fürs zweite Album. Iommi fand ein Riff, Butler schrieb schnell den Text, der Lückenfüller kam in England auf Platz vier, und das Album hieß danach „Paranoid“ statt „War Pigs“. In K'Town ist noch Platz in der Einkaufstasche, Henry schaut zur Bäckertheke.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Paranoid |
+| **Band** | Black Sabbath |
+| **Album** | Paranoid |
+| **Released · Erschienen** | 1970 |
+| **In short · Kurz** | The album is nearly done. It needs one more song. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mambo No. 5
+
+**Lou Bega** · *1999 · Lautstark · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A mambo from 1949. A summer in 1999.
+
+### The story · Die Geschichte
+
+1949. The Cuban bandleader Dámaso Pérez Prado composes and records an instrumental mambo, released the following year. Half a century later Lou Bega, a young singer from Munich, samples Prado's record, writes his own words over it, and in 1999 the song goes to number one in Germany and in Britain.
+
+In K'Town somebody clears out a cellar and finds a box of grandfather's records. Sir Henry sniffs the oldest sleeve and stays there.
+
+**Emmy asks:** Which old record deserves a second life?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A mambo from 1949. A summer in 1999. |
+| **1949** | Cuban bandleader Pérez Prado writes an instrumental. |
+| **Munich · 1999** | Lou Bega samples the original and writes his own words. |
+| **The charts** | Number one in Germany. Number one in Britain. |
+| **K'Town · 6:45** | Grandpa's records in the cellar. Henry sniffs the oldest box. |
+| **Emmy's question** | Which old record deserves a second life? |
+
+### Auf Deutsch
+
+Pérez Prado nahm „Mambo No. 5“ 1949 als Instrumental auf. Fünfzig Jahre später sampelte Lou Bega aus München das Original, schrieb eigene Worte dazu und kam 1999 in Deutschland und England auf Platz eins. In K'Town taucht im Keller eine Kiste mit Opas Platten auf, Henry schnuppert.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mambo No. 5 |
+| **Band** | Lou Bega |
+| **Album** | A Little Bit of Mambo |
+| **Released · Erschienen** | 1999 |
+| **In short · Kurz** | A mambo from 1949. A summer in 1999. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Lucy in the Sky with Diamonds
+
+**The Beatles** · *1967 · Parlophone*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A nursery school drawing. A classmate called Lucy.
+
+### The story · Die Geschichte
+
+London, 1967. Julian Lennon, still at nursery school, brings home a picture of his classmate Lucy. He has given it a title, and his father John keeps it for a song on Sgt. Pepper. Seven years later, scientists who have just found a 3.2-million-year-old skeleton play the Beatles on a tape recorder at their camp, and the skeleton is named Lucy. A NASA spacecraft later took the name from the fossil.
+
+In K'Town a child's drawing hangs on a fridge in the suburb, stuck on with a magnet from the Baltic. Sir Henry sits underneath and looks up at the stars.
+
+**Emmy asks:** What is on your fridge door?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A nursery school drawing. A classmate called Lucy. |
+| **London · 1967** | Little Julian Lennon brings his picture home. |
+| **The title** | He has already named it. His father keeps the name. |
+| **1974** | Scientists find a skeleton, 3.2 million years old. |
+| **K'Town · 6:45** | A child's drawing on the fridge. Henry stares at the stars. |
+| **Emmy's question** | What is on your fridge door? |
+
+### Auf Deutsch
+
+Der kleine Julian Lennon malte im Kindergarten seine Mitschülerin Lucy, sein Vater übernahm den Titel. 1974 lief das Lied im Lager der Forscher, und ein 3,2 Millionen Jahre altes Skelett heißt seitdem Lucy. In K'Town hängt ein Kinderbild am Kühlschrank, Henry schaut zu den Sternen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Lucy in the Sky with Diamonds |
+| **Band** | The Beatles |
+| **Album** | Sgt. Pepper's Lonely Hearts Club Band |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | A nursery school drawing. A classmate called Lucy. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hooked on a Feeling
+
+**Blue Swede** · *1973 · EMI · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Three versions. One famous chant.
+
+### The story · Die Geschichte
+
+The song is by Mark James, and B.J. Thomas has the first hit with it in 1968, complete with an electric sitar. In 1971 Jonathan King in England records a cover with a chorus of chanting male voices; it is a hit in Britain only. Then Blue Swede, with Björn Skifs singing, take King's idea, and in April 1974 a Swedish band sits at number one on the Billboard Hot 100. Films kept finding it again: Reservoir Dogs in 1992, Guardians of the Galaxy in 2014.
+
+In K'Town three neighbours trim the same hedge on the same Saturday, each in his own way. Sir Henry sits on the pavement and watches all three versions.
+
+**Emmy asks:** Which cover do you like better than the original?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Three versions. One famous chant. |
+| **USA · 1968** | B.J. Thomas has the first hit, with an electric sitar. |
+| **England · 1971** | Jonathan King covers it and adds the chanting voices. |
+| **Sweden · 1973** | Blue Swede borrow the chant. April 1974: US number one. |
+| **K'Town · 6:45** | Three neighbours, one hedge, three ways to cut it. Henry watches. |
+| **Emmy's question** | Which cover do you like better than the original? |
+
+### Auf Deutsch
+
+Erst B.J. Thomas 1968 mit Sitar, dann Jonathan King 1971 mit Sprechchor, und die Schweden von Blue Swede übernahmen den Chor und kamen im April 1974 in den USA auf Platz eins. In K'Town schneiden drei Nachbarn dieselbe Hecke, Henry schaut zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hooked on a Feeling |
+| **Band** | Blue Swede |
+| **Album** | Hooked on a Feeling |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | Three versions. One famous chant. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Don't Stop Believin'
+
+**Journey** · *1981 · Columbia · US #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The very last scene. Then black.
+
+### The story · Die Geschichte
+
+Journey release it in 1981 on the album Escape, and it gets to number nine in America. Twenty-six years later, in June 2007, it plays in the final scene of The Sopranos, and in the middle of it the screen simply cuts to black. Downloads jump straight away, and in November 2008 it becomes the first catalogue track ever to pass two million digital sales.
+
+In K'Town the power goes out halfway through breakfast, radio and all. Sir Henry sits by the kitchen door and waits for the rest of the song.
+
+**Emmy asks:** Which ending did you never get over?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The very last scene. Then black. |
+| **USA · 1981** | Journey release it. It peaks at number nine. |
+| **June 2007** | The last scene of The Sopranos. |
+| **Cut to black** | The screen goes dark. The song keeps selling. |
+| **K'Town · 6:45** | The power cuts out at breakfast. Henry waits for the rest. |
+| **Emmy's question** | Which ending did you never get over? |
+
+### Auf Deutsch
+
+1981 kam das Lied in den USA auf Platz neun. Im Juni 2007 lief es in der allerletzten Szene der Sopranos, dann wurde der Bildschirm schwarz, und 2008 war es der erste alte Titel mit über zwei Millionen Downloads. In K'Town fällt beim Frühstück der Strom aus, Henry wartet auf den Rest.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Don't Stop Believin' |
+| **Band** | Journey |
+| **Album** | Escape |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | The very last scene. Then black. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Sukiyaki
 
 **Kyu Sakamoto** · *1961 · Toshiba · US #1*

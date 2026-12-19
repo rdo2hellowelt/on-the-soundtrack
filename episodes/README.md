@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Saturday 19 December 2026 | **[Paranoid](../stories/paranoid-black-sabbath.md)** | Black Sabbath | The album is nearly done. It needs one more song. |
+| Saturday 19 December 2026 | **[Mambo No. 5](../stories/mambo-no-5-lou-bega.md)** | Lou Bega | A mambo from 1949. A summer in 1999. |
+| Saturday 19 December 2026 | **[Lucy in the Sky with Diamonds](../stories/lucy-in-the-sky-with-diamonds-the-beatles.md)** | The Beatles | A nursery school drawing. A classmate called Lucy. |
+| Saturday 19 December 2026 | **[Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md)** | Blue Swede | Three versions. One famous chant. |
+| Saturday 19 December 2026 | **[Don't Stop Believin'](../stories/don-t-stop-believin-journey.md)** | Journey | The very last scene. Then black. |
 | Friday 18 December 2026 | **[Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md)** | Kyu Sakamoto | A number one named after dinner. |
 | Friday 18 December 2026 | **[Sledgehammer](../stories/sledgehammer-peter-gabriel.md)** | Peter Gabriel | Sixteen hours under a sheet of glass. |
 | Friday 18 December 2026 | **[Seasons in the Sun](../stories/seasons-in-the-sun-terry-jacks.md)** | Terry Jacks | Meant for the Beach Boys. Kept by the producer. |

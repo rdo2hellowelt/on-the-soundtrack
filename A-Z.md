@@ -46,6 +46,7 @@
 ## D
 
 - **[Dominique](stories/dominique-the-singing-nun.md)** · The Singing Nun · *Emmy's 6:45*
+- **[Don't Stop Believin'](stories/don-t-stop-believin-journey.md)** · Journey · *Emmy's 6:45*
 - **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Down Under](stories/down-under-men-at-work.md)** · Men at Work · *Emmy's 6:45*
@@ -82,6 +83,7 @@
 - **[Heroes](stories/heroes-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
+- **[Hooked on a Feeling](stories/hooked-on-a-feeling-blue-swede.md)** · Blue Swede · *Emmy's 6:45*
 - **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
 - **[The House of the Rising Sun](stories/the-house-of-the-rising-sun-the-animals.md)** · The Animals · *Emmy's 6:45*
 - **[Hurt](stories/hurt-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
@@ -118,6 +120,7 @@
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
 - **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
 - **[Louie Louie](stories/louie-louie-the-kingsmen.md)** · The Kingsmen · *Emmy's 6:45*
+- **[Lucy in the Sky with Diamonds](stories/lucy-in-the-sky-with-diamonds-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 
 ## M
 
@@ -125,6 +128,7 @@
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Maggie May](stories/maggie-may-rod-stewart.md)** · Rod Stewart · *Emmy's 6:45*
 - **[Mah Nà Mah Nà](stories/mah-na-mah-na-piero-umiliani.md)** · Piero Umiliani · *Emmy's 6:45*
+- **[Mambo No. 5](stories/mambo-no-5-lou-bega.md)** · Lou Bega · *Emmy's 6:45*
 - **[Midnight Train to Georgia](episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md)** · Gladys Knight & the Pips · *Emmy's 6:45*
 - **[Misirlou](stories/misirlou-dick-dale.md)** · Dick Dale · *Emmy's 6:45*
 - **[Moment](stories/moment-nicolas-binder.md)** · Nicolas Binder · *Emmy's 6:45*
@@ -148,6 +152,7 @@
 
 ## P
 
+- **[Paranoid](stories/paranoid-black-sabbath.md)** · Black Sabbath · *Emmy's 6:45*
 - **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*

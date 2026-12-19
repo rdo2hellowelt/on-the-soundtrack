@@ -185,3 +185,13 @@ Door 17. Villingen. Old city walls, two streets crossing like a plus sign, and i
 Door 18. Donaueschingen, where the Danube begins — nearly 3,000 kilometres to the Black Sea. Eight passengers in identical dark coats board without speaking, looking suspiciously like they belong in the velvet version of this train. 🎶
 
 > Türchen 18. Donaueschingen, die Donauquelle – fast 3.000 Kilometer bis zum Schwarzen Meer. Acht Fahrgäste in identischen dunklen Mänteln steigen wortlos zu und sehen verdächtig danach aus, als würden sie gleich das Samt-Abteil erwarten.
+
+---
+
+## Door 19 · Engen
+
+*Saturday 19 December 2026 · 06:45* · Song: **Engen (RE2)**
+
+Door 19. Engen. Look out at the Hegau: extinct volcanoes sitting in the mist as if someone placed them on a table. Sleeping, not dead — much like half the carriage at 6:45 in the morning. 🌋
+
+> Türchen 19. Engen. Blick in den Hegau: erloschene Vulkane im Morgenlicht, als hätte sie jemand einzeln auf den Tisch gestellt. Schlafend, nicht tot – genau wie die halbe Belegschaft um 6:45 Uhr morgens.
