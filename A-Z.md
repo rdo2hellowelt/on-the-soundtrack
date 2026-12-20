@@ -37,6 +37,7 @@
 - **[Cars](stories/cars-gary-numan.md)** · Gary Numan · *Emmy's 6:45*
 - **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
+- **[The Christmas Song](stories/the-christmas-song-nat-king-cole.md)** · Nat King Cole · *Emmy's 6:45*
 - **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
 - **[Come On Eileen](stories/come-on-eileen-dexys-midnight-runners.md)** · Dexys Midnight Runners · *Emmy's 6:45*
 - **[Crazy](stories/crazy-patsy-cline.md)** · Patsy Cline · *Emmy's 6:45*
@@ -92,6 +93,7 @@
 
 - **[(I Can't Get No) Satisfaction](stories/i-can-t-get-no-satisfaction-the-rolling-stones.md)** · The Rolling Stones · *Emmy's 6:45*
 - **[I Feel Love](stories/i-feel-love-donna-summer.md)** · Donna Summer · *Emmy's 6:45*
+- **[I Love Rock 'n' Roll](stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md)** · Joan Jett & the Blackhearts · *Emmy's 6:45*
 - **[I Shot the Sheriff](stories/i-shot-the-sheriff-eric-clapton.md)** · Eric Clapton · *Emmy's 6:45*
 - **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 - **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
@@ -153,6 +155,7 @@
 ## P
 
 - **[Paranoid](stories/paranoid-black-sabbath.md)** · Black Sabbath · *Emmy's 6:45*
+- **[Peace on Earth / Little Drummer Boy](stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md)** · David Bowie & Bing Crosby · *Emmy's 6:45*
 - **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
@@ -165,6 +168,7 @@
 - **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
+- **[Rock Lobster](stories/rock-lobster-the-b-52-s.md)** · The B-52's · *Emmy's 6:45*
 - **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
 - **[Rock the Casbah](stories/rock-the-casbah-the-clash.md)** · The Clash · *Emmy's 6:45*
 - **[Rockin' Around the Christmas Tree](stories/rockin-around-the-christmas-tree-brenda-lee.md)** · Brenda Lee · *Emmy's 6:45*
@@ -186,6 +190,7 @@
 - **[Stayin' Alive](stories/stayin-alive-bee-gees.md)** · Bee Gees · *Emmy's 6:45*
 - **[Stuck in the Middle with You](stories/stuck-in-the-middle-with-you-stealers-wheel.md)** · Stealers Wheel · *Emmy's 6:45*
 - **[Sugar Man](stories/sugar-man-rodriguez.md)** · Rodriguez · *Emmy's 6:45*
+- **[Sugar, Sugar](stories/sugar-sugar-the-archies.md)** · The Archies · *Emmy's 6:45*
 - **[Sukiyaki](stories/sukiyaki-kyu-sakamoto.md)** · Kyu Sakamoto · *Emmy's 6:45*
 - **[Sultans of Swing](stories/sultans-of-swing-dire-straits.md)** · Dire Straits · *Emmy's 6:45*
 - **[Superstition](stories/superstition-stevie-wonder.md)** · Stevie Wonder · *Emmy's 6:45*

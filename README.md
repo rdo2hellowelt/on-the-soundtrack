@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [The Christmas Song · Nat King Cole](stories/the-christmas-song-nat-king-cole.md) · *1946 · Capitol*
+- [Sugar, Sugar · The Archies](stories/sugar-sugar-the-archies.md) · *1969 · Calendar · US #1*
+- [Rock Lobster · The B-52's](stories/rock-lobster-the-b-52-s.md) · *1978 · DB Records · CA #1*
+- [Peace on Earth / Little Drummer Boy · David Bowie & Bing Crosby](stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md) · *1982 · RCA · UK #3*
+- [I Love Rock 'n' Roll · Joan Jett & the Blackhearts](stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md) · *1982 · Boardwalk · US #1*
 - [Paranoid · Black Sabbath](stories/paranoid-black-sabbath.md) · *1970 · Vertigo · UK #4*
 - [Mambo No. 5 · Lou Bega](stories/mambo-no-5-lou-bega.md) · *1999 · Lautstark · UK #1*
 - [Lucy in the Sky with Diamonds · The Beatles](stories/lucy-in-the-sky-with-diamonds-the-beatles.md) · *1967 · Parlophone*

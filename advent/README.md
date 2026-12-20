@@ -195,3 +195,13 @@ Door 18. Donaueschingen, where the Danube begins — nearly 3,000 kilometres to 
 Door 19. Engen. Look out at the Hegau: extinct volcanoes sitting in the mist as if someone placed them on a table. Sleeping, not dead — much like half the carriage at 6:45 in the morning. 🌋
 
 > Türchen 19. Engen. Blick in den Hegau: erloschene Vulkane im Morgenlicht, als hätte sie jemand einzeln auf den Tisch gestellt. Schlafend, nicht tot – genau wie die halbe Belegschaft um 6:45 Uhr morgens.
+
+---
+
+## Door 20 · Singen
+
+*Sunday 20 December 2026 · 06:45* · Song: **Singen (RE2)**
+
+Door 20, fourth Advent. Singen, under the volcanic rock of Hohentwiel. When the wind blows right, the whole station smells of soup cubes. And singen literally means "to sing" — you can hear The 7 Harmonies warming up in carriage two. Not yet. Wait for the lake. 🍲
+
+> Türchen 20, vierter Advent. Singen, unter dem Vulkanfelsen des Hohentwiel. Wenn der Wind günstig steht, riecht der ganze Bahnhof nach Suppenwürfel. Und singen heißt eben singen – in Wagen 2 proben schon The 7 Harmonies. Noch nicht. Wartet auf den See.

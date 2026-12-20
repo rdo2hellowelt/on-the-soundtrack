@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ The Christmas Song
+
+**Nat King Cole** · *1946 · Capitol*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Christmas song written in a heatwave.
+
+### The story · Die Geschichte
+
+Toluca Lake, California, July 1945. The songwriter Bob Wells has tried everything to cool down, so he starts writing about winter. Mel Tormé drops by, finds four lines on a notepad by the piano, and about forty minutes later the two of them have finished „The Christmas Song“. In 1946 Nat King Cole records it, then insists on a second take with a small string section, over the objections of his label. The version most people hear today is his stereo remake from 1961.
+
+In K'Town it is minus four at the bus stop. Somebody talks about the outdoor pool in August. Henry's breath makes little clouds.
+
+**Emmy asks:** What do you think of to keep warm?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Christmas song written in a heatwave. |
+| **California · July 1945** | Bob Wells can't cool down. So he writes about winter. |
+| **Mel Tormé drops by** | He finds four lines on a pad by the piano. |
+| **About forty minutes later** | the song is finished. In July. |
+| **K'Town · 6:45** | Minus four at the bus stop. Henry makes little clouds. |
+| **Emmy's question** | What do you think of to keep warm? |
+
+### Auf Deutsch
+
+Im Juli 1945 schrieb Bob Wells in der kalifornischen Hitze über den Winter, um sich abzukühlen. Mel Tormé kam vorbei, und nach etwa vierzig Minuten war „The Christmas Song“ fertig. Nat King Cole nahm ihn 1946 auf und setzte gegen sein Label Streicher durch. In K'Town hat es minus vier an der Bushaltestelle, Henry macht kleine Wölkchen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Christmas Song |
+| **Band** | Nat King Cole |
+| **Released · Erschienen** | 1946 |
+| **In short · Kurz** | A Christmas song written in a heatwave. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sugar, Sugar
+
+**The Archies** · *1969 · Calendar · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The number one of 1969: a band that didn't exist.
+
+### The story · Die Geschichte
+
+1969. The single that tops Billboard's list for the whole year comes from a band that does not exist. The Archies are cartoon teenagers from the Archie comics and their Saturday-morning TV show. The real voices belong to studio people, with Ron Dante singing lead, and the man in charge of the music is Don Kirshner, who had earlier done the same job for the Monkees. „Sugar, Sugar“, written by Jeff Barry and Andy Kim, spends four weeks at number one in America and eight in Britain.
+
+In K'Town the Saturday cartoons come through the wall from next door. Henry sits very still and watches the drawn dog.
+
+**Emmy asks:** Which band would you have drawn yourself?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The number one of 1969: a band that didn't exist. |
+| **The Archies** | Cartoon teenagers from the Archie comics. |
+| **Behind the drawings** | studio musicians, and Ron Dante singing lead. |
+| **In charge** | Don Kirshner, who had run the music for the Monkees. |
+| **K'Town · 6:45** | Saturday cartoons through the wall. Henry watches the drawn dog. |
+| **Emmy's question** | Which band would you have drawn yourself? |
+
+### Auf Deutsch
+
+Die Nummer eins des Jahres 1969 bei Billboard kam von einer Band, die es nicht gab: The Archies waren Comicfiguren aus einer Zeichentrickserie, gesungen haben Studioleute, vorne Ron Dante. In K'Town laufen nebenan Samstagscartoons, Henry schaut dem gezeichneten Hund zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sugar, Sugar |
+| **Band** | The Archies |
+| **Album** | Everything's Archie |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | The number one of 1969: a band that didn't exist. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rock Lobster
+
+**The B-52's** · *1978 · DB Records · CA #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Beatle in a dance club. A song about a lobster.
+
+### The story · Die Geschichte
+
+Bermuda, 1980. John Lennon has stepped away from making records for years. One night in a dance club, as he later told an interviewer, they were playing disco upstairs, and downstairs he heard „Rock Lobster“ by the B-52's. To him it sounded just like Yoko's music. Soon he and Yoko Ono were writing again, and that autumn „Double Fantasy“ came out. The song itself had started in 1978 as the band's very first single.
+
+In K'Town there was a party in the community hall last night. One dad danced sideways the whole evening. Henry watched him from under the coat rack.
+
+**Emmy asks:** Which song got you back to work?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Beatle in a dance club. A song about a lobster. |
+| **Bermuda · 1980** | John Lennon has stepped away from making records for years. |
+| **A dance club** | Upstairs: disco. Downstairs: „Rock Lobster“. |
+| **What he hears** | He says it sounds just like Yoko's music. |
+| **K'Town · 6:45** | Community hall, last night. A dad dances sideways. Henry stares. |
+| **Emmy's question** | Which song got you back to work? |
+
+### Auf Deutsch
+
+1980 hörte John Lennon nach Jahren ohne neue Platten in einem Tanzclub auf Bermuda „Rock Lobster“ von den B-52's. Er fand, es klinge genau wie Yokos Musik, und bald schrieben die beiden wieder. In K'Town tanzte gestern im Bürgerhaus ein Vater den ganzen Abend seitwärts, Henry sah ihm zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rock Lobster |
+| **Band** | The B-52's |
+| **Album** | The B-52's |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | A Beatle in a dance club. A song about a lobster. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Peace on Earth / Little Drummer Boy
+
+**David Bowie & Bing Crosby** · *1982 · RCA · UK #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Bing Crosby. David Bowie. One Christmas song.
+
+### The story · Die Geschichte
+
+Elstree Studios near London, 11 September 1977. David Bowie is a guest on Bing Crosby's Christmas TV special; he later said he did it because his mother liked Bing. Then it turns out he doesn't want to sing „Little Drummer Boy“. Three people working on the show find a piano in the studio basement and, within about an hour, write a new counter-melody called „Peace on Earth“. Bing sings the old song, Bowie sings the new one over it, and it's done in three takes. Crosby died a month later. The special went out that Christmas, and in 1982 the duet reached number three in Britain as a single.
+
+In K'Town one window plays carols, the window next door plays punk. Henry sits on the pavement right in the middle and listens to both.
+
+**Emmy asks:** What did you ever do because your mother asked?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Bing Crosby. David Bowie. One Christmas song. |
+| **Elstree · September 1977** | Bowie says yes to Bing's show. His mother likes Bing. |
+| **One problem** | Bowie doesn't want to sing „Little Drummer Boy“. |
+| **Within an hour** | three people from the show write a new part in the basement. |
+| **K'Town · 6:45** | Carols left, punk right. Henry sits in the middle. |
+| **Emmy's question** | What did you ever do because your mother asked? |
+
+### Auf Deutsch
+
+Im September 1977 sollte David Bowie in Bing Crosbys Weihnachtsshow „Little Drummer Boy“ singen und wollte nicht. Drei Leute der Show schrieben im Keller am Klavier in rund einer Stunde „Peace on Earth“ dazu. Bing sang das alte Lied, Bowie das neue darüber. In K'Town spielt ein Fenster Weihnachtslieder, das nächste Punk, Henry sitzt genau dazwischen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Peace on Earth / Little Drummer Boy |
+| **Band** | David Bowie & Bing Crosby |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | Bing Crosby. David Bowie. One Christmas song. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I Love Rock 'n' Roll
+
+**Joan Jett & the Blackhearts** · *1982 · Boardwalk · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A B-side from London. A number one in America.
+
+### The story · Die Geschichte
+
+London, 1975. Alan Merrill, singer of the band Arrows, writes a quick answer to the Rolling Stones' „It's Only Rock 'n Roll“. Their label first puts it on the B-side of another single, and it goes nowhere. In 1976 Joan Jett, touring England with the Runaways, sees Arrows play it on their weekly TV show. She tries it first in 1979 with two members of the Sex Pistols, then again with her own band, the Blackhearts. In 1982 that version spends seven weeks at number one in America.
+
+In K'Town the flea market is on behind the station: 50 cents a single. Everybody turns them over. Henry sniffs the B-side first.
+
+**Emmy asks:** Which B-side should have been the hit?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A B-side from London. A number one in America. |
+| **London · 1975** | The band Arrows write it as an answer to the Stones. |
+| **First, a B-side** | It starts on the back of another single. Nothing happens. |
+| **England · 1976** | Joan Jett, touring with the Runaways, sees Arrows play it on TV. |
+| **K'Town · 6:45** | Flea market, 50 cents a single. Henry sniffs the B-side first. |
+| **Emmy's question** | Which B-side should have been the hit? |
+
+### Auf Deutsch
+
+Die Londoner Band Arrows brachte „I Love Rock 'n' Roll“ 1975 zuerst als B-Seite heraus, ohne Erfolg. Joan Jett sah sie 1976 auf England-Tour mit den Runaways im Fernsehen. 1982 stand ihre Fassung mit den Blackhearts sieben Wochen auf Platz eins in Amerika. In K'Town auf dem Flohmarkt schnuppert Henry zuerst an der B-Seite.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I Love Rock 'n' Roll |
+| **Band** | Joan Jett & the Blackhearts |
+| **Album** | I Love Rock 'n' Roll |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | A B-side from London. A number one in America. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Paranoid
 
 **Black Sabbath** · *1970 · Vertigo · UK #4*

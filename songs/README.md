@@ -10,8 +10,10 @@
 | **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
 | **ABBA** | [Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) · [Waterloo](../stories/waterloo-abba.md) |
 | **The Animals** | [The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md) |
+| **The Archies** | [Sugar, Sugar](../stories/sugar-sugar-the-archies.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
+| **The B-52's** | [Rock Lobster](../stories/rock-lobster-the-b-52-s.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
 | **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) · [Lucy in the Sky with Diamonds](../stories/lucy-in-the-sky-with-diamonds-the-beatles.md) |
 | **Bee Gees** | [Stayin' Alive](../stories/stayin-alive-bee-gees.md) |
@@ -37,6 +39,7 @@
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
 | **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
+| **David Bowie & Bing Crosby** | [Peace on Earth / Little Drummer Boy](../stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Depeche Mode** | [Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
@@ -69,6 +72,7 @@
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Jefferson Airplane** | [White Rabbit](../stories/white-rabbit-jefferson-airplane.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
+| **Joan Jett & the Blackhearts** | [I Love Rock 'n' Roll](../stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md) |
 | **John Denver** | [Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
 | **Journey** | [Don't Stop Believin'](../stories/don-t-stop-believin-journey.md) |
@@ -89,6 +93,7 @@
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
+| **Nat King Cole** | [The Christmas Song](../stories/the-christmas-song-nat-king-cole.md) |
 | **Neil Diamond** | [Sweet Caroline](../stories/sweet-caroline-neil-diamond.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |

@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 20 December 2026 | **[The Christmas Song](../stories/the-christmas-song-nat-king-cole.md)** | Nat King Cole | A Christmas song written in a heatwave. |
+| Sunday 20 December 2026 | **[Sugar, Sugar](../stories/sugar-sugar-the-archies.md)** | The Archies | The number one of 1969: a band that didn't exist. |
+| Sunday 20 December 2026 | **[Rock Lobster](../stories/rock-lobster-the-b-52-s.md)** | The B-52's | A Beatle in a dance club. A song about a lobster. |
+| Sunday 20 December 2026 | **[Peace on Earth / Little Drummer Boy](../stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md)** | David Bowie & Bing Crosby | Bing Crosby. David Bowie. One Christmas song. |
+| Sunday 20 December 2026 | **[I Love Rock 'n' Roll](../stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md)** | Joan Jett & the Blackhearts | A B-side from London. A number one in America. |
 | Saturday 19 December 2026 | **[Paranoid](../stories/paranoid-black-sabbath.md)** | Black Sabbath | The album is nearly done. It needs one more song. |
 | Saturday 19 December 2026 | **[Mambo No. 5](../stories/mambo-no-5-lou-bega.md)** | Lou Bega | A mambo from 1949. A summer in 1999. |
 | Saturday 19 December 2026 | **[Lucy in the Sky with Diamonds](../stories/lucy-in-the-sky-with-diamonds-the-beatles.md)** | The Beatles | A nursery school drawing. A classmate called Lucy. |
