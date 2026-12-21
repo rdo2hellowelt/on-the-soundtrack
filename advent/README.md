@@ -205,3 +205,13 @@ Door 19. Engen. Look out at the Hegau: extinct volcanoes sitting in the mist as 
 Door 20, fourth Advent. Singen, under the volcanic rock of Hohentwiel. When the wind blows right, the whole station smells of soup cubes. And singen literally means "to sing" — you can hear The 7 Harmonies warming up in carriage two. Not yet. Wait for the lake. 🍲
 
 > Türchen 20, vierter Advent. Singen, unter dem Vulkanfelsen des Hohentwiel. Wenn der Wind günstig steht, riecht der ganze Bahnhof nach Suppenwürfel. Und singen heißt eben singen – in Wagen 2 proben schon The 7 Harmonies. Noch nicht. Wartet auf den See.
+
+---
+
+## Door 21 · Allensbach
+
+*Monday 21 December 2026 · 06:45* · Song: **Allensbach (RE2)**
+
+Door 21. Allensbach. Look right: there's the lake. In the mist, Reichenau Island with churches over a thousand years old. Allensbach is also home to Germany's biggest pollsters. If they surveyed this train, 100% would vote for fewer delays and more velvet. 🌅
+
+> Türchen 21. Allensbach. Blick nach rechts: Da ist er, der Bodensee. Im Dunst die Insel Reichenau mit über tausend Jahre alten Kirchen. In Allensbach sitzen auch Deutschlands Meinungsforscher. Würden sie diesen Zug befragen, wären 100 % für weniger Verspätung und mehr Samt.
