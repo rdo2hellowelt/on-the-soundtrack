@@ -2,6 +2,237 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ White Christmas
+
+**Bing Crosby** · *1942 · Decca*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A Christmas song, recorded in May.
+
+### The story · Die Geschichte
+
+May 1942, high summer. Bing Crosby records Irving Berlin's „White Christmas“ for the film „Holiday Inn“, and the session takes 18 minutes. Decca presses the single again and again, until the original master is simply worn out. So in 1947 Crosby records it a second time, as close to the first as he can. The version you hear on the radio this week is usually that second one.
+
+In K'Town the old record at the station kiosk has started to skip. Henry sits beside it and waits for snow.
+
+**Emmy asks:** Which record did you play until it wore out?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A Christmas song, recorded in May. |
+| **May 1942** | Bing Crosby records it in 18 minutes. |
+| **Decca** | presses copy after copy after copy. |
+| **1947** | The master is worn out. He records it again. |
+| **K'Town · 6:45** | The kiosk record skips. Henry waits for snow. |
+| **Emmy's question** | Which record did you play until it wore out? |
+
+### Auf Deutsch
+
+Bing Crosby nahm „White Christmas“ im Mai 1942 in 18 Minuten auf. Decca presste so viele Platten, dass die Vorlage verschliss, also sang er es 1947 noch einmal fast gleich ein. Im Radio läuft meist diese zweite Fassung. In K'Town springt die Platte am Bahnhofskiosk, Henry wartet auf Schnee.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | White Christmas |
+| **Band** | Bing Crosby |
+| **Released · Erschienen** | 1942 |
+| **In short · Kurz** | A Christmas song, recorded in May. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Tutti Frutti
+
+**Little Richard** · *1955 · Specialty · US R&B #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One song. Far too rude for radio.
+
+### The story · Die Geschichte
+
+New Orleans, September 1955. Little Richard is recording for Specialty Records at Cosimo Matassa's J&M Studio, with Bumps Blackwell producing. In a break he starts pounding the piano and sings „Tutti Frutti“, in a version far too rude for any radio. Blackwell brings in local songwriter Dorothy LaBostrie to clean up the words, and the new version is recorded in three takes. It goes to number 2 on the R&B chart.
+
+In K'Town the bakery radio is on far too loud this morning. The baker hums along, Henry gets the crumbs.
+
+**Emmy asks:** What did you rewrite in a hurry, and like better afterwards?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One song. Far too rude for radio. |
+| **New Orleans · 1955** | Little Richard in the studio. |
+| **In the break** | he plays a song nobody could release. |
+| **Dorothy LaBostrie** | rewrites the words. Clean enough now. |
+| **K'Town · 6:45** | Bakery radio too loud. Henry gets the crumbs. |
+| **Emmy's question** | What did you rewrite in a hurry? |
+
+### Auf Deutsch
+
+Little Richard sang „Tutti Frutti“ 1955 in einer Studiopause in einer Fassung, die kein Radio gespielt hätte. Die Songschreiberin Dorothy LaBostrie schrieb den Text sauber, drei Takes später war das Lied fertig. In K'Town läuft das Bäckerradio zu laut, Henry bekommt die Krümel.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tutti Frutti |
+| **Band** | Little Richard |
+| **Released · Erschienen** | 1955 |
+| **In short · Kurz** | One song. Far too rude for radio. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Raindrops Keep Fallin' on My Head
+
+**B.J. Thomas** · *1969 · Scepter · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A film song, sung with a sore throat.
+
+### The story · Die Geschichte
+
+1969. Burt Bacharach and Hal David write a song for „Butch Cassidy and the Sundance Kid“, and their first choice, Ray Stevens, turns it down. B.J. Thomas takes it on while still getting over laryngitis, and that husky voice stays in the film, under Paul Newman's bicycle scene. For the single he goes back to the studio weeks later, healthy, and records it again. It wins the Oscar and becomes the first American number one of the 1970s.
+
+In K'Town it is raining on the bike rack at the station. Henry stays dry under the bench.
+
+**Emmy asks:** What sounded better rough than polished?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A film song, sung with a sore throat. |
+| **1969** | Written for „Butch Cassidy“. |
+| **First choice** | Ray Stevens. He says no. |
+| **B.J. Thomas** | has laryngitis. The rasp stays in the film. |
+| **K'Town · 6:45** | Rain on the bike rack. Henry stays under the bench. |
+| **Emmy's question** | What sounded better rough than polished? |
+
+### Auf Deutsch
+
+Ray Stevens lehnte das Lied für „Butch Cassidy and the Sundance Kid“ ab. B.J. Thomas sang es mit abklingender Kehlkopfentzündung, die raue Stimme blieb im Film. Für die Single sang er es gesund noch einmal, im Januar 1970 war es die erste Nummer 1 des Jahrzehnts in den USA. In K'Town regnet es auf die Fahrräder am Bahnhof, Henry bleibt unter der Bank.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Raindrops Keep Fallin' on My Head |
+| **Band** | B.J. Thomas |
+| **Released · Erschienen** | 1969 |
+| **In short · Kurz** | A film song, sung with a sore throat. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Old Town Road
+
+**Lil Nas X** · *2018 · self-released · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A beat for 30 dollars.
+
+### The story · Die Geschichte
+
+Late 2018. Lil Nas X buys a beat online for 30 dollars from YoungKio, a producer in the Netherlands. The beat is built on a loop from „34 Ghosts IV“ by Nine Inch Nails. He releases „Old Town Road“ himself in December, signs with Columbia in March 2019, and that summer the 30-dollar beat sits at number one in America for longer than any song before it.
+
+At the K'Town flea market a box of old records goes for 30 euros this morning. Henry sits next to it as if he has already bought it.
+
+**Emmy asks:** What's the best thing you ever got for 30?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A beat for 30 dollars. |
+| **Online · 2018** | Lil Nas X buys it from a Dutch producer. |
+| **The loop** | comes from a Nine Inch Nails track. |
+| **December 2018** | He puts the song out himself. |
+| **K'Town · 6:45** | Flea market, 30 euros. Henry guards the box. |
+| **Emmy's question** | Best thing you ever got for 30? |
+
+### Auf Deutsch
+
+Lil Nas X kaufte den Beat für „Old Town Road“ 2018 für 30 Dollar online bei einem Produzenten aus den Niederlanden, gebaut auf einer Schleife von Nine Inch Nails. 2019 stand das Lied länger auf Platz 1 in den USA als jedes Lied davor. Auf dem K'Towner Flohmarkt kostet eine Kiste Platten 30 Euro, Henry bewacht sie.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Old Town Road |
+| **Band** | Lil Nas X |
+| **Released · Erschienen** | 2018 |
+| **In short · Kurz** | A beat for 30 dollars. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Da Da Da
+
+**Trio** · *1982 · Mercury · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A world hit with calculator buttons.
+
+### The story · Die Geschichte
+
+Großenkneten, Lower Saxony. Stephan Remmler, Kralle Krawinkel and Peter Behrens call themselves Trio. The chirping rhythm and the little piano sound on „Da Da Da“ come from a Casio VL-1, a small keyboard with calculator buttons that really is a calculator as well. In 1982 the deadpan song from the village goes to number 2 in Britain and sells around 13 million copies worldwide.
+
+In K'Town the till at the kiosk beeps with every coin this morning. Henry looks up each time.
+
+**Emmy asks:** What's the smallest thing you ever made a big noise with?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A world hit with calculator buttons. |
+| **Großenkneten** | Three men. They call themselves Trio. |
+| **The beat** | comes from a little Casio that is also a calculator. |
+| **1982** | Deadpan, almost nothing. Number 2 in Britain. |
+| **K'Town · 6:45** | The kiosk till beeps. Henry looks up each time. |
+| **Emmy's question** | What's the smallest thing you made a big noise with? |
+
+### Auf Deutsch
+
+Trio kamen aus Großenkneten in Niedersachsen. Rhythmus und Klavierton von „Da Da Da“ stammen aus einem Casio VL-1, einem kleinen Keyboard, das zugleich Taschenrechner ist. 1982 landete das Lied in Großbritannien auf Platz 2. In K'Town piept die Kioskkasse, Henry schaut jedes Mal hoch.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Da Da Da |
+| **Band** | Trio |
+| **Album** | Trio |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | A world hit with calculator buttons. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ The Christmas Song
 
 **Nat King Cole** · *1946 · Capitol*

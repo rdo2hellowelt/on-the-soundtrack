@@ -215,3 +215,13 @@ Door 20, fourth Advent. Singen, under the volcanic rock of Hohentwiel. When the 
 Door 21. Allensbach. Look right: there's the lake. In the mist, Reichenau Island with churches over a thousand years old. Allensbach is also home to Germany's biggest pollsters. If they surveyed this train, 100% would vote for fewer delays and more velvet. 🌅
 
 > Türchen 21. Allensbach. Blick nach rechts: Da ist er, der Bodensee. Im Dunst die Insel Reichenau mit über tausend Jahre alten Kirchen. In Allensbach sitzen auch Deutschlands Meinungsforscher. Würden sie diesen Zug befragen, wären 100 % für weniger Verspätung und mehr Samt.
+
+---
+
+## Door 22 · Der ZOLL & Bodensee
+
+*Tuesday 22 December 2026 · 06:45* · Song: **Der ZOLL & Bodensee (RE2)**
+
+Door 22. Lake Constance: three countries, and out on the water nobody ever quite agreed where the border goes. At the Kreuzlingen border check, a customs officer inspects Henry's red collar with deep seriousness, then quietly asks for a selfie. 📸
+
+> Türchen 22. Zoll & Bodensee: drei Länder am Ufer, und auf dem See hat man sich bis heute nicht ganz geeinigt, wo die Grenze verläuft. An der Grenze zu Kreuzlingen prüft ein Zöllner hochseriös Henrys rotes Halsband – und fragt danach leise nach einem Foto.

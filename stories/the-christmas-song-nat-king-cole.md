@@ -58,4 +58,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Sugar, Sugar · The Archies](sugar-sugar-the-archies.md) →
+**Read on · Weiterlesen:** ← [Da Da Da · Trio](da-da-da-trio.md) · [📖 Contents · Inhalt](../README.md) · [Sugar, Sugar · The Archies](sugar-sugar-the-archies.md) →

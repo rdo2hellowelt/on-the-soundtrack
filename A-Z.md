@@ -46,6 +46,7 @@
 
 ## D
 
+- **[Da Da Da](stories/da-da-da-trio.md)** · Trio · *Emmy's 6:45*
 - **[Dominique](stories/dominique-the-singing-nun.md)** · The Singing Nun · *Emmy's 6:45*
 - **[Don't Stop Believin'](stories/don-t-stop-believin-journey.md)** · Journey · *Emmy's 6:45*
 - **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
@@ -149,6 +150,7 @@
 ## O
 
 - **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
+- **[Old Town Road](stories/old-town-road-lil-nas-x.md)** · Lil Nas X · *Emmy's 6:45*
 - **[On the Road Again](stories/on-the-road-again-willie-nelson.md)** · Willie Nelson · *Emmy's 6:45*
 - **[Once in a Lifetime](stories/once-in-a-lifetime-talking-heads.md)** · Talking Heads · *Emmy's 6:45*
 
@@ -163,6 +165,7 @@
 
 ## R
 
+- **[Raindrops Keep Fallin' on My Head](stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md)** · B.J. Thomas · *Emmy's 6:45*
 - **[Rapper's Delight](stories/rapper-s-delight-the-sugarhill-gang.md)** · The Sugarhill Gang · *Emmy's 6:45*
 - **[Red Red Wine](stories/red-red-wine-ub40.md)** · UB40 · *Emmy's 6:45*
 - **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
@@ -211,6 +214,7 @@
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 - **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
+- **[Tutti Frutti](stories/tutti-frutti-little-richard.md)** · Little Richard · *Emmy's 6:45*
 
 ## U
 
@@ -231,6 +235,7 @@
 - **[Waterloo](stories/waterloo-abba.md)** · ABBA · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
+- **[White Christmas](stories/white-christmas-bing-crosby.md)** · Bing Crosby · *Emmy's 6:45*
 - **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*

@@ -14,6 +14,7 @@
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
 | **The B-52's** | [Rock Lobster](../stories/rock-lobster-the-b-52-s.md) |
+| **B.J. Thomas** | [Raindrops Keep Fallin' on My Head](../stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md) |
 | **The Beach Boys** | [Barbara Ann](../stories/barbara-ann-the-beach-boys.md) · [Good Vibrations](../stories/good-vibrations-the-beach-boys.md) |
 | **The Beatles** | [Yesterday](../stories/yesterday-the-beatles.md) · [Hey Jude](../stories/hey-jude-the-beatles.md) · [Lucy in the Sky with Diamonds](../stories/lucy-in-the-sky-with-diamonds-the-beatles.md) |
 | **Bee Gees** | [Stayin' Alive](../stories/stayin-alive-bee-gees.md) |
@@ -21,6 +22,7 @@
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **Bill Withers** | [Ain't No Sunshine](../stories/ain-t-no-sunshine-bill-withers.md) |
+| **Bing Crosby** | [White Christmas](../stories/white-christmas-bing-crosby.md) |
 | **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
 | **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
@@ -84,7 +86,9 @@
 | **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
+| **Lil Nas X** | [Old Town Road](../stories/old-town-road-lil-nas-x.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
+| **Little Richard** | [Tutti Frutti](../stories/tutti-frutti-little-richard.md) |
 | **Lou Bega** | [Mambo No. 5](../stories/mambo-no-5-lou-bega.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
@@ -142,6 +146,7 @@
 | **Tommy James and the Shondells** | [Mony Mony](../stories/mony-mony-tommy-james-and-the-shondells.md) |
 | **The Tornados** | [Telstar](../stories/telstar-the-tornados.md) |
 | **Toto** | [Africa](../stories/africa-toto.md) |
+| **Trio** | [Da Da Da](../stories/da-da-da-trio.md) |
 | **The Troggs** | [Wild Thing](../stories/wild-thing-the-troggs.md) |
 | **U2** | [With or Without You](../stories/with-or-without-you-u2.md) |
 | **UB40** | [Red Red Wine](../stories/red-red-wine-ub40.md) |

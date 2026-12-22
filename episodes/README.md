@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Tuesday 22 December 2026 | **[White Christmas](../stories/white-christmas-bing-crosby.md)** | Bing Crosby | A Christmas song, recorded in May. |
+| Tuesday 22 December 2026 | **[Tutti Frutti](../stories/tutti-frutti-little-richard.md)** | Little Richard | One song. Far too rude for radio. |
+| Tuesday 22 December 2026 | **[Raindrops Keep Fallin' on My Head](../stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md)** | B.J. Thomas | A film song, sung with a sore throat. |
+| Tuesday 22 December 2026 | **[Old Town Road](../stories/old-town-road-lil-nas-x.md)** | Lil Nas X | A beat for 30 dollars. |
+| Tuesday 22 December 2026 | **[Da Da Da](../stories/da-da-da-trio.md)** | Trio | A world hit with calculator buttons. |
 | Sunday 20 December 2026 | **[The Christmas Song](../stories/the-christmas-song-nat-king-cole.md)** | Nat King Cole | A Christmas song written in a heatwave. |
 | Sunday 20 December 2026 | **[Sugar, Sugar](../stories/sugar-sugar-the-archies.md)** | The Archies | The number one of 1969: a band that didn't exist. |
 | Sunday 20 December 2026 | **[Rock Lobster](../stories/rock-lobster-the-b-52-s.md)** | The B-52's | A Beatle in a dance club. A song about a lobster. |

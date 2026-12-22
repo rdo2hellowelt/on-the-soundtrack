@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [White Christmas · Bing Crosby](stories/white-christmas-bing-crosby.md) · *1942 · Decca*
+- [Tutti Frutti · Little Richard](stories/tutti-frutti-little-richard.md) · *1955 · Specialty · US R&B #2*
+- [Raindrops Keep Fallin' on My Head · B.J. Thomas](stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md) · *1969 · Scepter · US #1*
+- [Old Town Road · Lil Nas X](stories/old-town-road-lil-nas-x.md) · *2018 · self-released · US #1*
+- [Da Da Da · Trio](stories/da-da-da-trio.md) · *1982 · Mercury · UK #2*
 - [The Christmas Song · Nat King Cole](stories/the-christmas-song-nat-king-cole.md) · *1946 · Capitol*
 - [Sugar, Sugar · The Archies](stories/sugar-sugar-the-archies.md) · *1969 · Calendar · US #1*
 - [Rock Lobster · The B-52's](stories/rock-lobster-the-b-52-s.md) · *1978 · DB Records · CA #1*
