@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Israelites
+
+**Desmond Dekker** · *1968 · Pyramid · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A walk in the park. A song by the front door.
+
+### The story · Die Geschichte
+
+Desmond Dekker is walking through a park and hears a couple arguing about money. By the time he gets home, „Israelites“ is finished. He records it in 1968 with his group the Aces and the producer Leslie Kong. In 1969 it is number one in Britain, one of the first reggae records to get that far, and it reaches number nine in America.
+
+In the K'Town park two people by the duck pond are discussing the heating bill, quite loudly for this hour. Henry has heard everything. As usual, he says nothing.
+
+**Emmy asks:** What did you overhear and never forget?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A walk in the park. A song by the front door. |
+| **1968** | Desmond Dekker walks through a park. |
+| **He overhears** | a couple arguing about money. |
+| **The way home** | When he gets there, the song is finished. |
+| **K'Town · 6:45** | Two voices by the pond. Henry heard everything. |
+| **Emmy's question** | What did you overhear and never forget? |
+
+### Auf Deutsch
+
+Desmond Dekker ging durch einen Park und hörte, wie sich ein Paar über Geld stritt. Als er zu Hause ankam, war „Israelites“ im Kopf fertig. 1969 stand das Lied in Großbritannien auf Platz 1, als eine der ersten Reggae-Platten überhaupt. Im K'Towner Park reden zwei am Ententeich laut über die Heizkosten, Henry hat alles gehört und sagt nichts.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Israelites |
+| **Band** | Desmond Dekker |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | A walk in the park. A song by the front door. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Green Onions
+
+**Booker T. & the M.G.'s** · *1962 · Volt · US #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A spare hour. A spare B-side.
+
+### The story · Die Geschichte
+
+Memphis, 1962. A session at Stax for the rockabilly singer Billy Lee Riley comes to nothing, and the house band is left with a studio and time to spare. So they play. Jim Stewart at the desk likes one of the tunes enough to release it, and a single needs a second side. Booker T. Jones, 17, sits at the organ, and „Green Onions“ goes on the back of „Behave Yourself“. Then the Memphis DJ Reuben Washington plays the back several times in a row. The record is reissued with the sides swapped and climbs to number three in America.
+
+At the K'Town market the first stall is putting out spring onions in the dark. Henry looks at them politely, then at the sausage van.
+
+**Emmy asks:** What was your best B-side?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A spare hour. A spare B-side. |
+| **Memphis · 1962** | The singer's session is off. The band is still there. |
+| **The organist** | Booker T. Jones is 17. |
+| **They jam** | One tune for the A-side. Now they need a B-side. |
+| **K'Town · 6:45** | Market stall, spring onions. Henry prefers the sausage. |
+| **Emmy's question** | What was your best B-side? |
+
+### Auf Deutsch
+
+Memphis, 1962. Aus einer Aufnahme mit dem Sänger Billy Lee Riley wurde nichts, also spielte die Studioband einfach für sich. An der Orgel saß Booker T. Jones, 17 Jahre alt. „Green Onions“ war nur für die Rückseite gedacht, bis ein DJ sie mehrmals hintereinander spielte. In den USA wurde es Platz 3. Auf dem K'Towner Markt liegen Frühlingszwiebeln, Henry schaut zum Wurstwagen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Green Onions |
+| **Band** | Booker T. & the M.G.'s |
+| **Album** | Green Onions |
+| **Released · Erschienen** | 1962 |
+| **In short · Kurz** | A spare hour. A spare B-side. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Goldfinger
+
+**Shirley Bassey** · *1964 · EMI · US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One last note. No air left.
+
+### The story · Die Geschichte
+
+London, 1964. Shirley Bassey is recording the theme for the new James Bond film, with John Barry in charge of the orchestra. She holds the last note, and goes on holding it, until she very nearly passes out. Among the session players is a young guitarist called Jimmy Page, years before Led Zeppelin, and he still tells the story. The producer Harry Saltzman calls it the worst song he has ever heard, but the film is almost due and there is no time for another. „Goldfinger“ goes to number eight in America.
+
+In a K'Town kitchen the kettle has reached its top note and is staying there. Henry looks at it for a while. He does not applaud.
+
+**Emmy asks:** What did you hold on to a little too long?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One last note. No air left. |
+| **London · 1964** | Shirley Bassey sings for James Bond. |
+| **The last note** | She holds it and holds it and nearly faints. |
+| **In the band** | a young session guitarist: Jimmy Page. |
+| **K'Town · 6:45** | The kettle holds its note. Henry does not applaud. |
+| **Emmy's question** | What did you hold on to a little too long? |
+
+### Auf Deutsch
+
+London, 1964. Shirley Bassey hielt den letzten Ton von „Goldfinger“ so lange, dass sie fast ohnmächtig wurde. Unter den Studiomusikern war der junge Jimmy Page, Jahre vor Led Zeppelin. Der Produzent Harry Saltzman mochte das Lied überhaupt nicht, aber für ein neues war keine Zeit. In einer K'Towner Küche hält der Wasserkessel seinen Ton, Henry klatscht nicht.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Goldfinger |
+| **Band** | Shirley Bassey |
+| **Album** | Goldfinger (Soundtrack) |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | One last note. No air left. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Girls Just Want to Have Fun
+
+**Cyndi Lauper** · *1983 · Portrait · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A girls' anthem, written by a man.
+
+### The story · Die Geschichte
+
+1979. The Philadelphia musician Robert Hazard records a demo of a song told from a man's point of view. A few years later the producer Rick Chertoff takes Cyndi Lauper to one of Hazard's concerts so that she can hear it. She is not interested, and says so. Then she changes some of the words, and the song changes sides. It comes out in 1983, goes to number two in America and in Britain, and in the video her mother is played by her actual mother.
+
+In K'Town three women come home in the last taxi, shoes in their hands. Henry sits by the open door like a very small porter.
+
+**Emmy asks:** What did you make yours by changing a little?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A girls' anthem, written by a man. |
+| **1979** | Robert Hazard writes it from a man's side. |
+| **At his concert** | Cyndi Lauper hears it and wants none of it. |
+| **Then** | she changes some words. Now it is hers. |
+| **K'Town · 6:45** | Three women, one last taxi. Henry holds the door. |
+| **Emmy's question** | What did you make yours by changing a little? |
+
+### Auf Deutsch
+
+„Girls Just Want to Have Fun“ stammt von einem Mann. Robert Hazard nahm 1979 ein Demo auf, erzählt aus Männersicht. Cyndi Lauper wollte das Lied erst nicht, dann änderte sie einige Worte, und 1983 war es ihres. Die Mutter im Video ist ihre echte Mutter. In K'Town kommen drei Frauen mit dem letzten Taxi heim, Henry sitzt an der Tür wie ein kleiner Portier.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Girls Just Want to Have Fun |
+| **Band** | Cyndi Lauper |
+| **Album** | She's So Unusual |
+| **Released · Erschienen** | 1983 |
+| **In short · Kurz** | A girls' anthem, written by a man. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Driving Home for Christmas
+
+**Chris Rea** · *1986 · Magnet · UK #10*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No train ticket. One old Mini.
+
+### The story · Die Geschichte
+
+London, just before Christmas 1978. Chris Rea needs to get home to Middlesbrough, and his record company won't pay for the rail ticket. So his wife Joan drives down to Abbey Road Studios in their old Austin Mini to collect him. It snows, the traffic stops, and whenever a street light shines into the car he writes down a few words. „Driving Home for Christmas“ comes out eight years later, in 1986, as the B-side of „Hello Friend“. It takes until the 2020s to reach the British top ten.
+
+In K'Town somebody is loading a small car in the dark, very quietly, so as not to wake the street. Henry is already on the front seat. He has not packed anything.
+
+**Emmy asks:** Who once came to fetch you home?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No train ticket. One old Mini. |
+| **London · 1978** | The label won't pay Chris Rea's rail fare. |
+| **Abbey Road** | His wife Joan fetches him in the Austin Mini. |
+| **Snow, traffic** | He writes whenever a street light shines in. |
+| **K'Town · 6:45** | Boot full, engine cold. Henry has the front seat. |
+| **Emmy's question** | Who once came to fetch you home? |
+
+### Auf Deutsch
+
+Weihnachten 1978 wollte die Plattenfirma Chris Rea die Zugfahrt nach Middlesbrough nicht bezahlen. Also holte ihn seine Frau Joan im alten Austin Mini in London ab. Im Schnee und im Stau schrieb er immer dann ein paar Worte auf, wenn eine Straßenlaterne ins Auto schien. Erschienen ist das Lied 1986, als B-Seite. In K'Town wird leise ein kleines Auto beladen, Henry sitzt schon vorn.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Driving Home for Christmas |
+| **Band** | Chris Rea |
+| **Released · Erschienen** | 1986 |
+| **In short · Kurz** | No train ticket. One old Mini. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ White Christmas
 
 **Bing Crosby** · *1942 · Decca*

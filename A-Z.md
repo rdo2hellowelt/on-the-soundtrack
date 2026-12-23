@@ -53,6 +53,7 @@
 - **[Don't You (Forget About Me)](stories/don-t-you-forget-about-me-simple-minds.md)** · Simple Minds · *Emmy's 6:45*
 - **[Down Under](stories/down-under-men-at-work.md)** · Men at Work · *Emmy's 6:45*
 - **[Downtown Train](stories/downtown-train-tom-waits.md)** · Tom Waits · *Emmy's 6:45*
+- **[Driving Home for Christmas](stories/driving-home-for-christmas-chris-rea.md)** · Chris Rea · *Emmy's 6:45*
 - **[Dueling Banjos](stories/dueling-banjos-eric-weissberg-steve-mandell.md)** · Eric Weissberg & Steve Mandell · *Emmy's 6:45*
 
 ## E
@@ -75,7 +76,10 @@
 - **[Ghostbusters](stories/ghostbusters-ray-parker-jr.md)** · Ray Parker Jr. · *Emmy's 6:45*
 - **[Gimme! Gimme! Gimme! (A Man After Midnight)](stories/gimme-gimme-gimme-a-man-after-midnight-abba.md)** · ABBA · *Emmy's 6:45*
 - **[The Girl from Ipanema](stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md)** · Stan Getz & João Gilberto · *Emmy's 6:45*
+- **[Girls Just Want to Have Fun](stories/girls-just-want-to-have-fun-cyndi-lauper.md)** · Cyndi Lauper · *Emmy's 6:45*
+- **[Goldfinger](stories/goldfinger-shirley-bassey.md)** · Shirley Bassey · *Emmy's 6:45*
 - **[Good Vibrations](stories/good-vibrations-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
+- **[Green Onions](stories/green-onions-booker-t-the-m-g-s.md)** · Booker T. & the M.G.'s · *Emmy's 6:45*
 
 ## H
 
@@ -103,6 +107,7 @@
 - **[In the Air Tonight](stories/in-the-air-tonight-phil-collins.md)** · Phil Collins · *Emmy's 6:45*
 - **[In the Year 2525](stories/in-the-year-2525-zager-and-evans.md)** · Zager and Evans · *Emmy's 6:45*
 - **[Into My Arms](stories/into-my-arms-nick-cave-the-bad-seeds.md)** · Nick Cave & the Bad Seeds · *Emmy's 6:45*
+- **[Israelites](stories/israelites-desmond-dekker.md)** · Desmond Dekker · *Emmy's 6:45*
 
 ## J
 

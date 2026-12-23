@@ -58,4 +58,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Tutti Frutti · Little Richard](tutti-frutti-little-richard.md) →
+**Read on · Weiterlesen:** ← [Driving Home for Christmas · Chris Rea](driving-home-for-christmas-chris-rea.md) · [📖 Contents · Inhalt](../README.md) · [Tutti Frutti · Little Richard](tutti-frutti-little-richard.md) →

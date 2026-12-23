@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Israelites · Desmond Dekker](stories/israelites-desmond-dekker.md) · *1968 · Pyramid · UK #1*
+- [Green Onions · Booker T. & the M.G.'s](stories/green-onions-booker-t-the-m-g-s.md) · *1962 · Volt · US #3*
+- [Goldfinger · Shirley Bassey](stories/goldfinger-shirley-bassey.md) · *1964 · EMI · US #8*
+- [Girls Just Want to Have Fun · Cyndi Lauper](stories/girls-just-want-to-have-fun-cyndi-lauper.md) · *1983 · Portrait · US #2*
+- [Driving Home for Christmas · Chris Rea](stories/driving-home-for-christmas-chris-rea.md) · *1986 · Magnet · UK #10*
 - [White Christmas · Bing Crosby](stories/white-christmas-bing-crosby.md) · *1942 · Decca*
 - [Tutti Frutti · Little Richard](stories/tutti-frutti-little-richard.md) · *1955 · Specialty · US R&B #2*
 - [Raindrops Keep Fallin' on My Head · B.J. Thomas](stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md) · *1969 · Scepter · US #1*

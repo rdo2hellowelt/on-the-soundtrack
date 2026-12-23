@@ -225,3 +225,13 @@ Door 21. Allensbach. Look right: there's the lake. In the mist, Reichenau Island
 Door 22. Lake Constance: three countries, and out on the water nobody ever quite agreed where the border goes. At the Kreuzlingen border check, a customs officer inspects Henry's red collar with deep seriousness, then quietly asks for a selfie. 📸
 
 > Türchen 22. Zoll & Bodensee: drei Länder am Ufer, und auf dem See hat man sich bis heute nicht ganz geeinigt, wo die Grenze verläuft. An der Grenze zu Kreuzlingen prüft ein Zöllner hochseriös Henrys rotes Halsband – und fragt danach leise nach einem Foto.
+
+---
+
+## Door 23 · Petershausen
+
+*Wednesday 23 December 2026 · 06:45* · Song: **Petershausen (RE2)**
+
+Door 23. Petershausen, the last stop before the last stop. Waiting on the platform: the exact same white goat from day 8. Nobody knows how she got ahead of an express train. Coats on, hats on — somebody wake the pug. 🧥
+
+> Türchen 23. Petershausen, der vorletzte Halt. Auf dem Bahnsteig wartet: exakt dieselbe weiße Geis von Tag 8. Niemand weiß, wie sie einen Eilzug überholt hat. Mäntel an, Mützen auf – weckt mal jemand den Mops.

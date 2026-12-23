@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Wednesday 23 December 2026 | **[Israelites](../stories/israelites-desmond-dekker.md)** | Desmond Dekker | A walk in the park. A song by the front door. |
+| Wednesday 23 December 2026 | **[Green Onions](../stories/green-onions-booker-t-the-m-g-s.md)** | Booker T. & the M.G.'s | A spare hour. A spare B-side. |
+| Wednesday 23 December 2026 | **[Goldfinger](../stories/goldfinger-shirley-bassey.md)** | Shirley Bassey | One last note. No air left. |
+| Wednesday 23 December 2026 | **[Girls Just Want to Have Fun](../stories/girls-just-want-to-have-fun-cyndi-lauper.md)** | Cyndi Lauper | A girls' anthem, written by a man. |
+| Wednesday 23 December 2026 | **[Driving Home for Christmas](../stories/driving-home-for-christmas-chris-rea.md)** | Chris Rea | No train ticket. One old Mini. |
 | Tuesday 22 December 2026 | **[White Christmas](../stories/white-christmas-bing-crosby.md)** | Bing Crosby | A Christmas song, recorded in May. |
 | Tuesday 22 December 2026 | **[Tutti Frutti](../stories/tutti-frutti-little-richard.md)** | Little Richard | One song. Far too rude for radio. |
 | Tuesday 22 December 2026 | **[Raindrops Keep Fallin' on My Head](../stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md)** | B.J. Thomas | A film song, sung with a sore throat. |

@@ -28,6 +28,7 @@
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
+| **Booker T. & the M.G.'s** | [Green Onions](../stories/green-onions-booker-t-the-m-g-s.md) |
 | **Brenda Lee** | [Rockin' Around the Christmas Tree](../stories/rockin-around-the-christmas-tree-brenda-lee.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
@@ -35,8 +36,10 @@
 | **Cat Stevens** | [Morning Has Broken](../stories/morning-has-broken-cat-stevens.md) |
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Chic** | [Le Freak](../stories/le-freak-chic.md) |
+| **Chris Rea** | [Driving Home for Christmas](../stories/driving-home-for-christmas-chris-rea.md) |
 | **The Clash** | [Rock the Casbah](../stories/rock-the-casbah-the-clash.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
+| **Cyndi Lauper** | [Girls Just Want to Have Fun](../stories/girls-just-want-to-have-fun-cyndi-lauper.md) |
 | **Daft Punk** | [Around the World](../stories/around-the-world-daft-punk.md) |
 | **Darude** | [Sandstorm](../stories/sandstorm-darude.md) |
 | **The Dave Brubeck Quartet** | [Take Five](../stories/take-five-the-dave-brubeck-quartet.md) |
@@ -45,6 +48,7 @@
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
 | **Depeche Mode** | [Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
+| **Desmond Dekker** | [Israelites](../stories/israelites-desmond-dekker.md) |
 | **Dexys Midnight Runners** | [Come On Eileen](../stories/come-on-eileen-dexys-midnight-runners.md) |
 | **Dick Dale** | [Misirlou](../stories/misirlou-dick-dale.md) |
 | **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
@@ -128,6 +132,7 @@
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Run-DMC** | [Walk This Way](../stories/walk-this-way-run-dmc.md) |
 | **Scorpions** | [Wind of Change](../stories/wind-of-change-scorpions.md) |
+| **Shirley Bassey** | [Goldfinger](../stories/goldfinger-shirley-bassey.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
 | **Simple Minds** | [Don't You (Forget About Me)](../stories/don-t-you-forget-about-me-simple-minds.md) |
 | **Sinéad O'Connor** | [Nothing Compares 2 U](../stories/nothing-compares-2-u-sinead-o-connor.md) |
