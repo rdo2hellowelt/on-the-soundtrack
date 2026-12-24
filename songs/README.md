@@ -82,7 +82,8 @@
 | **John Denver** | [Take Me Home, Country Roads](../stories/take-me-home-country-roads-john-denver.md) |
 | **Johnny Cash** | [Folsom Prison Blues](../episodes/2026-11/2026-11-27_04_folsom-prison-blues.md) · [Ring of Fire](../stories/ring-of-fire-johnny-cash.md) · [Hurt](../stories/hurt-johnny-cash.md) |
 | **Journey** | [Don't Stop Believin'](../stories/don-t-stop-believin-journey.md) |
-| **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) |
+| **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) · [Running Up That Hill](../stories/running-up-that-hill-kate-bush.md) |
+| **Kim Carnes** | [Bette Davis Eyes](../stories/bette-davis-eyes-kim-carnes.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
@@ -91,6 +92,7 @@
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
 | **Lil Nas X** | [Old Town Road](../stories/old-town-road-lil-nas-x.md) |
+| **Link Wray** | [Rumble](../stories/rumble-link-wray.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Little Richard** | [Tutti Frutti](../stories/tutti-frutti-little-richard.md) |
 | **Lou Bega** | [Mambo No. 5](../stories/mambo-no-5-lou-bega.md) |
@@ -98,6 +100,7 @@
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **M/A/R/R/S** | [Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md) |
 | **Men at Work** | [Down Under](../stories/down-under-men-at-work.md) |
+| **Men Without Hats** | [The Safety Dance](../stories/the-safety-dance-men-without-hats.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
@@ -159,6 +162,7 @@
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **Underworld** | [Born Slippy .NUXX](../stories/born-slippy-nuxx-underworld.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
+| **Vaughn Monroe** | [Let It Snow! Let It Snow! Let It Snow!](../stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |

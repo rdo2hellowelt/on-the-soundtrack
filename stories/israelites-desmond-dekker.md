@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Green Onions · Booker T. & the M.G.'s](green-onions-booker-t-the-m-g-s.md) →
+**Read on · Weiterlesen:** ← [Bette Davis Eyes · Kim Carnes](bette-davis-eyes-kim-carnes.md) · [📖 Contents · Inhalt](../README.md) · [Green Onions · Booker T. & the M.G.'s](green-onions-booker-t-the-m-g-s.md) →

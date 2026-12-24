@@ -23,6 +23,7 @@
 - **[Baker Street](stories/baker-street-gerry-rafferty.md)** · Gerry Rafferty · *Emmy's 6:45*
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Because the Night](stories/because-the-night-patti-smith-group.md)** · Patti Smith Group · *Emmy's 6:45*
+- **[Bette Davis Eyes](stories/bette-davis-eyes-kim-carnes.md)** · Kim Carnes · *Emmy's 6:45*
 - **[Billie Jean](stories/billie-jean-michael-jackson.md)** · Michael Jackson · *Emmy's 6:45*
 - **[Bitter Sweet Symphony](stories/bitter-sweet-symphony-the-verve.md)** · The Verve · *Emmy's 6:45*
 - **[Blue Monday](stories/blue-monday-new-order.md)** · New Order · *Emmy's 6:45*
@@ -124,6 +125,7 @@
 - **[Last Christmas](stories/last-christmas-wham.md)** · Wham! · *Emmy's 6:45*
 - **[Layla](stories/layla-derek-and-the-dominos.md)** · Derek and the Dominos · *Emmy's 6:45*
 - **[Le Freak](stories/le-freak-chic.md)** · Chic · *Emmy's 6:45*
+- **[Let It Snow! Let It Snow! Let It Snow!](stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md)** · Vaughn Monroe · *Emmy's 6:45*
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
 - **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
@@ -180,9 +182,12 @@
 - **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
 - **[Rock the Casbah](stories/rock-the-casbah-the-clash.md)** · The Clash · *Emmy's 6:45*
 - **[Rockin' Around the Christmas Tree](stories/rockin-around-the-christmas-tree-brenda-lee.md)** · Brenda Lee · *Emmy's 6:45*
+- **[Rumble](stories/rumble-link-wray.md)** · Link Wray · *Emmy's 6:45*
+- **[Running Up That Hill](stories/running-up-that-hill-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
 
 ## S
 
+- **[The Safety Dance](stories/the-safety-dance-men-without-hats.md)** · Men Without Hats · *Emmy's 6:45*
 - **[Sandstorm](stories/sandstorm-darude.md)** · Darude · *Emmy's 6:45*
 - **[Der Sarg auf der Bühne](features/der-sarg-auf-der-buehne.md)** · *Long read*
 - **[Seasons in the Sun](stories/seasons-in-the-sun-terry-jacks.md)** · Terry Jacks · *Emmy's 6:45*

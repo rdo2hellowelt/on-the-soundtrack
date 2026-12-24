@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [The Safety Dance · Men Without Hats](stories/the-safety-dance-men-without-hats.md) · *1982 · Statik · US #3*
+- [Running Up That Hill · Kate Bush](stories/running-up-that-hill-kate-bush.md) · *1985 · EMI · UK #1*
+- [Rumble · Link Wray](stories/rumble-link-wray.md) · *1958 · Cadence · US #16*
+- [Let It Snow! Let It Snow! Let It Snow! · Vaughn Monroe](stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md) · *1945 · RCA Victor · US #1*
+- [Bette Davis Eyes · Kim Carnes](stories/bette-davis-eyes-kim-carnes.md) · *1981 · EMI America · US #1*
 - [Israelites · Desmond Dekker](stories/israelites-desmond-dekker.md) · *1968 · Pyramid · UK #1*
 - [Green Onions · Booker T. & the M.G.'s](stories/green-onions-booker-t-the-m-g-s.md) · *1962 · Volt · US #3*
 - [Goldfinger · Shirley Bassey](stories/goldfinger-shirley-bassey.md) · *1964 · EMI · US #8*

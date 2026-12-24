@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ The Safety Dance
+
+**Men Without Hats** · *1982 · Statik · US #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Thrown out for dancing.
+
+### The story · Die Geschichte
+
+Canada, as disco is fading. When the DJ plays something like „Heart of Glass“ or „Rock Lobster“, Ivan Doroschuk starts to pogo. The bouncers see a man jumping up and down among the disco dancers, decide it is dangerous, and put him outside. It happens more than once. So he writes a protest song for his band Men Without Hats. People have looked for all sorts of hidden meanings in „The Safety Dance“ since, but he says it began with being kicked out for pogoing. The video was filmed in the English village of West Kington, with a maypole and Morris dancers, and in 1983 the song reached number three in America.
+
+In K'Town I tried the pogo in the hallway this morning, in socks. Henry sat down in front of the door, like a very small bouncer.
+
+**Emmy asks:** Where were you last asked to stop dancing?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Thrown out for dancing. |
+| **Canada · disco is fading** | Ivan Doroschuk hears new wave and jumps up and down. |
+| **The bouncers** | do not care for the pogo. Out he goes. |
+| **1982** | His answer to the bouncers is a protest song. |
+| **K'Town · 6:45** | Emmy pogoes in the hallway. Henry guards the door. |
+| **Emmy's question** | Where were you last asked to stop dancing? |
+
+### Auf Deutsch
+
+Ivan Doroschuk flog in Kanada mehrmals aus Clubs, weil er Pogo tanzte. Die Türsteher waren Disco gewohnt und fanden das gefährlich. Also schrieb er für Men Without Hats „The Safety Dance“. Das Video entstand in einem englischen Dorf mit Maibaum und Morris-Tänzern, 1983 wurde das Lied in den USA Platz 3. In K'Town übe ich Pogo im Flur, Henry bewacht die Tür.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Safety Dance |
+| **Band** | Men Without Hats |
+| **Album** | Rhythm of Youth |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | Thrown out for dancing. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Running Up That Hill
+
+**Kate Bush** · *1985 · EMI · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The slowest climb to number one.
+
+### The story · Die Geschichte
+
+1985. Kate Bush has a new song, and she calls it „A Deal with God“. Her record company worries that radio stations in some countries won't play a title like that, so it goes out as „Running Up That Hill“, with the old name in brackets on the album. It climbs to number three in Britain and stops. Then, in 2022, the fourth season of Stranger Things puts it on the screen, and in June it reaches number one, about 37 years after its release. No single had ever taken longer. For her, the song still has its first name.
+
+Behind the K'Town station there is a hill, not a big one. Henry has been walking up it since a quarter past six. He is not running, and he is nearly there.
+
+**Emmy asks:** What took you years and was worth it?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The slowest climb to number one. |
+| **1985** | Kate Bush has a new song: „A Deal with God“. |
+| **The record company** | worries about the radio. The title is changed. |
+| **Summer 2022** | A television series plays it. Number one, at last. |
+| **K'Town · 6:45** | The hill behind the station. Henry is not running. |
+| **Emmy's question** | What took you years and was worth it? |
+
+### Auf Deutsch
+
+1985 hieß das Lied für Kate Bush „A Deal with God“. Die Plattenfirma fürchtete, dass manche Radiosender es so nicht spielen, also wurde daraus „Running Up That Hill“. In Großbritannien kam es auf Platz 3. 2022 lief es in der vierten Staffel von Stranger Things und wurde im Juni die Nummer 1, rund 37 Jahre nach dem Erscheinen. So lange hatte bis dahin keine Single gebraucht. Henry geht in K'Town den Hügel hinterm Bahnhof hoch, ohne zu rennen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Running Up That Hill |
+| **Band** | Kate Bush |
+| **Album** | Hounds of Love |
+| **Released · Erschienen** | 1985 |
+| **In short · Kurz** | The slowest climb to number one. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rumble
+
+**Link Wray** · *1958 · Cadence · US #16*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No words at all. Still kept off the radio.
+
+### The story · Die Geschichte
+
+A dance night in Fredericksburg, Virginia. The band is asked for something like „The Stroll“, and Link Wray makes up a slow, heavy guitar tune on the spot. In the studio it sounds too polite, so he takes a pencil and punches holes in the speaker of his amplifier. Archie Bleyer, who runs Cadence Records, hates the result, but his stepdaughter loves it, and out it comes in 1958. „Rumble“ was slang for a street fight, and some radio stations would not play it, although there is not a single word on the record. It reached number 16 in America.
+
+In K'Town there is a low rumble in the kitchen before anyone is up. It is not the boiler. It is Henry, asleep beside it.
+
+**Emmy asks:** What sounds better since you broke it?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No words at all. Still kept off the radio. |
+| **Fredericksburg, Virginia** | A dance night wants „The Stroll“. Link Wray makes something up. |
+| **In the studio** | The amp sounds too clean. He takes a pencil to it. |
+| **The label boss** | hates it. His stepdaughter loves it. |
+| **K'Town · 6:45** | A low rumble in the kitchen. It is Henry, asleep. |
+| **Emmy's question** | What sounds better since you broke it? |
+
+### Auf Deutsch
+
+Bei einem Tanzabend in Fredericksburg, Virginia, erfand Link Wray ein langsames, schweres Gitarrenstück. Im Studio klang es ihm zu brav, also stach er mit dem Bleistift Löcher in den Lautsprecher. Der Chef der Plattenfirma hasste es, seine Stieftochter liebte es. Manche Radiosender spielten „Rumble“ nicht, obwohl kein Wort darin vorkommt. 1958 wurde es in den USA Platz 16. In der K'Towner Küche brummt es auch: Henry schläft.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rumble |
+| **Band** | Link Wray |
+| **Released · Erschienen** | 1958 |
+| **In short · Kurz** | No words at all. Still kept off the radio. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Let It Snow! Let It Snow! Let It Snow!
+
+**Vaughn Monroe** · *1945 · RCA Victor · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song full of snow. Written in a heatwave.
+
+### The story · Die Geschichte
+
+Hollywood, July 1945, in the middle of a heatwave. The lyricist Sammy Cahn suggests a drive to the beach to cool off. The composer Jule Styne has another idea: stay here and write a winter song. So they do. Vaughn Monroe is the first to record it that autumn, and by January 1946 „Let It Snow! Let It Snow! Let It Snow!“ is number one in America. It is played every Christmas, though the words never mention Christmas at all.
+
+In K'Town it is the morning of the 24th and there is no snow, only wet hedges and one string of lights left on overnight. Henry stands at the garden gate and checks the sky anyway.
+
+**Emmy asks:** What do you hum when it's far too hot?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song full of snow. Written in a heatwave. |
+| **Hollywood · July 1945** | Far too hot to work. Sammy Cahn wants the beach. |
+| **Jule Styne says** | Let's stay here and write a winter song. |
+| **By January** | Vaughn Monroe has sung it to number one in America. |
+| **K'Town · 6:45** | 24 December. No snow. Henry checks the sky anyway. |
+| **Emmy's question** | What do you hum when it's far too hot? |
+
+### Auf Deutsch
+
+Hollywood, Juli 1945, Hitzewelle. Sammy Cahn wollte an den Strand, Jule Styne wollte lieber dableiben und ein Winterlied schreiben. Vaughn Monroe nahm es im Herbst als Erster auf, im Januar 1946 stand es in den USA auf Platz 1. Weihnachten kommt im Text gar nicht vor. In K'Town liegt am 24. kein Schnee, Henry schaut trotzdem nach oben.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Let It Snow! Let It Snow! Let It Snow! |
+| **Band** | Vaughn Monroe |
+| **Released · Erschienen** | 1945 |
+| **In short · Kurz** | A song full of snow. Written in a heatwave. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Bette Davis Eyes
+
+**Kim Carnes** · *1981 · EMI America · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> An old album track. One new riff.
+
+### The story · Die Geschichte
+
+Jackie DeShannon wrote „Bette Davis Eyes“ with Donna Weiss and recorded it in the mid-seventies for her album „New Arrangement“. Then it sat there. In 1981 Kim Carnes takes it to Record One in California, and her keyboard player Bill Cuomo comes up with a new synthesizer riff. The band does three takes, with no overdubs, and keeps the first. It spends nine weeks at number one in America. And then Bette Davis writes to Carnes and to both songwriters, to say thank you.
+
+In K'Town two very large eyes appear beside the breakfast table. Henry says nothing. He is looking at the ham.
+
+**Emmy asks:** Who would you write a thank-you letter to?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | An old album track. One new riff. |
+| **The mid-seventies** | Jackie DeShannon records it first. Hardly a synthesizer song. |
+| **1981** | Bill Cuomo finds a riff for Kim Carnes. |
+| **Then the post arrives** | Thank-you letters, from Bette Davis. |
+| **K'Town · 6:45** | Two large eyes by the breakfast table. Henry wants the ham. |
+| **Emmy's question** | Who would you write a thank-you letter to? |
+
+### Auf Deutsch
+
+Jackie DeShannon schrieb „Bette Davis Eyes“ mit Donna Weiss und nahm es Mitte der Siebziger zuerst auf. 1981 fand Bill Cuomo für Kim Carnes ein neues Synthesizer-Riff, die Band spielte drei Versuche und behielt den ersten. Neun Wochen Platz 1 in den USA, und Bette Davis bedankte sich mit Briefen bei allen dreien. In K'Town schauen zwei große Augen über die Tischkante: Henry meint den Schinken.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Bette Davis Eyes |
+| **Band** | Kim Carnes |
+| **Album** | Mistaken Identity |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | An old album track. One new riff. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Israelites
 
 **Desmond Dekker** · *1968 · Pyramid · UK #1*

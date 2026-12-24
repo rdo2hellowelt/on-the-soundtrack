@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Thursday 24 December 2026 | **[The Safety Dance](../stories/the-safety-dance-men-without-hats.md)** | Men Without Hats | Thrown out for dancing. |
+| Thursday 24 December 2026 | **[Running Up That Hill](../stories/running-up-that-hill-kate-bush.md)** | Kate Bush | The slowest climb to number one. |
+| Thursday 24 December 2026 | **[Rumble](../stories/rumble-link-wray.md)** | Link Wray | No words at all. Still kept off the radio. |
+| Thursday 24 December 2026 | **[Let It Snow! Let It Snow! Let It Snow!](../stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md)** | Vaughn Monroe | A song full of snow. Written in a heatwave. |
+| Thursday 24 December 2026 | **[Bette Davis Eyes](../stories/bette-davis-eyes-kim-carnes.md)** | Kim Carnes | An old album track. One new riff. |
 | Wednesday 23 December 2026 | **[Israelites](../stories/israelites-desmond-dekker.md)** | Desmond Dekker | A walk in the park. A song by the front door. |
 | Wednesday 23 December 2026 | **[Green Onions](../stories/green-onions-booker-t-the-m-g-s.md)** | Booker T. & the M.G.'s | A spare hour. A spare B-side. |
 | Wednesday 23 December 2026 | **[Goldfinger](../stories/goldfinger-shirley-bassey.md)** | Shirley Bassey | One last note. No air left. |

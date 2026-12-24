@@ -235,3 +235,13 @@ Door 22. Lake Constance: three countries, and out on the water nobody ever quite
 Door 23. Petershausen, the last stop before the last stop. Waiting on the platform: the exact same white goat from day 8. Nobody knows how she got ahead of an express train. Coats on, hats on — somebody wake the pug. 🧥
 
 > Türchen 23. Petershausen, der vorletzte Halt. Auf dem Bahnsteig wartet: exakt dieselbe weiße Geis von Tag 8. Niemand weiß, wie sie einen Eilzug überholt hat. Mäntel an, Mützen auf – weckt mal jemand den Mops.
+
+---
+
+## Door 24 · Ankunft (Analoges Licht)
+
+*Thursday 24 December 2026 · 06:45* · Song: **Ankunft (Analoges Licht) (RE2)**
+
+Door 24. Konstanz, end of the line, Christmas Eve. Even our graffiti-covered 90s projection finally drops for good at the buffer stop: warm light, Dub United by the lake, everyone gets out, everyone is welcome. Henry is first on the platform. Merry Christmas. 🎄
+
+> Türchen 24. Konstanz, Endstation, Heiligabend. Am Prellbock fällt selbst unsere besprühte 90er-Projektion endlich ab: warmes analoges Licht, Dub United am Seeufer, alle steigen aus, alle sind willkommen. Henry steht als Erster auf dem Bahnsteig. Frohe Weihnachten.
