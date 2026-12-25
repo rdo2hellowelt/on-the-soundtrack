@@ -7,9 +7,11 @@
 
 | Artist | Songs |
 | :-- | :-- |
+| **10cc** | [I'm Not in Love](../stories/i-m-not-in-love-10cc.md) |
 | **a-ha** | [Take On Me](../stories/take-on-me-a-ha.md) |
 | **ABBA** | [Gimme! Gimme! Gimme! (A Man After Midnight)](../stories/gimme-gimme-gimme-a-man-after-midnight-abba.md) · [Waterloo](../stories/waterloo-abba.md) |
 | **The Animals** | [The House of the Rising Sun](../stories/the-house-of-the-rising-sun-the-animals.md) |
+| **Anton Karas** | [The Third Man Theme](../stories/the-third-man-theme-anton-karas.md) |
 | **The Archies** | [Sugar, Sugar](../stories/sugar-sugar-the-archies.md) |
 | **Aretha Franklin** | [Respect](../stories/respect-aretha-franklin.md) |
 | **Arlo Guthrie** | [City of New Orleans](../episodes/2026-11/2026-11-26_03_city-of-new-orleans.md) |
@@ -95,6 +97,7 @@
 | **Link Wray** | [Rumble](../stories/rumble-link-wray.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Little Richard** | [Tutti Frutti](../stories/tutti-frutti-little-richard.md) |
+| **Los del Río** | [Macarena](../stories/macarena-los-del-rio.md) |
 | **Lou Bega** | [Mambo No. 5](../stories/mambo-no-5-lou-bega.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
@@ -104,6 +107,7 @@
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
+| **Musical Youth** | [Pass the Dutchie](../stories/pass-the-dutchie-musical-youth.md) |
 | **Nat King Cole** | [The Christmas Song](../stories/the-christmas-song-nat-king-cole.md) |
 | **Neil Diamond** | [Sweet Caroline](../stories/sweet-caroline-neil-diamond.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
@@ -164,6 +168,7 @@
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **Vaughn Monroe** | [Let It Snow! Let It Snow! Let It Snow!](../stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
+| **Warren Zevon** | [Werewolves of London](../stories/werewolves-of-london-warren-zevon.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **Willie Nelson** | [On the Road Again](../stories/on-the-road-again-willie-nelson.md) |

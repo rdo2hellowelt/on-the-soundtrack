@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Friday 25 December 2026 | **[Werewolves of London](../stories/werewolves-of-london-warren-zevon.md)** | Warren Zevon | Fifty-nine takes. Guess which one they kept. |
+| Friday 25 December 2026 | **[The Third Man Theme](../stories/the-third-man-theme-anton-karas.md)** | Anton Karas | A wine tavern. A man with a zither. |
+| Friday 25 December 2026 | **[Pass the Dutchie](../stories/pass-the-dutchie-musical-youth.md)** | Musical Youth | One new word. One empty stomach. |
+| Friday 25 December 2026 | **[Macarena](../stories/macarena-los-del-rio.md)** | Los del Río | Two gentlemen in suits. One party in Caracas. |
+| Friday 25 December 2026 | **[I'm Not in Love](../stories/i-m-not-in-love-10cc.md)** | 10cc | It began as a bossa nova. The band hated it. |
 | Thursday 24 December 2026 | **[The Safety Dance](../stories/the-safety-dance-men-without-hats.md)** | Men Without Hats | Thrown out for dancing. |
 | Thursday 24 December 2026 | **[Running Up That Hill](../stories/running-up-that-hill-kate-bush.md)** | Kate Bush | The slowest climb to number one. |
 | Thursday 24 December 2026 | **[Rumble](../stories/rumble-link-wray.md)** | Link Wray | No words at all. Still kept off the radio. |

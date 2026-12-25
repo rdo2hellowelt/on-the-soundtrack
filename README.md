@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Werewolves of London · Warren Zevon](stories/werewolves-of-london-warren-zevon.md) · *1978 · Asylum · US #21*
+- [The Third Man Theme · Anton Karas](stories/the-third-man-theme-anton-karas.md) · *1949 · Decca · US #1*
+- [Pass the Dutchie · Musical Youth](stories/pass-the-dutchie-musical-youth.md) · *1982 · MCA · UK #1*
+- [Macarena · Los del Río](stories/macarena-los-del-rio.md) · *1993 · US #1*
+- [I'm Not in Love · 10cc](stories/i-m-not-in-love-10cc.md) · *1975 · Mercury · UK #1*
 - [The Safety Dance · Men Without Hats](stories/the-safety-dance-men-without-hats.md) · *1982 · Statik · US #3*
 - [Running Up That Hill · Kate Bush](stories/running-up-that-hill-kate-bush.md) · *1985 · EMI · UK #1*
 - [Rumble · Link Wray](stories/rumble-link-wray.md) · *1958 · Cadence · US #16*

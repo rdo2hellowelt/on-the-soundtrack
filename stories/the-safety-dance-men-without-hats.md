@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Running Up That Hill · Kate Bush](running-up-that-hill-kate-bush.md) →
+**Read on · Weiterlesen:** ← [I'm Not in Love · 10cc](i-m-not-in-love-10cc.md) · [📖 Contents · Inhalt](../README.md) · [Running Up That Hill · Kate Bush](running-up-that-hill-kate-bush.md) →

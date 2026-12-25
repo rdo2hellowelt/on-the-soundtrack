@@ -103,6 +103,7 @@
 - **[I Shot the Sheriff](stories/i-shot-the-sheriff-eric-clapton.md)** · Eric Clapton · *Emmy's 6:45*
 - **[I Will Always Love You](stories/i-will-always-love-you-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 - **[I Will Survive](stories/i-will-survive-gloria-gaynor.md)** · Gloria Gaynor · *Emmy's 6:45*
+- **[I'm Not in Love](stories/i-m-not-in-love-10cc.md)** · 10cc · *Emmy's 6:45*
 - **[Ice Ice Baby](stories/ice-ice-baby-vanilla-ice.md)** · Vanilla Ice · *Emmy's 6:45*
 - **[If It's Monday Morning](episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md)** · Lee Hazlewood · *Emmy's 6:45*
 - **[In the Air Tonight](stories/in-the-air-tonight-phil-collins.md)** · Phil Collins · *Emmy's 6:45*
@@ -134,6 +135,7 @@
 
 ## M
 
+- **[Macarena](stories/macarena-los-del-rio.md)** · Los del Río · *Emmy's 6:45*
 - **[Mack the Knife](stories/mack-the-knife-bobby-darin.md)** · Bobby Darin · *Emmy's 6:45*
 - **[Mad World](stories/mad-world-gary-jules.md)** · Gary Jules · *Emmy's 6:45*
 - **[Maggie May](stories/maggie-may-rod-stewart.md)** · Rod Stewart · *Emmy's 6:45*
@@ -164,6 +166,7 @@
 ## P
 
 - **[Paranoid](stories/paranoid-black-sabbath.md)** · Black Sabbath · *Emmy's 6:45*
+- **[Pass the Dutchie](stories/pass-the-dutchie-musical-youth.md)** · Musical Youth · *Emmy's 6:45*
 - **[Peace on Earth / Little Drummer Boy](stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md)** · David Bowie & Bing Crosby · *Emmy's 6:45*
 - **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
@@ -220,6 +223,7 @@
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
 - **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*
 - **[Tequila](stories/tequila-the-champs.md)** · The Champs · *Emmy's 6:45*
+- **[The Third Man Theme](stories/the-third-man-theme-anton-karas.md)** · Anton Karas · *Emmy's 6:45*
 - **[Time of the Season](stories/time-of-the-season-the-zombies.md)** · The Zombies · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
@@ -243,6 +247,7 @@
 - **[Walk on the Wild Side](stories/walk-on-the-wild-side-lou-reed.md)** · Lou Reed · *Emmy's 6:45*
 - **[Walk This Way](stories/walk-this-way-run-dmc.md)** · Run-DMC · *Emmy's 6:45*
 - **[Waterloo](stories/waterloo-abba.md)** · ABBA · *Emmy's 6:45*
+- **[Werewolves of London](stories/werewolves-of-london-warren-zevon.md)** · Warren Zevon · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
 - **[White Christmas](stories/white-christmas-bing-crosby.md)** · Bing Crosby · *Emmy's 6:45*

@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Werewolves of London
+
+**Warren Zevon** · *1978 · Asylum · US #21*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Fifty-nine takes. Guess which one they kept.
+
+### The story · Die Geschichte
+
+1975. Phil Everly, of the Everly Brothers, has seen a werewolf film from 1935 and tells Warren Zevon that the title would make a song. Zevon, LeRoy Marinell and Waddy Wachtel write it at Marinell's house, more or less as a joke, in about a quarter of an hour. Recording it is another matter. One rhythm section after another has a go, until somebody calls Mick Fleetwood and John McVie of Fleetwood Mac. They play through the night, up to about take fifty-nine. Then everyone listens back, and take two is the one. In 1978 it reaches number 21 in America.
+
+In K'Town something howled behind the garages last night. This morning all eyes are on Henry. He says nothing, and yawns.
+
+**Emmy asks:** When was your second try already the right one?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Fifty-nine takes. Guess which one they kept. |
+| **1975** | Phil Everly has seen an old film. He suggests a title. |
+| **In the studio** | Band after band tries it. Then: Fleetwood and McVie. |
+| **Nearly morning** | Take fifty-nine is done. They use take two. |
+| **K'Town · 6:45** | Something howls behind the garages. Henry was asleep. |
+| **Emmy's question** | When was your second try already the right one? |
+
+### Auf Deutsch
+
+Phil Everly hatte einen Werwolf-Film von 1935 gesehen und schlug Warren Zevon den Titel für ein Lied vor. Geschrieben war es in etwa einer Viertelstunde, aufgenommen nicht: Mick Fleetwood und John McVie spielten die Nacht durch, bis etwa zum 59. Versuch. Genommen wurde der zweite. In K'Town hat es nachts hinter den Garagen geheult, und Henry gähnt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Werewolves of London |
+| **Band** | Warren Zevon |
+| **Album** | Excitable Boy |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | Fifty-nine takes. Guess which one they kept. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Third Man Theme
+
+**Anton Karas** · *1949 · Decca · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A wine tavern. A man with a zither.
+
+### The story · Die Geschichte
+
+Vienna, the late forties. The director Carol Reed is in town for „The Third Man“ when he hears a man playing the zither in a wine tavern. His name is Anton Karas, and Reed wants him for the film. Karas is not at all sure about England, but he goes. In Britain the tune comes out as „The Harry Lime Theme“, after the man everybody in the film is looking for. In 1950 it is number one in America. Karas later has a wine tavern of his own in Vienna, and names it after the film.
+
+In K'Town the street lamp is still on. A very long shadow comes round the corner of the bakery, and we all hold our breath. It is Henry. He says nothing.
+
+**Emmy asks:** Which tune did you find by walking into the right room?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A wine tavern. A man with a zither. |
+| **Vienna · the late forties** | Carol Reed is in town to make a film. |
+| **In the tavern** | Anton Karas plays the zither. Reed stops and listens. |
+| **1950** | One zither, number one in America. |
+| **K'Town · 6:45** | A long shadow on the wall. A rather short pug. |
+| **Emmy's question** | Which tune did you find by walking into the right room? |
+
+### Auf Deutsch
+
+Carol Reed war für „Der dritte Mann“ in Wien, als er in einem Weinlokal Anton Karas an der Zither hörte. Er holte ihn für die Filmmusik nach England, und 1950 stand die Zither in Amerika auf Platz 1. Später hatte Karas in Wien ein eigenes Weinlokal, benannt nach dem Film. In K'Town biegt ein sehr langer Schatten um die Ecke der Bäckerei: Es ist Henry.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Third Man Theme |
+| **Band** | Anton Karas |
+| **Released · Erschienen** | 1949 |
+| **In short · Kurz** | A wine tavern. A man with a zither. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Pass the Dutchie
+
+**Musical Youth** · *1982 · MCA · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One new word. One empty stomach.
+
+### The story · Die Geschichte
+
+The Mighty Diamonds from Jamaica have a song called „Pass the Kouchie“, and a kouchie is a pipe, not one for tobacco. In Birmingham, Musical Youth want to sing it, and they are still boys. So Toney Owens, who looks after the band, changes the word. He has come home with an empty stomach, and the pipe becomes a dutchie: a cooking pot. In the autumn of 1982 the record jumps from number 26 to number one in Britain, and early the next year it is in the American top ten as well.
+
+In K'Town the big pot has been on the stove since six. Henry sits beside it, very upright, like a doorman. He says nothing.
+
+**Emmy asks:** What was in the pot when you came home hungry?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One new word. One empty stomach. |
+| **Jamaica** | The Mighty Diamonds sing about a pipe. |
+| **Birmingham · 1982** | A band of boys needs a different word. |
+| **Toney Owens is hungry** | The pipe becomes a cooking pot. |
+| **K'Town · 6:45** | The big pot is on the stove. Henry sits beside it. |
+| **Emmy's question** | What was in the pot when you came home hungry? |
+
+### Auf Deutsch
+
+Die Mighty Diamonds aus Jamaika sangen in „Pass the Kouchie“ über eine Pfeife. Für die Jungs von Musical Youth aus Birmingham tauschte Toney Owens das Wort aus, mit leerem Magen: Aus der Pfeife wurde ein Kochtopf, der Dutchie. 1982 sprang die Platte in Großbritannien von Platz 26 auf Platz 1. In K'Town steht der große Topf auf dem Herd, und Henry hält Wache.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Pass the Dutchie |
+| **Band** | Musical Youth |
+| **Album** | The Youth of Today |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | One new word. One empty stomach. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Macarena
+
+**Los del Río** · *1993 · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two gentlemen in suits. One party in Caracas.
+
+### The story · Die Geschichte
+
+A private party in Venezuela, in the early nineties. Los del Río are among the guests, two gentlemen from near Seville who have been singing together since the sixties. A flamenco dancer named Diana takes the floor, and Antonio Romero makes up a verse for her on the spot. On the record, in 1993, she is called Macarena. In Miami the clubs keep asking for it, but the radio station Power 96 does not play songs that are only in Spanish. So the Bayside Boys make a version with English verses. In 1996 it is number one in America for fourteen weeks.
+
+In K'Town the whole bus stop is doing the arms. Henry stands in the middle and does nothing at all. He is waiting for the bus.
+
+**Emmy asks:** Which dance do your arms still remember?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two gentlemen in suits. One party in Caracas. |
+| **Venezuela** | A flamenco dancer takes the floor. |
+| **On the spot** | Antonio Romero makes up a verse for her. |
+| **Miami · 1995** | The dancers want it. The radio wants English. |
+| **K'Town · 6:45** | The whole bus stop is dancing. Henry is waiting for the bus. |
+| **Emmy's question** | Which dance do your arms still remember? |
+
+### Auf Deutsch
+
+Auf einer privaten Feier in Venezuela tanzte eine Flamencotänzerin, und Antonio Romero von Los del Río erfand aus dem Stand einen Vers für sie. Daraus wurde 1993 „Macarena“. Ein Radiosender in Miami spielte nichts, was nur auf Spanisch war, also machten die Bayside Boys eine Fassung mit englischen Strophen: 1996 vierzehn Wochen Platz 1 in den USA. In K'Town tanzt die ganze Haltestelle, nur Henry wartet auf den Bus.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Macarena |
+| **Band** | Los del Río |
+| **Album** | A mí me gusta |
+| **Released · Erschienen** | 1993 |
+| **In short · Kurz** | Two gentlemen in suits. One party in Caracas. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I'm Not in Love
+
+**10cc** · *1975 · Mercury · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It began as a bossa nova. The band hated it.
+
+### The story · Die Geschichte
+
+Strawberry Studios, Stockport. Eric Stewart has written „I'm Not in Love“ as a bossa nova, and his bandmates in 10cc think it is dreadful. So they start again, with voices. Three of them sing one note, sixteen times over, then the next note, and so on for about three weeks. The voices go onto tape loops around twelve feet long, and the mixing desk becomes a choir. Then the door opens: Kathy Redfern, the studio secretary, whispers that there is a telephone call for Eric. That is the voice they need. She has to be talked into it. In 1975 the record goes to number one in Britain.
+
+In K'Town the telephone in the hall rings at 6:45. Henry looks at it, then at me. He says nothing, and neither of us gets up.
+
+**Emmy asks:** Whose voice would you know from a single whisper?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It began as a bossa nova. The band hated it. |
+| **Stockport, England** | Out goes the bossa nova. In come the voices. |
+| **Three weeks** | Three men sing one note. Sixteen times. Then the next. |
+| **The door opens** | Kathy, the studio secretary, whispers: telephone for Eric. |
+| **K'Town · 6:45** | The telephone rings. Henry lets it. |
+| **Emmy's question** | Whose voice would you know from a single whisper? |
+
+### Auf Deutsch
+
+„I'm Not in Love“ war zuerst ein Bossa nova, und die Band fand ihn furchtbar. Also bauten 10cc das Lied neu aus ihren eigenen Stimmen, Ton für Ton, rund drei Wochen lang, auf langen Bandschleifen. Das Flüstern kommt von Kathy Redfern, der Sekretärin des Studios, die nur einen Anruf melden wollte. In K'Town klingelt das Telefon im Flur, und Henry lässt es klingeln.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I'm Not in Love |
+| **Band** | 10cc |
+| **Album** | The Original Soundtrack |
+| **Released · Erschienen** | 1975 |
+| **In short · Kurz** | It began as a bossa nova. The band hated it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ The Safety Dance
 
 **Men Without Hats** · *1982 · Statik · US #3*
