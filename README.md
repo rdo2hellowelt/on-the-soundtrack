@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [When the Levee Breaks · Led Zeppelin](stories/when-the-levee-breaks-led-zeppelin.md) · *1971 · Atlantic*
+- [Torn · Natalie Imbruglia](stories/torn-natalie-imbruglia.md) · *1997 · RCA · UK #2*
+- [Theme from New York, New York · Liza Minnelli](stories/theme-from-new-york-new-york-liza-minnelli.md) · *1977 · United Artists*
+- [Mouldy Old Dough · Lieutenant Pigeon](stories/mouldy-old-dough-lieutenant-pigeon.md) · *1972 · Decca · UK #1*
+- [Lust for Life · Iggy Pop](stories/lust-for-life-iggy-pop.md) · *1977 · RCA · NL #3*
 - [Werewolves of London · Warren Zevon](stories/werewolves-of-london-warren-zevon.md) · *1978 · Asylum · US #21*
 - [The Third Man Theme · Anton Karas](stories/the-third-man-theme-anton-karas.md) · *1949 · Decca · US #1*
 - [Pass the Dutchie · Musical Youth](stories/pass-the-dutchie-musical-youth.md) · *1982 · MCA · UK #1*

@@ -78,6 +78,7 @@
 | **Harry Nilsson** | [Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
+| **Iggy Pop** | [Lust for Life](../stories/lust-for-life-iggy-pop.md) |
 | **Jefferson Airplane** | [White Rabbit](../stories/white-rabbit-jefferson-airplane.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
 | **Joan Jett & the Blackhearts** | [I Love Rock 'n' Roll](../stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md) |
@@ -90,13 +91,16 @@
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
 | **Kyu Sakamoto** | [Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md) |
+| **Led Zeppelin** | [When the Levee Breaks](../stories/when-the-levee-breaks-led-zeppelin.md) |
 | **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
 | **Leonard Cohen** | [Hallelujah](../stories/hallelujah-leonard-cohen.md) |
+| **Lieutenant Pigeon** | [Mouldy Old Dough](../stories/mouldy-old-dough-lieutenant-pigeon.md) |
 | **Lil Nas X** | [Old Town Road](../stories/old-town-road-lil-nas-x.md) |
 | **Link Wray** | [Rumble](../stories/rumble-link-wray.md) |
 | **Little Eva** | [The Loco-Motion](../episodes/2026-11/2026-11-25_02_the-loco-motion.md) |
 | **Little Richard** | [Tutti Frutti](../stories/tutti-frutti-little-richard.md) |
+| **Liza Minnelli** | [Theme from New York, New York](../stories/theme-from-new-york-new-york-liza-minnelli.md) |
 | **Los del Río** | [Macarena](../stories/macarena-los-del-rio.md) |
 | **Lou Bega** | [Mambo No. 5](../stories/mambo-no-5-lou-bega.md) |
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
@@ -109,6 +113,7 @@
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
 | **Musical Youth** | [Pass the Dutchie](../stories/pass-the-dutchie-musical-youth.md) |
 | **Nat King Cole** | [The Christmas Song](../stories/the-christmas-song-nat-king-cole.md) |
+| **Natalie Imbruglia** | [Torn](../stories/torn-natalie-imbruglia.md) |
 | **Neil Diamond** | [Sweet Caroline](../stories/sweet-caroline-neil-diamond.md) |
 | **Neil Young** | [Heart of Gold](../stories/heart-of-gold-neil-young.md) |
 | **Nena** | [99 Luftballons](../stories/99-luftballons-nena.md) |

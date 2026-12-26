@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Third Man Theme · Anton Karas](the-third-man-theme-anton-karas.md) →
+**Read on · Weiterlesen:** ← [Lust for Life · Iggy Pop](lust-for-life-iggy-pop.md) · [📖 Contents · Inhalt](../README.md) · [The Third Man Theme · Anton Karas](the-third-man-theme-anton-karas.md) →

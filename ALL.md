@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ When the Levee Breaks
+
+**Led Zeppelin** · *1971 · Atlantic*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Where do you put the drums? At the foot of the stairs.
+
+### The story · Die Geschichte
+
+Headley Grange, an old house in Hampshire. Led Zeppelin are recording their fourth album, and John Bonham's drum kit stands in the entrance hall. Two microphones hang high above it on the staircase, with a bit of echo added, and the whole house can be heard. The Beastie Boys, among others, later sampled that beat. The song is much older than the staircase trick: Kansas Joe McCoy and Memphis Minnie recorded it in 1929, about the great Mississippi flood of 1927.
+
+In K'Town somebody drops a biscuit tin in the stairwell of the block of flats, ground floor, a quarter to seven. It rings all the way up to the fourth. Henry sits down in the middle of the hall and waits for it to come back.
+
+**Emmy asks:** Where does your house sound best?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Where do you put the drums? At the foot of the stairs. |
+| **Headley Grange, Hampshire** | An old house in the country. The drums stand in the hall. |
+| **Up the stairs** | Two microphones hang high above the kit. |
+| **Then** | John Bonham plays, and the house plays along. |
+| **K'Town · 6:45** | A biscuit tin in the stairwell. Henry waits for the echo. |
+| **Emmy's question** | Where does your house sound best? |
+
+### Auf Deutsch
+
+Für „When the Levee Breaks“ stand John Bonhams Schlagzeug in der Eingangshalle eines alten Hauses in Hampshire, die beiden Mikrofone hingen oben an der Treppe. Das Lied selbst ist von 1929: Kansas Joe McCoy und Memphis Minnie sangen über die große Mississippi-Flut von 1927. In K'Town fällt im Treppenhaus eine Keksdose, und Henry setzt sich hin und wartet auf das Echo.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | When the Levee Breaks |
+| **Band** | Led Zeppelin |
+| **Album** | Led Zeppelin IV |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | Where do you put the drums? At the foot of the stairs. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Torn
+
+**Natalie Imbruglia** · *1997 · RCA · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> You know this one. It was Danish first.
+
+### The story · Die Geschichte
+
+Anne Preven, Scott Cutler and Phil Thornalley wrote „Torn“, and the first person to record it sang it in Danish. That was Lis Sørensen in 1993, and she called it „Brændt“, which means burnt. In 1995 Preven and Cutler put it on the first album by their own band, Ednaswap. In 1996 Trine Rein recorded it as well. Then, in 1997, Natalie Imbruglia made it her debut single, and most of the world took it for a brand new song.
+
+In K'Town there is a coat that has gone from house to house down the whole street. Today it walks past on its fourth owner. Henry sniffs the hem, recognises all four, and says nothing.
+
+**Emmy asks:** Which cover did you take for the original?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | You know this one. It was Danish first. |
+| **Three writers** | Preven, Cutler, Thornalley and one song called „Torn“. |
+| **Denmark · 1993** | Lis Sørensen records it first. She calls it „Brændt“. |
+| **1995 and 1996** | Then the writers' own band. Then Trine Rein. |
+| **K'Town · 6:45** | A coat on its fourth owner. Henry knows the smell. |
+| **Emmy's question** | Which cover did you take for the original? |
+
+### Auf Deutsch
+
+„Torn“ gab es zuerst auf Dänisch. Lis Sørensen nahm das Lied 1993 als „Brændt“ auf, also „verbrannt“. 1995 folgte Ednaswap, die Band von zwei der drei Autoren, 1996 Trine Rein und 1997 dann Natalie Imbruglia. In K'Town geht ein Mantel von Haus zu Haus, inzwischen beim vierten Besitzer, und Henry erkennt sie alle am Saum.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Torn |
+| **Band** | Natalie Imbruglia |
+| **Album** | Left of the Middle |
+| **Released · Erschienen** | 1997 |
+| **In short · Kurz** | You know this one. It was Danish first. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Theme from New York, New York
+
+**Liza Minnelli** · *1977 · United Artists*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The first version was no good. Said the man on the couch.
+
+### The story · Die Geschichte
+
+John Kander and Fred Ebb are in Martin Scorsese's office, playing him and Liza Minnelli their songs for the film „New York, New York“. Robert De Niro, over on a couch, calls the director across. Scorsese comes back rather embarrassed: De Niro finds the title song too weak. The two writers leave insulted and write a new one, very quickly and very angrily. Liza Minnelli sings it in the film in 1977, and Frank Sinatra releases his version in 1980. Years later the songwriters said it themselves: De Niro was right.
+
+In K'Town the brass band is rehearsing for New Year's Eve. Henry lies on the couch in the clubhouse and lifts one eyebrow. They start again from the top. It is better.
+
+**Emmy asks:** What did you do better because you were cross?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The first version was no good. Said the man on the couch. |
+| **Scorsese's office** | Kander and Ebb play their songs for a new film. |
+| **On the couch** | Robert De Niro waves the director over. |
+| **Back home** | They write a new title song. Quickly, and in a fury. |
+| **K'Town · 6:45** | Henry on the couch. One look. Start again. |
+| **Emmy's question** | What did you do better because you were cross? |
+
+### Auf Deutsch
+
+John Kander und Fred Ebb hatten für Scorseses Film „New York, New York“ schon ein Titellied. Robert De Niro saß auf dem Sofa und fand es zu schwach. Die beiden gingen beleidigt und schrieben in kurzer Zeit und großer Wut ein neues, das heute jeder kennt. In K'Town probt die Blaskapelle für Silvester, Henry hebt auf dem Sofa eine Augenbraue, und alle fangen noch einmal an.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Theme from New York, New York |
+| **Band** | Liza Minnelli |
+| **Album** | New York, New York (Soundtrack) |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | The first version was no good. Said the man on the couch. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Mouldy Old Dough
+
+**Lieutenant Pigeon** · *1972 · Decca · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Number one in Britain. With Mum on the piano.
+
+### The story · Die Geschichte
+
+Coventry, a front room. Rob Woodward and Nigel Fletcher are recording a tune as Lieutenant Pigeon, and at the piano sits Hilda Woodward, Rob's mother. The title plays on „vo-de-o-do“, a jazz phrase from the 1920s, and there are hardly any other words. It comes out in early 1972 and flops. Then a current affairs programme on Belgian television uses it, and it goes to number one in Belgium. In October it is number one in Britain as well, for four weeks: the only British number one with a mother and her son on it.
+
+In K'Town somebody is practising behind the net curtains, honky-tonk, before breakfast. Henry has sat down by the hedge and is staying for the second half.
+
+**Emmy asks:** Who played the piano in your front room?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Number one in Britain. With Mum on the piano. |
+| **Coventry** | The studio is the front room of Rob Woodward's family home. |
+| **At the piano** | Hilda Woodward, Rob's mother. |
+| **Early 1972** | Nobody in Britain wants it. Belgian television does. |
+| **K'Town · 6:45** | A piano behind net curtains. Henry sits by the hedge. |
+| **Emmy's question** | Who played the piano in your front room? |
+
+### Auf Deutsch
+
+„Mouldy Old Dough“ entstand in einem Wohnzimmer in Coventry, am Klavier saß Hilda Woodward, die Mutter von Bandmitglied Rob. Erst wollte es in England niemand, dann lief es in einer politischen Sendung im belgischen Fernsehen, und im Oktober 1972 stand es vier Wochen auf Platz 1 in Großbritannien. In K'Town übt jemand hinter der Gardine, und Henry sitzt an der Hecke und hört zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Mouldy Old Dough |
+| **Band** | Lieutenant Pigeon |
+| **Album** | Mouldy Old Music |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | Number one in Britain. With Mum on the piano. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Lust for Life
+
+**Iggy Pop** · *1977 · RCA · NL #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two men, one television, one ukulele.
+
+### The story · Die Geschichte
+
+Berlin, 1977. David Bowie and Iggy Pop are in front of the television, waiting for „Starsky & Hutch“ on the American Forces Network. Before the programme comes the station's call signal, a row of beeps rather like Morse code. Bowie has a ukulele to hand and builds a riff on that rhythm. It becomes „Lust for Life“, and on the record Hunt Sales plays the drums. A German city, an American station, and a very small instrument.
+
+In K'Town the old kitchen radio beeps before the news. Henry tilts his head to the left, waits, and tilts it to the right. He is in time. He says nothing about it.
+
+**Emmy asks:** Which signal from the radio can you still tap on the table?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two men, one television, one ukulele. |
+| **Berlin · 1977** | Bowie and Iggy Pop wait for „Starsky & Hutch“. |
+| **American Forces Network** | First comes the call signal. Beep, beep, beep. |
+| **On the ukulele** | Bowie picks up the rhythm and makes it a riff. |
+| **K'Town · 6:45** | The old radio beeps. Henry tilts his head. |
+| **Emmy's question** | Which signal from the radio can you still tap? |
+
+### Auf Deutsch
+
+Berlin, 1977. David Bowie und Iggy Pop warteten beim amerikanischen Soldatensender AFN auf „Starsky & Hutch“. Vorher lief das piepsende Sendezeichen, und Bowie machte aus dem Rhythmus auf einer Ukulele ein Riff: „Lust for Life“. In K'Town piept das Küchenradio vor den Nachrichten, und Henry legt den Kopf schief, genau im Takt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Lust for Life |
+| **Band** | Iggy Pop |
+| **Album** | Lust for Life |
+| **Released · Erschienen** | 1977 |
+| **In short · Kurz** | Two men, one television, one ukulele. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Werewolves of London
 
 **Warren Zevon** · *1978 · Asylum · US #21*

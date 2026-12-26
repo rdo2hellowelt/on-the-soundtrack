@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Saturday 26 December 2026 | **[When the Levee Breaks](../stories/when-the-levee-breaks-led-zeppelin.md)** | Led Zeppelin | Where do you put the drums? At the foot of the stairs. |
+| Saturday 26 December 2026 | **[Torn](../stories/torn-natalie-imbruglia.md)** | Natalie Imbruglia | You know this one. It was Danish first. |
+| Saturday 26 December 2026 | **[Theme from New York, New York](../stories/theme-from-new-york-new-york-liza-minnelli.md)** | Liza Minnelli | The first version was no good. Said the man on the couch. |
+| Saturday 26 December 2026 | **[Mouldy Old Dough](../stories/mouldy-old-dough-lieutenant-pigeon.md)** | Lieutenant Pigeon | Number one in Britain. With Mum on the piano. |
+| Saturday 26 December 2026 | **[Lust for Life](../stories/lust-for-life-iggy-pop.md)** | Iggy Pop | Two men, one television, one ukulele. |
 | Friday 25 December 2026 | **[Werewolves of London](../stories/werewolves-of-london-warren-zevon.md)** | Warren Zevon | Fifty-nine takes. Guess which one they kept. |
 | Friday 25 December 2026 | **[The Third Man Theme](../stories/the-third-man-theme-anton-karas.md)** | Anton Karas | A wine tavern. A man with a zither. |
 | Friday 25 December 2026 | **[Pass the Dutchie](../stories/pass-the-dutchie-musical-youth.md)** | Musical Youth | One new word. One empty stomach. |
