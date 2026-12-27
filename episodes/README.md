@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Sunday 27 December 2026 | **[Wichita Lineman](../stories/wichita-lineman-glen-campbell.md)** | Glen Campbell | The song wasn't finished. They recorded it anyway. |
+| Sunday 27 December 2026 | **[Soul Makossa](../stories/soul-makossa-manu-dibango.md)** | Manu Dibango | The A-side was for football. New York turned it over. |
+| Sunday 27 December 2026 | **[Song 2](../stories/song-2-blur.md)** | Blur | It was meant as a joke. The label loved it. |
+| Sunday 27 December 2026 | **[Lose Yourself](../stories/lose-yourself-eminem.md)** | Eminem | He won an Oscar. He was asleep. |
+| Sunday 27 December 2026 | **[Auld Lang Syne](../stories/auld-lang-syne-guy-lombardo.md)** | Guy Lombardo | Why this song at midnight? Ask a band from Ontario. |
 | Saturday 26 December 2026 | **[When the Levee Breaks](../stories/when-the-levee-breaks-led-zeppelin.md)** | Led Zeppelin | Where do you put the drums? At the foot of the stairs. |
 | Saturday 26 December 2026 | **[Torn](../stories/torn-natalie-imbruglia.md)** | Natalie Imbruglia | You know this one. It was Danish first. |
 | Saturday 26 December 2026 | **[Theme from New York, New York](../stories/theme-from-new-york-new-york-liza-minnelli.md)** | Liza Minnelli | The first version was no good. Said the man on the couch. |

@@ -16,6 +16,7 @@
 - **[Always Look on the Bright Side of Life](stories/always-look-on-the-bright-side-of-life-monty-python.md)** · Monty Python · *Emmy's 6:45*
 - **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
 - **[Around the World](stories/around-the-world-daft-punk.md)** · Daft Punk · *Emmy's 6:45*
+- **[Auld Lang Syne](stories/auld-lang-syne-guy-lombardo.md)** · Guy Lombardo · *Emmy's 6:45*
 - **[Axel F](stories/axel-f-harold-faltermeyer.md)** · Harold Faltermeyer · *Emmy's 6:45*
 
 ## B
@@ -130,6 +131,7 @@
 - **[The Lion Sleeps Tonight](stories/the-lion-sleeps-tonight-the-tokens.md)** · The Tokens · *Emmy's 6:45*
 - **[The Loco-Motion](episodes/2026-11/2026-11-25_02_the-loco-motion.md)** · Little Eva · *Emmy's 6:45*
 - **[Lola](stories/lola-the-kinks.md)** · The Kinks · *Emmy's 6:45*
+- **[Lose Yourself](stories/lose-yourself-eminem.md)** · Eminem · *Emmy's 6:45*
 - **[Louie Louie](stories/louie-louie-the-kingsmen.md)** · The Kingsmen · *Emmy's 6:45*
 - **[Lucy in the Sky with Diamonds](stories/lucy-in-the-sky-with-diamonds-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 - **[Lust for Life](stories/lust-for-life-iggy-pop.md)** · Iggy Pop · *Emmy's 6:45*
@@ -201,6 +203,8 @@
 - **[Sledgehammer](stories/sledgehammer-peter-gabriel.md)** · Peter Gabriel · *Emmy's 6:45*
 - **[Smells Like Teen Spirit](stories/smells-like-teen-spirit-nirvana.md)** · Nirvana · *Emmy's 6:45*
 - **[Smoke on the Water](stories/smoke-on-the-water-deep-purple.md)** · Deep Purple · *Emmy's 6:45*
+- **[Song 2](stories/song-2-blur.md)** · Blur · *Emmy's 6:45*
+- **[Soul Makossa](stories/soul-makossa-manu-dibango.md)** · Manu Dibango · *Emmy's 6:45*
 - **[The Sound of Silence](stories/the-sound-of-silence-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 - **[Space Oddity](stories/space-oddity-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Spirit in the Sky](stories/spirit-in-the-sky-norman-greenbaum.md)** · Norman Greenbaum · *Emmy's 6:45*
@@ -259,6 +263,7 @@
 - **[White Rabbit](stories/white-rabbit-jefferson-airplane.md)** · Jefferson Airplane · *Emmy's 6:45*
 - **[A Whiter Shade of Pale](stories/a-whiter-shade-of-pale-procol-harum.md)** · Procol Harum · *Emmy's 6:45*
 - **[Why The KLF’s What Time Is Love? Was Engineered to Disappear](features/2026-04-19_why-the-klfs-what-time-is-love-was-engineered-to-disappear.md)** · *Long read*
+- **[Wichita Lineman](stories/wichita-lineman-glen-campbell.md)** · Glen Campbell · *Emmy's 6:45*
 - **[Wild Thing](stories/wild-thing-the-troggs.md)** · The Troggs · *Emmy's 6:45*
 - **[Wind of Change](stories/wind-of-change-scorpions.md)** · Scorpions · *Emmy's 6:45*
 - **[With or Without You](stories/with-or-without-you-u2.md)** · U2 · *Emmy's 6:45*

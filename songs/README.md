@@ -27,6 +27,7 @@
 | **Bing Crosby** | [White Christmas](../stories/white-christmas-bing-crosby.md) |
 | **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
 | **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
+| **Blur** | [Song 2](../stories/song-2-blur.md) |
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
@@ -59,6 +60,7 @@
 | **Eddy Grant** | [Electric Avenue](../stories/electric-avenue-eddy-grant.md) |
 | **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
+| **Eminem** | [Lose Yourself](../stories/lose-yourself-eminem.md) |
 | **Eric Clapton** | [I Shot the Sheriff](../stories/i-shot-the-sheriff-eric-clapton.md) |
 | **Eric Weissberg & Steve Mandell** | [Dueling Banjos](../stories/dueling-banjos-eric-weissberg-steve-mandell.md) |
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
@@ -71,9 +73,11 @@
 | **George Jones** | [He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md) |
 | **Gerry Rafferty** | [Baker Street](../stories/baker-street-gerry-rafferty.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
+| **Glen Campbell** | [Wichita Lineman](../stories/wichita-lineman-glen-campbell.md) |
 | **Glenn Miller and His Orchestra** | [Chattanooga Choo Choo](../stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md) |
 | **Gloria Gaynor** | [I Will Survive](../stories/i-will-survive-gloria-gaynor.md) |
 | **Gnarls Barkley** | [Crazy](../stories/crazy-gnarls-barkley.md) |
+| **Guy Lombardo** | [Auld Lang Syne](../stories/auld-lang-syne-guy-lombardo.md) |
 | **Harold Faltermeyer** | [Axel F](../stories/axel-f-harold-faltermeyer.md) |
 | **Harry Nilsson** | [Everybody's Talkin'](../stories/everybody-s-talkin-harry-nilsson.md) |
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
@@ -106,6 +110,7 @@
 | **Lou Reed** | [Walk on the Wild Side](../stories/walk-on-the-wild-side-lou-reed.md) |
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **M/A/R/R/S** | [Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md) |
+| **Manu Dibango** | [Soul Makossa](../stories/soul-makossa-manu-dibango.md) |
 | **Men at Work** | [Down Under](../stories/down-under-men-at-work.md) |
 | **Men Without Hats** | [The Safety Dance](../stories/the-safety-dance-men-without-hats.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |

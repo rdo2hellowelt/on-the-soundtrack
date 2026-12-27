@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Wichita Lineman
+
+**Glen Campbell** · *1968 · Capitol · US #3*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The song wasn't finished. They recorded it anyway.
+
+### The story · Die Geschichte
+
+1968. Glen Campbell telephones the songwriter Jimmy Webb: could he write another „By the Time I Get to Phoenix“? Webb remembers a drive through the flat, empty part of Oklahoma, a long row of telephone poles and one man working at the top. He passes the song on with a warning that it isn't finished, there is no third verse. When he next runs into Campbell, the thing has already been recorded. Campbell had borrowed Carol Kaye's Danelectro bass and played a solo where the missing verse should have gone. Webb's own organ is on it as well. It went to number 3 in America, still one verse short.
+
+In K'Town there is a man up the pole at the end of our road this morning, and nobody on the ground knows what he is mending. Henry stops underneath, looks up and stays there until the man climbs down.
+
+**Emmy asks:** What did you leave unfinished that turned out right?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The song wasn't finished. They recorded it anyway. |
+| **Oklahoma** | A flat road, a line of poles, and one man up a pole. |
+| **1968** | Jimmy Webb hands it over: there is no third verse yet. |
+| **In the studio** | Glen Campbell borrows a bass and plays the missing verse. |
+| **K'Town · 6:45** | A man up the pole on our road. Henry looks up, and stays. |
+| **Emmy's question** | What did you leave unfinished that turned out right? |
+
+### Auf Deutsch
+
+1968 wünscht sich Glen Campbell von Jimmy Webb ein neues Lied. Webb gibt ihm „Wichita Lineman“ und warnt: noch nicht fertig, die dritte Strophe fehlt. Campbell leiht sich den Danelectro-Bass von Carol Kaye und spielt an dieser Stelle ein Solo. Es kommt in den USA auf Platz 3, bis heute ohne dritte Strophe. In K'Town steht ein Mann oben am Mast, und Henry schaut hinauf, bis er wieder unten ist.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Wichita Lineman |
+| **Band** | Glen Campbell |
+| **Album** | Wichita Lineman |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | The song wasn't finished. They recorded it anyway. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry, Nele & Novak |
+
+---
+
+## 🎙️ Soul Makossa
+
+**Manu Dibango** · *1972 · Fiesta · US #35*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The A-side was for football. New York turned it over.
+
+### The story · Die Geschichte
+
+Cameroon, 1972. The Africa Cup of Nations is played at home, and the saxophonist Manu Dibango records a hymn for the occasion. „Soul Makossa“ is merely the other side of that single, released on the French label Fiesta. Then David Mancuso, who gave the parties at the Loft in New York, finds a copy in a small Brooklyn record shop and plays it to his dancers. Frankie Crocker puts it on the radio at WBLS, copies run short, and other bands hurry out versions of their own. Atlantic licenses the original, and in 1973 it reaches number 35 in the American charts. A decade on, its chant turns up again in Michael Jackson's „Wanna Be Startin' Somethin'“.
+
+In K'Town there is a box of old singles outside the junk shop, every one of them with the hit facing up. I turn them over, one after another. Henry has already sat down beside the good pile and offers no comment.
+
+**Emmy asks:** Which B-side do you love more than the hit?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The A-side was for football. New York turned it over. |
+| **Cameroon · 1972** | The Africa Cup is at home. Manu Dibango records a hymn. |
+| **On the back** | A saxophone, a groove, and nobody's plan. |
+| **Brooklyn** | A DJ finds the single in a small record shop. |
+| **K'Town · 6:45** | A box of singles, all face up. Henry sits by the B-sides. |
+| **Emmy's question** | Which B-side do you love more than the hit? |
+
+### Auf Deutsch
+
+1972 ist der Afrika-Cup in Kamerun zu Gast, und Manu Dibango nimmt dafür eine Fußballhymne auf. „Soul Makossa“ ist bloß die Rückseite. Der New Yorker DJ David Mancuso findet die Single in einem kleinen Plattenladen in Brooklyn, und 1973 steht die B-Seite auf Platz 35 der US-Charts. In K'Town drehe ich vor dem Trödelladen alte Singles um, und Henry sitzt schon neben dem guten Stapel.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Soul Makossa |
+| **Band** | Manu Dibango |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | The A-side was for football. New York turned it over. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Song 2
+
+**Blur** · *1997 · Food · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It was meant as a joke. The label loved it.
+
+### The story · Die Geschichte
+
+Britain, 1997. Damon Albarn has a demo, acoustic and rather slow. Graham Coxon suggests playing it faster and a great deal louder, as a joke on the record company, who will surely find it far too extreme. The record company loves it. The title was never meant to be one either: it was the second song on the list, so everyone called it „Song 2“, and the name stayed. It lasts two minutes and two seconds. In April it came out as a single and went to number 2 in the British charts, which is almost too tidy.
+
+In K'Town it is a quarter to seven at the bakery: two rolls, two coffees, and outside the number 2 bus. Henry gets on, passes the first seat and takes the second. He does not explain himself.
+
+**Emmy asks:** Which joke of yours was taken seriously?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It was meant as a joke. The label loved it. |
+| **First version** | Damon Albarn has a demo: acoustic, and rather slow. |
+| **Then** | Graham Coxon says: faster. And much louder. |
+| **At the label** | It is supposed to annoy them. They are delighted. |
+| **K'Town · 6:45** | Two rolls, two coffees, bus 2. Henry takes the second seat. |
+| **Emmy's question** | Which joke of yours was taken seriously? |
+
+### Auf Deutsch
+
+„Song 2“ von Blur war erst ein langsames akustisches Demo. Graham Coxon wollte es schneller und viel lauter, als Scherz auf Kosten der Plattenfirma, und die war begeistert. Der Titel war nur der Platz auf der Liste. Zwei Minuten und zwei Sekunden lang, Platz 2 in Großbritannien. In K'Town steigt Henry in den Bus der Linie 2 und nimmt den zweiten Sitz.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Song 2 |
+| **Band** | Blur |
+| **Album** | Blur |
+| **Released · Erschienen** | 1997 |
+| **Duration · Dauer** | 2:02 |
+| **In short · Kurz** | It was meant as a joke. The label loved it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Lose Yourself
+
+**Eminem** · *2002 · Shady / Aftermath / Interscope · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He won an Oscar. He was asleep.
+
+### The story · Die Geschichte
+
+During the filming of 8 Mile, Eminem writes between takes, and a small mobile studio is set up in a trailer so that he can record on the spot. „Lose Yourself“ comes out in the autumn of 2002 and spends twelve weeks at number 1 in America. In 2003 it is the first rap song ever to win the Oscar for Best Original Song. Barbra Streisand opens the envelope, and Luis Resto, who wrote it with him, goes up to fetch the statue. Eminem never thought he had a chance. He was at home, asleep: his daughter had to be at school early.
+
+In K'Town the school bags are lined up at the bus stop, a quarter to seven, still dark. Somebody won something last night, it was on the radio. Henry slept through it as well and looks none the worse.
+
+**Emmy asks:** What good news did you sleep through?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He won an Oscar. He was asleep. |
+| **On the set of 8 Mile** | Between two takes Eminem sits and writes. |
+| **The trailer** | A small studio is built right there on the set. |
+| **Oscar night · 2003** | He stays at home. School starts early tomorrow. |
+| **K'Town · 6:45** | School bags at the bus stop. Henry slept through it all. |
+| **Emmy's question** | What good news did you sleep through? |
+
+### Auf Deutsch
+
+Eminem schreibt „Lose Yourself“ am Set von 8 Mile zwischen den Aufnahmen und nimmt es gleich dort in einem Wohnwagen mit kleinem Studio auf. 2003 gewinnt es als erster Rap-Song den Oscar für den besten Filmsong. Er liegt zu Hause und schläft, weil seine Tochter früh zur Schule muss. Den Preis holt sein Mitautor Luis Resto ab. In K'Town stehen die Schulranzen an der Haltestelle, und Henry hat auch alles verschlafen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Lose Yourself |
+| **Band** | Eminem |
+| **Album** | 8 Mile (Soundtrack) |
+| **Released · Erschienen** | 2002 |
+| **In short · Kurz** | He won an Oscar. He was asleep. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Auld Lang Syne
+
+**Guy Lombardo** · *1939 · Decca*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Why this song at midnight? Ask a band from Ontario.
+
+### The story · Die Geschichte
+
+The countryside around London, Ontario, was settled by Scots, and that is where Guy Lombardo and his brothers got to know „Auld Lang Syne“ as young musicians. In the autumn of 1929 their band, the Royal Canadians, moved into the Roosevelt Grill in New York. On New Year's Eve they were on the radio from there: CBS until midnight, NBC straight after, and at the turn of the year they played the old tune from home. They kept it up every New Year's Eve until 1976, first on radio, then on television. When Decca put a recording on a 78 in 1939, it went on the B-side. „St. Louis Blues“ had the front.
+
+In K'Town the year is nearly used up. I am practising on the piano in the community hall, very quietly, because of the neighbours. Henry lies under the stool and has clearly heard it before.
+
+**Emmy asks:** Which song belongs to your midnight?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Why this song at midnight? Ask a band from Ontario. |
+| **London, Ontario** | Scottish settlers all around. The Lombardo boys play there. |
+| **New York · 1929** | New Year's Eve on the radio, from the Roosevelt Hotel. |
+| **Midnight** | The band plays the old tune they know from home. |
+| **K'Town · 6:45** | Not long now. Emmy rehearses. Henry knows it already. |
+| **Emmy's question** | Which song belongs to your midnight? |
+
+### Auf Deutsch
+
+Rund um London in Ontario lebten viele Schotten, dort lernte Guy Lombardo als junger Musiker „Auld Lang Syne“ kennen. Silvester 1929 spielte seine Band es im Radio, live aus dem Roosevelt Hotel in New York, und danach jedes Jahr bis 1976. Auf der Decca-Platte von 1939 war es nur die B-Seite. In K'Town übe ich leise am Klavier im Gemeindesaal, und Henry liegt unter dem Hocker und kennt es schon.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Auld Lang Syne |
+| **Band** | Guy Lombardo |
+| **Released · Erschienen** | 1939 |
+| **In short · Kurz** | Why this song at midnight? Ask a band from Ontario. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ When the Levee Breaks
 
 **Led Zeppelin** · *1971 · Atlantic*

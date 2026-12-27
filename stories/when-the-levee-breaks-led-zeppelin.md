@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Torn · Natalie Imbruglia](torn-natalie-imbruglia.md) →
+**Read on · Weiterlesen:** ← [Auld Lang Syne · Guy Lombardo](auld-lang-syne-guy-lombardo.md) · [📖 Contents · Inhalt](../README.md) · [Torn · Natalie Imbruglia](torn-natalie-imbruglia.md) →

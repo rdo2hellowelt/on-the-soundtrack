@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Wichita Lineman · Glen Campbell](stories/wichita-lineman-glen-campbell.md) · *1968 · Capitol · US #3*
+- [Soul Makossa · Manu Dibango](stories/soul-makossa-manu-dibango.md) · *1972 · Fiesta · US #35*
+- [Song 2 · Blur](stories/song-2-blur.md) · *1997 · Food · UK #2*
+- [Lose Yourself · Eminem](stories/lose-yourself-eminem.md) · *2002 · Shady / Aftermath / Interscope · US #1*
+- [Auld Lang Syne · Guy Lombardo](stories/auld-lang-syne-guy-lombardo.md) · *1939 · Decca*
 - [When the Levee Breaks · Led Zeppelin](stories/when-the-levee-breaks-led-zeppelin.md) · *1971 · Atlantic*
 - [Torn · Natalie Imbruglia](stories/torn-natalie-imbruglia.md) · *1997 · RCA · UK #2*
 - [Theme from New York, New York · Liza Minnelli](stories/theme-from-new-york-new-york-liza-minnelli.md) · *1977 · United Artists*
