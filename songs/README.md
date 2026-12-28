@@ -24,6 +24,7 @@
 | **Big Mama Thornton** | [Hound Dog](../stories/hound-dog-big-mama-thornton.md) |
 | **Bill Haley & His Comets** | [Rock Around the Clock](../stories/rock-around-the-clock-bill-haley-his-comets.md) |
 | **Bill Withers** | [Ain't No Sunshine](../stories/ain-t-no-sunshine-bill-withers.md) |
+| **Billie Eilish** | [bad guy](../stories/bad-guy-billie-eilish.md) |
 | **Bing Crosby** | [White Christmas](../stories/white-christmas-bing-crosby.md) |
 | **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
 | **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
@@ -40,6 +41,7 @@
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Chic** | [Le Freak](../stories/le-freak-chic.md) |
 | **Chris Rea** | [Driving Home for Christmas](../stories/driving-home-for-christmas-chris-rea.md) |
+| **Chuck Berry** | [Johnny B. Goode](../stories/johnny-b-goode-chuck-berry.md) |
 | **The Clash** | [Rock the Casbah](../stories/rock-the-casbah-the-clash.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
 | **Cyndi Lauper** | [Girls Just Want to Have Fun](../stories/girls-just-want-to-have-fun-cyndi-lauper.md) |
@@ -57,6 +59,7 @@
 | **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Donna Summer** | [I Feel Love](../stories/i-feel-love-donna-summer.md) |
+| **Duke Ellington** | [Take the 'A' Train](../stories/take-the-a-train-duke-ellington.md) |
 | **Eddy Grant** | [Electric Avenue](../stories/electric-avenue-eddy-grant.md) |
 | **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
@@ -175,6 +178,7 @@
 | **Ultravox** | [Vienna](../stories/vienna-ultravox.md) |
 | **The Undertones** | [Teenage Kicks](../stories/teenage-kicks-the-undertones.md) |
 | **Underworld** | [Born Slippy .NUXX](../stories/born-slippy-nuxx-underworld.md) |
+| **Us3** | [Cantaloop (Flip Fantasia)](../stories/cantaloop-flip-fantasia-us3.md) |
 | **Vanilla Ice** | [Ice Ice Baby](../stories/ice-ice-baby-vanilla-ice.md) |
 | **Vaughn Monroe** | [Let It Snow! Let It Snow! Let It Snow!](../stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
@@ -183,5 +187,6 @@
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **Willie Nelson** | [On the Road Again](../stories/on-the-road-again-willie-nelson.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
+| **Yello** | [Oh Yeah](../stories/oh-yeah-yello.md) |
 | **Zager and Evans** | [In the Year 2525](../stories/in-the-year-2525-zager-and-evans.md) |
 | **The Zombies** | [Time of the Season](../stories/time-of-the-season-the-zombies.md) |

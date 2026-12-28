@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Soul Makossa · Manu Dibango](soul-makossa-manu-dibango.md) →
+**Read on · Weiterlesen:** ← [bad guy · Billie Eilish](bad-guy-billie-eilish.md) · [📖 Contents · Inhalt](../README.md) · [Soul Makossa · Manu Dibango](soul-makossa-manu-dibango.md) →

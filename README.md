@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Take the 'A' Train · Duke Ellington](stories/take-the-a-train-duke-ellington.md) · *1941 · Victor · US #11*
+- [Oh Yeah · Yello](stories/oh-yeah-yello.md) · *1985 · Mercury · US #51*
+- [Johnny B. Goode · Chuck Berry](stories/johnny-b-goode-chuck-berry.md) · *1958 · Chess · US #8*
+- [Cantaloop (Flip Fantasia) · Us3](stories/cantaloop-flip-fantasia-us3.md) · *1992 · Blue Note · US #9*
+- [bad guy · Billie Eilish](stories/bad-guy-billie-eilish.md) · *2019 · Darkroom / Interscope · US #1*
 - [Wichita Lineman · Glen Campbell](stories/wichita-lineman-glen-campbell.md) · *1968 · Capitol · US #3*
 - [Soul Makossa · Manu Dibango](stories/soul-makossa-manu-dibango.md) · *1972 · Fiesta · US #35*
 - [Song 2 · Blur](stories/song-2-blur.md) · *1997 · Food · UK #2*

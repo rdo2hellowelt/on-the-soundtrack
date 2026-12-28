@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Monday 28 December 2026 | **[Take the 'A' Train](../stories/take-the-a-train-duke-ellington.md)** | Duke Ellington | It was in the bin. Then it was the signature tune. |
+| Monday 28 December 2026 | **[Oh Yeah](../stories/oh-yeah-yello.md)** | Yello | He had brought lyrics. Two words were enough. |
+| Monday 28 December 2026 | **[Johnny B. Goode](../stories/johnny-b-goode-chuck-berry.md)** | Chuck Berry | One rock 'n' roll single has left the solar system. |
+| Monday 28 December 2026 | **[Cantaloop (Flip Fantasia)](../stories/cantaloop-flip-fantasia-us3.md)** | Us3 | He expected a lawsuit. He left with the keys. |
+| Monday 28 December 2026 | **[bad guy](../stories/bad-guy-billie-eilish.md)** | Billie Eilish | Listen to the chorus. You may now cross. |
 | Sunday 27 December 2026 | **[Wichita Lineman](../stories/wichita-lineman-glen-campbell.md)** | Glen Campbell | The song wasn't finished. They recorded it anyway. |
 | Sunday 27 December 2026 | **[Soul Makossa](../stories/soul-makossa-manu-dibango.md)** | Manu Dibango | The A-side was for football. New York turned it over. |
 | Sunday 27 December 2026 | **[Song 2](../stories/song-2-blur.md)** | Blur | It was meant as a joke. The label loved it. |

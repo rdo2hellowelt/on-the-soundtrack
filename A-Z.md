@@ -21,6 +21,7 @@
 
 ## B
 
+- **[bad guy](stories/bad-guy-billie-eilish.md)** · Billie Eilish · *Emmy's 6:45*
 - **[Baker Street](stories/baker-street-gerry-rafferty.md)** · Gerry Rafferty · *Emmy's 6:45*
 - **[Barbara Ann](stories/barbara-ann-the-beach-boys.md)** · The Beach Boys · *Emmy's 6:45*
 - **[Because the Night](stories/because-the-night-patti-smith-group.md)** · Patti Smith Group · *Emmy's 6:45*
@@ -36,6 +37,7 @@
 
 ## C
 
+- **[Cantaloop (Flip Fantasia)](stories/cantaloop-flip-fantasia-us3.md)** · Us3 · *Emmy's 6:45*
 - **[Cars](stories/cars-gary-numan.md)** · Gary Numan · *Emmy's 6:45*
 - **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
@@ -114,6 +116,7 @@
 
 ## J
 
+- **[Johnny B. Goode](stories/johnny-b-goode-chuck-berry.md)** · Chuck Berry · *Emmy's 6:45*
 - **[Jolene](stories/jolene-dolly-parton.md)** · Dolly Parton · *Emmy's 6:45*
 
 ## K
@@ -163,6 +166,7 @@
 ## O
 
 - **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
+- **[Oh Yeah](stories/oh-yeah-yello.md)** · Yello · *Emmy's 6:45*
 - **[Old Town Road](stories/old-town-road-lil-nas-x.md)** · Lil Nas X · *Emmy's 6:45*
 - **[On the Road Again](stories/on-the-road-again-willie-nelson.md)** · Willie Nelson · *Emmy's 6:45*
 - **[Once in a Lifetime](stories/once-in-a-lifetime-talking-heads.md)** · Talking Heads · *Emmy's 6:45*
@@ -225,6 +229,7 @@
 - **[Take Five](stories/take-five-the-dave-brubeck-quartet.md)** · The Dave Brubeck Quartet · *Emmy's 6:45*
 - **[Take Me Home, Country Roads](stories/take-me-home-country-roads-john-denver.md)** · John Denver · *Emmy's 6:45*
 - **[Take On Me](stories/take-on-me-a-ha.md)** · a-ha · *Emmy's 6:45*
+- **[Take the 'A' Train](stories/take-the-a-train-duke-ellington.md)** · Duke Ellington · *Emmy's 6:45*
 - **[Talk Talk: How “Happiness is Easy” is Easy](features/2026-02-27_talk-talk-how-happiness-is-easy-is-easy.md)** · *Long read*
 - **[Teenage Kicks](stories/teenage-kicks-the-undertones.md)** · The Undertones · *Emmy's 6:45*
 - **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*

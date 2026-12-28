@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Take the 'A' Train
+
+**Duke Ellington** · *1941 · Victor · US #11*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It was in the bin. Then it was the signature tune.
+
+### The story · Die Geschichte
+
+New York, early days of a long partnership. Duke Ellington explains to the composer Billy Strayhorn how to reach his place in Harlem by subway, and Strayhorn makes a tune out of the directions. Then he throws it away: too much like a Fletcher Henderson arrangement, he thinks. As Mercer Ellington, the Duke's son, told it, he found the pages in the rubbish and took them out again. The timing was good. A licensing dispute was keeping Ellington's own compositions off the radio, and the band urgently needed new ones. On 15 February 1941 they recorded „Take the 'A' Train“ for Victor, with Ray Nance on trumpet, and it stayed the orchestra's signature tune from then on.
+
+In K'Town there is one paper bin on platform 1. It is emptied at seven. Henry sits down beside it at a quarter to, just in case.
+
+**Emmy asks:** What did you rescue from the bin?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It was in the bin. Then it was the signature tune. |
+| **New York** | Ellington tells Strayhorn which subway to take. |
+| **The tune** | Strayhorn writes it down, then throws it away. |
+| **The rescue** | Mercer Ellington, the son, finds it in the rubbish. |
+| **K'Town · 6:45** | Paper bin, platform 1. Henry sits beside it. Waits. |
+| **Emmy's question** | What did you rescue from the bin? |
+
+### Auf Deutsch
+
+Duke Ellington beschrieb Billy Strayhorn den Weg zu sich nach Harlem mit der U-Bahn, und Strayhorn machte daraus ein Stück. Dann warf er es weg, es klang ihm zu sehr nach Fletcher Henderson. Ellingtons Sohn Mercer holte es nach eigener Erzählung wieder aus dem Müll, und es wurde die Erkennungsmelodie des Orchesters. In K'Town wird der Papierkorb auf Gleis 1 um sieben geleert. Henry sitzt ab Viertel vor daneben, für alle Fälle.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Take the 'A' Train |
+| **Band** | Duke Ellington |
+| **Released · Erschienen** | 1941 |
+| **In short · Kurz** | It was in the bin. Then it was the signature tune. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Oh Yeah
+
+**Yello** · *1985 · Mercury · US #51*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He had brought lyrics. Two words were enough.
+
+### The story · Die Geschichte
+
+Switzerland, mid-eighties. Boris Blank, one half of Yello, has finished a piece of music. Dieter Meier, the other half, arrives with ideas for the words and is not at all taken with the tune. Blank asks him to forget the ideas and picture himself somewhere warm, as the King of Tonga, with nothing whatever to do. Meier says two words. Blank tells him they have it. „Oh Yeah“ came out in 1985, and a year later John Hughes used it in „Ferris Bueller's Day Off“, for the moment the red Ferrari appears. It has hardly been out of work since.
+
+In K'Town a garage door goes up at a quarter to seven, slowly, all the way. Behind it stands a lawnmower, freshly washed. Henry looks at it for exactly as long as it deserves.
+
+**Emmy asks:** When were two words enough for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He had brought lyrics. Two words were enough. |
+| **Switzerland · Yello** | Boris Blank has the music. Dieter Meier has ideas. |
+| **The instruction** | Imagine it is warm and you are a king. |
+| **The take** | Meier says two words. Blank: we have it. |
+| **K'Town · 6:45** | A garage door goes up. One lawnmower. Henry nods. |
+| **Emmy's question** | When were two words enough for you? |
+
+### Auf Deutsch
+
+Dieter Meier von Yello kam mit Ideen für einen Text ins Studio. Boris Blank bat ihn, sich lieber vorzustellen, es sei warm und er sei der König von Tonga. Meier sagte zwei Wörter, und das war es. Ein Jahr nach Erscheinen lief „Oh Yeah“ in „Ferris macht blau“, als der rote Ferrari auftaucht. In K'Town geht ein Garagentor auf, dahinter steht ein frisch gewaschener Rasenmäher. Henry schaut ihn so lange an, wie er es verdient.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Oh Yeah |
+| **Band** | Yello |
+| **Album** | Stella |
+| **Released · Erschienen** | 1985 |
+| **In short · Kurz** | He had brought lyrics. Two words were enough. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Johnny B. Goode
+
+**Chuck Berry** · *1958 · Chess · US #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One rock 'n' roll single has left the solar system.
+
+### The story · Die Geschichte
+
+United States, 1977. Two Voyager probes are getting ready to leave, and each carries a golden record with music from Earth, in case anybody out there owns a turntable. Carl Sagan's team wants Chuck Berry on it. The folklorist Alan Lomax objects: rock music is adolescent. Sagan replies that there are a lot of adolescents on the planet. So „Johnny B. Goode“, a Chess single from 1958, travels on the same record as Mozart and Louis Armstrong. Both probes have since reached interstellar space. Nobody has asked for it back.
+
+In K'Town it is still dark over the allotments at a quarter to seven. Henry stops at the garden gate and looks up, rather longer than usual. Then he goes in to breakfast.
+
+**Emmy asks:** Which single would you send into space?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One rock 'n' roll single has left the solar system. |
+| **1977** | Two space probes. On each a gold-plated record. |
+| **The objection** | Alan Lomax finds rock music too adolescent. |
+| **Carl Sagan's answer** | There are a lot of adolescents on the planet. |
+| **K'Town · 6:45** | Still dark over the allotments. Henry looks up. For a while. |
+| **Emmy's question** | Which single would you send into space? |
+
+### Auf Deutsch
+
+1977 flogen zwei Voyager-Sonden los, jede mit einer goldenen Schallplatte voller Musik von der Erde. Alan Lomax fand Rockmusik zu halbstark dafür. Carl Sagan antwortete, es gebe eine Menge Halbstarke auf dem Planeten, und so flog „Johnny B. Goode“ mit, zusammen mit Mozart und Louis Armstrong. Beide Sonden sind inzwischen im interstellaren Raum. In K'Town bleibt Henry am Gartentor stehen und schaut nach oben, länger als sonst.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Johnny B. Goode |
+| **Band** | Chuck Berry |
+| **Released · Erschienen** | 1958 |
+| **In short · Kurz** | One rock 'n' roll single has left the solar system. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Cantaloop (Flip Fantasia)
+
+**Us3** · *1992 · Blue Note · US #9*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He expected a lawsuit. He left with the keys.
+
+### The story · Die Geschichte
+
+Britain, early nineties. Geoff Wilkinson has put out a small hip-hop single that borrows from an old Blue Note record by the guitarist Grant Green. Then the record company summons him to a meeting, and he goes in wondering whether he is about to be sued. He is not. He comes away with a record deal and permission to sample the Blue Note archive. Out of the cupboard comes „Cantaloupe Island“ by Herbie Hancock, from 1964. As „Cantaloop“ it went to number 9 in America, and the album became the first in Blue Note's history to go platinum.
+
+In K'Town, at a quarter to seven, Henry is discovered in front of the larder. There is a pause. Then somebody opens the door a little wider and goes back to the coffee.
+
+**Emmy asks:** When did trouble turn out to be an invitation?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He expected a lawsuit. He left with the keys. |
+| **Britain · early nineties** | A small hip-hop single borrows from Blue Note. |
+| **The summons** | The record company calls. Geoff Wilkinson is nervous. |
+| **The meeting** | No lawsuit. Instead: help yourself to the archive. |
+| **K'Town · 6:45** | Henry, caught at the larder. The door is left open. |
+| **Emmy's question** | When did trouble turn out to be an invitation? |
+
+### Auf Deutsch
+
+Geoff Wilkinson hatte für eine kleine Single eine alte Blue-Note-Platte gesampelt, dann bestellte ihn die Plattenfirma ein. Er rechnete mit einer Klage und bekam stattdessen einen Vertrag und Zugang zum Archiv. Daraus wurde „Cantaloop“ mit Herbie Hancocks „Cantaloupe Island“ von 1964, Platz 9 in den USA. In K'Town wird Henry vor der Speisekammer erwischt. Kurze Pause, dann macht jemand die Tür etwas weiter auf.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Cantaloop (Flip Fantasia) |
+| **Band** | Us3 |
+| **Album** | Hand on the Torch |
+| **Released · Erschienen** | 1992 |
+| **In short · Kurz** | He expected a lawsuit. He left with the keys. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ bad guy
+
+**Billie Eilish** · *2019 · Darkroom / Interscope · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Listen to the chorus. You may now cross.
+
+### The story · Die Geschichte
+
+Sydney, February 2017. Billie Eilish is fifteen, in town for a festival, and waiting at a pedestrian crossing. The signal changes and makes its quick little rattle. She likes it, takes out her phone and records it. Later her brother and producer Finneas adjusts the recording and builds it into the beat of a chorus. The song is „bad guy“. In 2019 it went to number 1 in America, and it won the Grammy for Record of the Year. The traffic light did not attend.
+
+In K'Town the light at the bakery is red. It is a quarter to seven and there is no car in any direction. Henry sits down and waits for green, because that is how it is done here.
+
+**Emmy asks:** Which street sound would you record?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Listen to the chorus. You may now cross. |
+| **Sydney · 2017** | Billie Eilish, fifteen, waits at a crossing. |
+| **The green light** | The signal starts to rattle. She records it on her phone. |
+| **Back home** | Her brother Finneas puts it into the beat of a chorus. |
+| **K'Town · 6:45** | Red light. No car anywhere. Henry waits. |
+| **Emmy's question** | Which street sound would you record? |
+
+### Auf Deutsch
+
+Billie Eilish stand 2017 in Sydney an einer Fußgängerampel, mochte das Geräusch bei Grün und nahm es mit dem Handy auf. Ihr Bruder Finneas baute es in den Beat des Refrains von „bad guy“ ein, 2019 Nummer 1 in den USA. In K'Town ist die Ampel an der Bäckerei rot, weit und breit kein Auto. Henry setzt sich und wartet auf Grün.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | bad guy |
+| **Band** | Billie Eilish |
+| **Album** | When We All Fall Asleep, Where Do We Go? |
+| **Released · Erschienen** | 2019 |
+| **In short · Kurz** | Listen to the chorus. You may now cross. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Wichita Lineman
 
 **Glen Campbell** · *1968 · Capitol · US #3*
