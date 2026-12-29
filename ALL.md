@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ You Really Got Me
+
+**The Kinks** · *1964 · Pye · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A small green amplifier. And a razor blade.
+
+### The story · Die Geschichte
+
+North London, 1964. Ray Davies works out a riff on the piano in his parents' front room. His brother Dave plays it on guitar, through a cheap little Elpico amplifier known as „little green“, whose loudspeaker he has cut up with a razor blade. It snarls beautifully. The first recording does not: too slow, too much echo. The Kinks have had two singles that went nowhere, and the record company, Pye, is not keen to pay for another session. The band insists, the song is recorded again, and in September „You Really Got Me“ is number one in Britain.
+
+In K'Town the kitchen radio has had a rattle since it fell off the windowsill. Somebody offered to repair it. Henry lay down in front of it and stayed there. The rattle stays too.
+
+**Emmy asks:** What sounds better since it broke?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A small green amplifier. And a razor blade. |
+| **North London · 1964** | Ray Davies finds a riff on the front room piano. |
+| **Little green** | Brother Dave takes a razor to his loudspeaker. |
+| **The first recording** | Too slow, too much echo. The band wants another go. |
+| **K'Town · 6:45** | The kitchen radio rattles. Henry approves of the rattle. |
+| **Emmy's question** | What sounds better since it broke? |
+
+### Auf Deutsch
+
+London, 1964. Dave Davies von den Kinks schnitt mit einer Rasierklinge in den Lautsprecher seines billigen kleinen Verstärkers, und der fing an zu knurren. Die erste Aufnahme von „You Really Got Me“ war der Band zu langsam und zu hallig, sie bestand auf einer zweiten. Die kam in Großbritannien auf Platz eins. In K'Town scheppert das Küchenradio seit seinem Sturz von der Fensterbank. Henry liegt davor, und so bleibt es.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | You Really Got Me |
+| **Band** | The Kinks |
+| **Album** | Kinks |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | A small green amplifier. And a razor blade. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ The Twist
+
+**Chubby Checker** · *1960 · Parkway · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He heard his own record on the radio. It wasn't.
+
+### The story · Die Geschichte
+
+Philadelphia, 1960. Ernest Evans plucks chickens at Fresh Farm Poultry and does impressions of famous singers. When Dick Clark's wife Barbara hears his Fats Domino, she names him Chubby Checker. Say both names slowly and you'll see it. Under the new one he records „The Twist“, until then a B-side by Hank Ballard. The new version is so close to the old one that Ballard, floating in a swimming pool in Florida, hears it on the radio and thinks: that's me. It wasn't. The record went to number one in September 1960, and the same recording went back there in January 1962.
+
+In K'Town Henry passes the dark window of the record shop at a quarter to seven and meets a pug of about his age. They look at each other for some time. Both are too polite to go first.
+
+**Emmy asks:** Who have you been mistaken for lately?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He heard his own record on the radio. It wasn't. |
+| **The B-side** | Hank Ballard's dance tune is the back of a single. |
+| **Philadelphia · 1960** | Ernest Evans plucks chickens and does impressions. |
+| **Florida, in a pool** | Ballard hears the radio. „I thought it was me.“ |
+| **K'Town · 6:45** | A pug in the shop window. Henry greets him politely. |
+| **Emmy's question** | Who have you been mistaken for lately? |
+
+### Auf Deutsch
+
+Philadelphia, 1960. Ernest Evans rupfte Hühner und machte Sänger nach. Dick Clarks Frau Barbara hörte seinen Fats Domino und taufte ihn Chubby Checker. Unter diesem Namen nahm er „The Twist“ auf, eine B-Seite von Hank Ballard. Der hörte es in Florida im Schwimmbecken aus dem Radio und dachte, das sei er selbst. Dieselbe Aufnahme war 1960 und noch einmal 1962 auf Platz eins. In K'Town trifft Henry im dunklen Schaufenster einen Mops in seinem Alter. Beide sind zu höflich, zuerst weiterzugehen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | The Twist |
+| **Band** | Chubby Checker |
+| **Released · Erschienen** | 1960 |
+| **In short · Kurz** | He heard his own record on the radio. It wasn't. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hey Ya!
+
+**OutKast** · *2003 · Arista · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A number one hit gave bad advice on photography.
+
+### The story · Die Geschichte
+
+United States, February 2004. OutKast's „Hey Ya!“ has been to number one, and half the country is dancing as if it were drying an instant photo. Polaroid feels obliged to explain on its website that this does not help. The picture develops behind a clear window and never touches the air, so waving it about has no effect, and may even damage it. The habit goes back to older film that really did come out damp. The company wasn't really cross, mind you: it sponsored parties for the band, and its cameras turned up on stage.
+
+In K'Town somebody takes an instant photo on platform 1 and lays it flat on the bench, as instructed. First there is fog, then a bench, then two ears. Henry waits for himself with great patience.
+
+**Emmy asks:** What do you still shake for no reason at all?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A number one hit gave bad advice on photography. |
+| **Winter 2003/04** | America dances as if drying an instant photo. |
+| **February 2004** | Polaroid clears its throat: please don't shake them. |
+| **The reason** | The picture is sealed. It never touches the air. |
+| **K'Town · 6:45** | One instant photo, unshaken. Henry slowly appears. |
+| **Emmy's question** | What do you still shake for no reason at all? |
+
+### Auf Deutsch
+
+„Hey Ya!“ von OutKast war in Amerika auf Platz eins, und alle tanzten, als müssten sie ein Sofortbild trocknen. Im Februar 2004 erklärte Polaroid: Schütteln bringt nichts, das Bild kommt gar nicht an die Luft, und es kann sogar Schaden nehmen. Die Kameras waren trotzdem mit auf der Bühne. In K'Town liegt ein Sofortbild flach auf der Bank an Gleis 1. Erst Nebel, dann zwei Ohren, dann Henry.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hey Ya! |
+| **Band** | OutKast |
+| **Album** | Speakerboxxx/The Love Below |
+| **Released · Erschienen** | 2003 |
+| **In short · Kurz** | A number one hit gave bad advice on photography. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Chan Chan
+
+**Buena Vista Social Club** · *1997 · World Circuit*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Two guests never arrived. So they made another record.
+
+### The story · Die Geschichte
+
+Havana, March 1996. The plan is an album with Cuban musicians and two guests from Mali. The visas do not arrive in time, and neither do the guests. So the studio fills with veterans of Cuban song instead, with Ry Cooder producing, and they make a different record: „Buena Vista Social Club“. It opens with „Chan Chan“ by Compay Segundo, who was born in 1907. He used to say he hadn't composed the tune at all. He had dreamt it. The album won a Grammy.
+
+In K'Town the breakfast table is laid for two visitors whose train isn't coming today. Henry looks at the empty chairs, chooses the one with the cushion, and that settles it.
+
+**Emmy asks:** Which plan went wrong in the best possible way?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Two guests never arrived. So they made another record. |
+| **Havana · March 1996** | The plan: Cuban musicians and two guests from Mali. |
+| **The snag** | The visas do not come. Nor do the guests. |
+| **Instead** | Veterans of Cuban song. One of them born in 1907. |
+| **K'Town · 6:45** | Table laid for two more. Henry takes a chair. |
+| **Emmy's question** | Which plan went wrong in the best possible way? |
+
+### Auf Deutsch
+
+Havanna, März 1996. Geplant war eine Platte mit kubanischen Musikern und zwei Gästen aus Mali, doch deren Visa kamen nicht rechtzeitig. Also nahmen Veteranen der kubanischen Musik ein anderes Album auf: „Buena Vista Social Club“. Es beginnt mit „Chan Chan“ von Compay Segundo, Jahrgang 1907, der sagte, er habe die Melodie nicht komponiert, sondern geträumt. In K'Town ist für zwei Gäste gedeckt, deren Zug heute nicht kommt. Henry nimmt den Stuhl mit dem Kissen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Chan Chan |
+| **Band** | Buena Vista Social Club |
+| **Album** | Buena Vista Social Club |
+| **Released · Erschienen** | 1997 |
+| **In short · Kurz** | Two guests never arrived. So they made another record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Born to Be Wild
+
+**Steppenwolf** · *1968 · Dunhill · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The music was only meant to keep the editor company.
+
+### The story · Die Geschichte
+
+Mars Bonfire has a song that several publishers have turned down. His brother Jerry happens to be the drummer in Steppenwolf, and in the summer of 1968 „Born to Be Wild“ climbs to number two in America. Then comes a film with two motorcycles. The editor of „Easy Rider“, Donn Cambern, lays rock 'n' roll records under the footage while he works, purely as a stopgap. Peter Fonda would have liked a new score from Crosby, Stills & Nash. In the end they licensed the records Cambern had been using. The cameraman, László Kovács, remembered a bill of a million dollars, about three times what the rest of the shoot had cost.
+
+In K'Town a moped with a sidecar crosses the station square at a quarter to seven, at the speed of a milk float. The sidecar was only borrowed for a weekend, some years ago. Henry sits in it, ears in the wind, looking straight ahead.
+
+**Emmy asks:** What was only temporary and is still there?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The music was only meant to keep the editor company. |
+| **The song** | Several publishers pass. His brother's band says yes. |
+| **The cutting room** | Donn Cambern edits Easy Rider to rock 'n' roll records. |
+| **The new score** | It was planned. The records stayed. |
+| **K'Town · 6:45** | One moped, one sidecar. Henry, ears in the wind. |
+| **Emmy's question** | What was only temporary and is still there? |
+
+### Auf Deutsch
+
+Mehrere Verlage wollten das Lied nicht, dann nahm es die Band, in der der Bruder des Autors trommelte: Steppenwolf. Beim Schnitt von „Easy Rider“ legte Donn Cambern Rockplatten unter die Bilder, nur vorläufig. Eine neue Filmmusik war geplant, am Ende kaufte man die Rechte an den Platten. In K'Town fährt morgens ein Moped mit Beiwagen über den Bahnhofsplatz. Der Beiwagen war nur für ein Wochenende geliehen, vor Jahren. Henry sitzt drin, die Ohren im Wind.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Born to Be Wild |
+| **Band** | Steppenwolf |
+| **Album** | Steppenwolf |
+| **Released · Erschienen** | 1968 |
+| **In short · Kurz** | The music was only meant to keep the editor company. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Take the 'A' Train
 
 **Duke Ellington** · *1941 · Victor · US #11*

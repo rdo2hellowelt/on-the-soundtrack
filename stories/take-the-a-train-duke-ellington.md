@@ -59,4 +59,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Oh Yeah · Yello](oh-yeah-yello.md) →
+**Read on · Weiterlesen:** ← [Born to Be Wild · Steppenwolf](born-to-be-wild-steppenwolf.md) · [📖 Contents · Inhalt](../README.md) · [Oh Yeah · Yello](oh-yeah-yello.md) →

@@ -34,6 +34,7 @@
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
 | **Booker T. & the M.G.'s** | [Green Onions](../stories/green-onions-booker-t-the-m-g-s.md) |
 | **Brenda Lee** | [Rockin' Around the Christmas Tree](../stories/rockin-around-the-christmas-tree-brenda-lee.md) |
+| **Buena Vista Social Club** | [Chan Chan](../stories/chan-chan-buena-vista-social-club.md) |
 | **The Buggles** | [Video Killed the Radio Star](../stories/video-killed-the-radio-star-the-buggles.md) |
 | **Carl Douglas** | [Kung Fu Fighting](../stories/kung-fu-fighting-carl-douglas.md) |
 | **Carl Perkins** | [Blue Suede Shoes](../stories/blue-suede-shoes-carl-perkins.md) |
@@ -41,6 +42,7 @@
 | **The Champs** | [Tequila](../stories/tequila-the-champs.md) |
 | **Chic** | [Le Freak](../stories/le-freak-chic.md) |
 | **Chris Rea** | [Driving Home for Christmas](../stories/driving-home-for-christmas-chris-rea.md) |
+| **Chubby Checker** | [The Twist](../stories/the-twist-chubby-checker.md) |
 | **Chuck Berry** | [Johnny B. Goode](../stories/johnny-b-goode-chuck-berry.md) |
 | **The Clash** | [Rock the Casbah](../stories/rock-the-casbah-the-clash.md) |
 | **Coolio** | [Gangsta's Paradise](../stories/gangsta-s-paradise-coolio.md) |
@@ -95,7 +97,7 @@
 | **Kate Bush** | [Wuthering Heights](../stories/wuthering-heights-kate-bush.md) · [Running Up That Hill](../stories/running-up-that-hill-kate-bush.md) |
 | **Kim Carnes** | [Bette Davis Eyes](../stories/bette-davis-eyes-kim-carnes.md) |
 | **The Kingsmen** | [Louie Louie](../stories/louie-louie-the-kingsmen.md) |
-| **The Kinks** | [Lola](../stories/lola-the-kinks.md) |
+| **The Kinks** | [Lola](../stories/lola-the-kinks.md) · [You Really Got Me](../stories/you-really-got-me-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
 | **Kyu Sakamoto** | [Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md) |
 | **Led Zeppelin** | [When the Levee Breaks](../stories/when-the-levee-breaks-led-zeppelin.md) |
@@ -131,6 +133,7 @@
 | **Nirvana** | [Smells Like Teen Spirit](../stories/smells-like-teen-spirit-nirvana.md) |
 | **Norman Greenbaum** | [Spirit in the Sky](../stories/spirit-in-the-sky-norman-greenbaum.md) |
 | **Otis Redding** | [(Sittin' On) The Dock of the Bay](../stories/sittin-on-the-dock-of-the-bay-otis-redding.md) |
+| **OutKast** | [Hey Ya!](../stories/hey-ya-outkast.md) |
 | **Patsy Cline** | [Crazy](../stories/crazy-patsy-cline.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
 | **Peter Gabriel** | [Sledgehammer](../stories/sledgehammer-peter-gabriel.md) |
@@ -160,6 +163,7 @@
 | **Soft Cell** | [Tainted Love](../stories/tainted-love-soft-cell.md) |
 | **Stan Getz & João Gilberto** | [The Girl from Ipanema](../stories/the-girl-from-ipanema-stan-getz-joao-gilberto.md) |
 | **Stealers Wheel** | [Stuck in the Middle with You](../stories/stuck-in-the-middle-with-you-stealers-wheel.md) |
+| **Steppenwolf** | [Born to Be Wild](../stories/born-to-be-wild-steppenwolf.md) |
 | **Stevie Wonder** | [Superstition](../stories/superstition-stevie-wonder.md) |
 | **The Sugarhill Gang** | [Rapper's Delight](../stories/rapper-s-delight-the-sugarhill-gang.md) |
 | **Survivor** | [Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md) |

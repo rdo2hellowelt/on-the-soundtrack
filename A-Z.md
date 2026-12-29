@@ -33,6 +33,7 @@
 - **[Blueberry Hill](stories/blueberry-hill-fats-domino.md)** · Fats Domino · *Emmy's 6:45*
 - **[Bohemian Rhapsody](stories/bohemian-rhapsody-queen.md)** · Queen · *Emmy's 6:45*
 - **[Born Slippy .NUXX](stories/born-slippy-nuxx-underworld.md)** · Underworld · *Emmy's 6:45*
+- **[Born to Be Wild](stories/born-to-be-wild-steppenwolf.md)** · Steppenwolf · *Emmy's 6:45*
 - **[The Brilliance of Marvin Gaye’s ‘What’s Going On’](features/2026-10-04_the-brilliance-of-marvin-gayes-what-s-going-on.md)** · *Long read*
 
 ## C
@@ -40,6 +41,7 @@
 - **[Cantaloop (Flip Fantasia)](stories/cantaloop-flip-fantasia-us3.md)** · Us3 · *Emmy's 6:45*
 - **[Cars](stories/cars-gary-numan.md)** · Gary Numan · *Emmy's 6:45*
 - **[The Chain](stories/the-chain-fleetwood-mac.md)** · Fleetwood Mac · *Emmy's 6:45*
+- **[Chan Chan](stories/chan-chan-buena-vista-social-club.md)** · Buena Vista Social Club · *Emmy's 6:45*
 - **[Chattanooga Choo Choo](stories/chattanooga-choo-choo-glenn-miller-and-his-orchestra.md)** · Glenn Miller and His Orchestra · *Emmy's 6:45*
 - **[The Christmas Song](stories/the-christmas-song-nat-king-cole.md)** · Nat King Cole · *Emmy's 6:45*
 - **[City of New Orleans](episodes/2026-11/2026-11-26_03_city-of-new-orleans.md)** · Arlo Guthrie · *Emmy's 6:45*
@@ -92,6 +94,7 @@
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Heroes](stories/heroes-david-bowie.md)** · David Bowie · *Emmy's 6:45*
 - **[Hey Jude](stories/hey-jude-the-beatles.md)** · The Beatles · *Emmy's 6:45*
+- **[Hey Ya!](stories/hey-ya-outkast.md)** · OutKast · *Emmy's 6:45*
 - **[Homeward Bound](stories/homeward-bound-simon-garfunkel.md)** · Simon & Garfunkel · *Emmy's 6:45*
 - **[Hooked on a Feeling](stories/hooked-on-a-feeling-blue-swede.md)** · Blue Swede · *Emmy's 6:45*
 - **[Hound Dog](stories/hound-dog-big-mama-thornton.md)** · Big Mama Thornton · *Emmy's 6:45*
@@ -242,6 +245,7 @@
 - **[Trans-Europa Express](stories/trans-europa-express-kraftwerk.md)** · Kraftwerk · *Emmy's 6:45*
 - **[Tubular Bells](stories/tubular-bells-mike-oldfield.md)** · Mike Oldfield · *Emmy's 6:45*
 - **[Tutti Frutti](stories/tutti-frutti-little-richard.md)** · Little Richard · *Emmy's 6:45*
+- **[The Twist](stories/the-twist-chubby-checker.md)** · Chubby Checker · *Emmy's 6:45*
 
 ## U
 
@@ -277,3 +281,4 @@
 ## Y
 
 - **[Yesterday](stories/yesterday-the-beatles.md)** · The Beatles · *Emmy's 6:45*
+- **[You Really Got Me](stories/you-really-got-me-the-kinks.md)** · The Kinks · *Emmy's 6:45*

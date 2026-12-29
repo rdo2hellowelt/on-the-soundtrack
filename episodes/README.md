@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Tuesday 29 December 2026 | **[You Really Got Me](../stories/you-really-got-me-the-kinks.md)** | The Kinks | A small green amplifier. And a razor blade. |
+| Tuesday 29 December 2026 | **[The Twist](../stories/the-twist-chubby-checker.md)** | Chubby Checker | He heard his own record on the radio. It wasn't. |
+| Tuesday 29 December 2026 | **[Hey Ya!](../stories/hey-ya-outkast.md)** | OutKast | A number one hit gave bad advice on photography. |
+| Tuesday 29 December 2026 | **[Chan Chan](../stories/chan-chan-buena-vista-social-club.md)** | Buena Vista Social Club | Two guests never arrived. So they made another record. |
+| Tuesday 29 December 2026 | **[Born to Be Wild](../stories/born-to-be-wild-steppenwolf.md)** | Steppenwolf | The music was only meant to keep the editor company. |
 | Monday 28 December 2026 | **[Take the 'A' Train](../stories/take-the-a-train-duke-ellington.md)** | Duke Ellington | It was in the bin. Then it was the signature tune. |
 | Monday 28 December 2026 | **[Oh Yeah](../stories/oh-yeah-yello.md)** | Yello | He had brought lyrics. Two words were enough. |
 | Monday 28 December 2026 | **[Johnny B. Goode](../stories/johnny-b-goode-chuck-berry.md)** | Chuck Berry | One rock 'n' roll single has left the solar system. |

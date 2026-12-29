@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [You Really Got Me · The Kinks](stories/you-really-got-me-the-kinks.md) · *1964 · Pye · UK #1*
+- [The Twist · Chubby Checker](stories/the-twist-chubby-checker.md) · *1960 · Parkway · US #1*
+- [Hey Ya! · OutKast](stories/hey-ya-outkast.md) · *2003 · Arista · US #1*
+- [Chan Chan · Buena Vista Social Club](stories/chan-chan-buena-vista-social-club.md) · *1997 · World Circuit*
+- [Born to Be Wild · Steppenwolf](stories/born-to-be-wild-steppenwolf.md) · *1968 · Dunhill · US #2*
 - [Take the 'A' Train · Duke Ellington](stories/take-the-a-train-duke-ellington.md) · *1941 · Victor · US #11*
 - [Oh Yeah · Yello](stories/oh-yeah-yello.md) · *1985 · Mercury · US #51*
 - [Johnny B. Goode · Chuck Berry](stories/johnny-b-goode-chuck-berry.md) · *1958 · Chess · US #8*
