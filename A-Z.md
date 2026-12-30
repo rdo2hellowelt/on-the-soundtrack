@@ -14,6 +14,7 @@
 - **[Ain't No Sunshine](stories/ain-t-no-sunshine-bill-withers.md)** · Bill Withers · *Emmy's 6:45*
 - **[All Along the Watchtower](stories/all-along-the-watchtower-jimi-hendrix.md)** · Jimi Hendrix · *Emmy's 6:45*
 - **[Always Look on the Bright Side of Life](stories/always-look-on-the-bright-side-of-life-monty-python.md)** · Monty Python · *Emmy's 6:45*
+- **[Always on My Mind](stories/always-on-my-mind-pet-shop-boys.md)** · Pet Shop Boys · *Emmy's 6:45*
 - **[Amen, Brother](stories/amen-brother-the-winstons.md)** · The Winstons · *Emmy's 6:45*
 - **[Around the World](stories/around-the-world-daft-punk.md)** · Daft Punk · *Emmy's 6:45*
 - **[Auld Lang Syne](stories/auld-lang-syne-guy-lombardo.md)** · Guy Lombardo · *Emmy's 6:45*
@@ -53,6 +54,7 @@
 ## D
 
 - **[Da Da Da](stories/da-da-da-trio.md)** · Trio · *Emmy's 6:45*
+- **[Doctor Who Theme](stories/doctor-who-theme-delia-derbyshire.md)** · Delia Derbyshire · *Emmy's 6:45*
 - **[Dominique](stories/dominique-the-singing-nun.md)** · The Singing Nun · *Emmy's 6:45*
 - **[Don't Stop Believin'](stories/don-t-stop-believin-journey.md)** · Journey · *Emmy's 6:45*
 - **[Don't Worry, Be Happy](stories/don-t-worry-be-happy-bobby-mcferrin.md)** · Bobby McFerrin · *Emmy's 6:45*
@@ -66,6 +68,7 @@
 
 - **[Electric Avenue](stories/electric-avenue-eddy-grant.md)** · Eddy Grant · *Emmy's 6:45*
 - **[Enjoy the Silence](stories/enjoy-the-silence-depeche-mode.md)** · Depeche Mode · *Emmy's 6:45*
+- **[Escape (The Piña Colada Song)](stories/escape-the-pina-colada-song-rupert-holmes.md)** · Rupert Holmes · *Emmy's 6:45*
 - **[Everybody's Talkin'](stories/everybody-s-talkin-harry-nilsson.md)** · Harry Nilsson · *Emmy's 6:45*
 - **[Eye of the Tiger](stories/eye-of-the-tiger-survivor.md)** · Survivor · *Emmy's 6:45*
 
@@ -168,6 +171,7 @@
 
 ## O
 
+- **[O Superman](stories/o-superman-laurie-anderson.md)** · Laurie Anderson · *Emmy's 6:45*
 - **[Ode to Billie Joe](stories/ode-to-billie-joe-bobbie-gentry.md)** · Bobbie Gentry · *Emmy's 6:45*
 - **[Oh Yeah](stories/oh-yeah-yello.md)** · Yello · *Emmy's 6:45*
 - **[Old Town Road](stories/old-town-road-lil-nas-x.md)** · Lil Nas X · *Emmy's 6:45*
@@ -266,6 +270,7 @@
 - **[Waterloo](stories/waterloo-abba.md)** · ABBA · *Emmy's 6:45*
 - **[Werewolves of London](stories/werewolves-of-london-warren-zevon.md)** · Warren Zevon · *Emmy's 6:45*
 - **[What a Wonderful World](stories/what-a-wonderful-world-louis-armstrong.md)** · Louis Armstrong · *Emmy's 6:45*
+- **[What'd I Say](stories/what-d-i-say-ray-charles.md)** · Ray Charles · *Emmy's 6:45*
 - **[When the Levee Breaks](stories/when-the-levee-breaks-led-zeppelin.md)** · Led Zeppelin · *Emmy's 6:45*
 - **[Where Is My Mind?](stories/where-is-my-mind-pixies.md)** · Pixies · *Emmy's 6:45*
 - **[White Christmas](stories/white-christmas-bing-crosby.md)** · Bing Crosby · *Emmy's 6:45*

@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Wednesday 30 December 2026 | **[What'd I Say](../stories/what-d-i-say-ray-charles.md)** | Ray Charles | No songs left. Twelve minutes to go. |
+| Wednesday 30 December 2026 | **[O Superman](../stories/o-superman-laurie-anderson.md)** | Laurie Anderson | Eight minutes long. Made in a hallway. |
+| Wednesday 30 December 2026 | **[Escape (The Piña Colada Song)](../stories/escape-the-pina-colada-song-rupert-holmes.md)** | Rupert Holmes | It nearly was a song about Humphrey Bogart. |
+| Wednesday 30 December 2026 | **[Doctor Who Theme](../stories/doctor-who-theme-delia-derbyshire.md)** | Delia Derbyshire | No band. No synthesizer. Just tape and patience. |
+| Wednesday 30 December 2026 | **[Always on My Mind](../stories/always-on-my-mind-pet-shop-boys.md)** | Pet Shop Boys | It was only meant for one evening. |
 | Tuesday 29 December 2026 | **[You Really Got Me](../stories/you-really-got-me-the-kinks.md)** | The Kinks | A small green amplifier. And a razor blade. |
 | Tuesday 29 December 2026 | **[The Twist](../stories/the-twist-chubby-checker.md)** | Chubby Checker | He heard his own record on the radio. It wasn't. |
 | Tuesday 29 December 2026 | **[Hey Ya!](../stories/hey-ya-outkast.md)** | OutKast | A number one hit gave bad advice on photography. |

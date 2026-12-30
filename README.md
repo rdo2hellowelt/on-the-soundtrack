@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [What'd I Say · Ray Charles](stories/what-d-i-say-ray-charles.md) · *1959 · Atlantic · US #6*
+- [O Superman · Laurie Anderson](stories/o-superman-laurie-anderson.md) · *1981 · One Ten Records · UK #2*
+- [Escape (The Piña Colada Song) · Rupert Holmes](stories/escape-the-pina-colada-song-rupert-holmes.md) · *1979 · Infinity · US #1*
+- [Doctor Who Theme · Delia Derbyshire](stories/doctor-who-theme-delia-derbyshire.md) · *1963 · Decca*
+- [Always on My Mind · Pet Shop Boys](stories/always-on-my-mind-pet-shop-boys.md) · *1987 · Parlophone · UK #1*
 - [You Really Got Me · The Kinks](stories/you-really-got-me-the-kinks.md) · *1964 · Pye · UK #1*
 - [The Twist · Chubby Checker](stories/the-twist-chubby-checker.md) · *1960 · Parkway · US #1*
 - [Hey Ya! · OutKast](stories/hey-ya-outkast.md) · *2003 · Arista · US #1*

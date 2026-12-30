@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [The Twist · Chubby Checker](the-twist-chubby-checker.md) →
+**Read on · Weiterlesen:** ← [Always on My Mind · Pet Shop Boys](always-on-my-mind-pet-shop-boys.md) · [📖 Contents · Inhalt](../README.md) · [The Twist · Chubby Checker](the-twist-chubby-checker.md) →

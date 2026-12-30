@@ -2,6 +2,239 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ What'd I Say
+
+**Ray Charles** · *1959 · Atlantic · US #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No songs left. Twelve minutes to go.
+
+### The story · Die Geschichte
+
+A dance somewhere in America, late 1958, well after midnight. Ray Charles and his band have played everything they know, and there are still twelve minutes on the clock. So he starts a riff on the electric piano and makes up the rest as he goes. He can feel the room bouncing. Soon he is on the telephone to Jerry Wexler at Atlantic Records, and on 18 February 1959 the band records it in New York in three or four takes. It is far too long for a single, so the engineer Tom Dowd cuts it into Part One and Part Two. Several radio stations ban it. It goes to number 6 in America regardless.
+
+In K'Town the train is twelve minutes late. Someone on platform 1 begins to tap on the timetable case. Henry sits beside it and listens to the end.
+
+**Emmy asks:** What did you make up just to fill the time?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No songs left. Twelve minutes to go. |
+| **On tour · late 1958** | Ray Charles has played everything he knows. |
+| **After midnight** | Twelve minutes left to fill. So he makes something up. |
+| **The dance floor** | He can feel the room bouncing and shaking. |
+| **K'Town · 6:45** | Twelve minutes to the train. Henry has no plan either. |
+| **Emmy's question** | What did you make up just to fill the time? |
+
+### Auf Deutsch
+
+Ende 1958 hatte Ray Charles nach Mitternacht alle Stücke gespielt und noch zwölf Minuten übrig. Also erfand er eins auf der Bühne, und der Saal bebte. Im Februar 1959 nahm er „What'd I Say“ in New York auf, in drei oder vier Anläufen, später Platz 6 in den USA. In K'Town hat der Zug zwölf Minuten Verspätung. Jemand klopft auf den Fahrplankasten, Henry hört bis zum Schluss zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | What'd I Say |
+| **Band** | Ray Charles |
+| **Album** | What'd I Say |
+| **Released · Erschienen** | 1959 |
+| **In short · Kurz** | No songs left. Twelve minutes to go. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ O Superman
+
+**Laurie Anderson** · *1981 · One Ten Records · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Eight minutes long. Made in a hallway.
+
+### The story · Die Geschichte
+
+New York, 1981. Laurie Anderson is a performance artist, and the quietest place in her apartment is the hallway, so that is where she records. The piece is over eight minutes long: one looped syllable, a vocoder and an idea borrowed from an aria by Jules Massenet. The tiny label One Ten presses a small number, and she wraps the records herself. Then John Peel plays it on BBC Radio 1, and a British distributor asks for 80,000 copies. That is a lot of wrapping paper. Warner Bros. takes over, and in October „O Superman“ is number 2 in the British charts.
+
+In K'Town there is one parcel on the counter of the post office, tied with proper string. Henry inspects the knot and finds nothing to complain about.
+
+**Emmy asks:** What did you make at home that travelled further than you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Eight minutes long. Made in a hallway. |
+| **New York · 1981** | Laurie Anderson records in her hallway. It's quiet there. |
+| **By hand** | A small pressing. She wraps the records herself. |
+| **Post from Britain** | John Peel plays it on the BBC. An order comes: 80,000. |
+| **K'Town · 6:45** | One parcel at the post office. Henry checks the string. |
+| **Emmy's question** | What did you make at home that travelled further than you? |
+
+### Auf Deutsch
+
+1981 nahm Laurie Anderson in New York ein Stück von über acht Minuten auf, im Flur ihrer Wohnung, weil es dort am ruhigsten war. Die Platten der kleinen Auflage packte sie selbst ein. Dann spielte John Peel es in der BBC, und aus England kam eine Bestellung über 80.000 Stück. „O Superman“ kam dort auf Platz 2. In K'Town liegt ein einziges Paket auf der Post, Henry prüft den Knoten.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | O Superman |
+| **Band** | Laurie Anderson |
+| **Album** | Big Science |
+| **Released · Erschienen** | 1981 |
+| **In short · Kurz** | Eight minutes long. Made in a hallway. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Escape (The Piña Colada Song)
+
+**Rupert Holmes** · *1979 · Infinity · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It nearly was a song about Humphrey Bogart.
+
+### The story · Die Geschichte
+
+A recording studio, 1979. Rupert Holmes has sixteen bars of a band he really likes, so he copies them end to end until he has a track of about five minutes. A small ad in The Village Voice gives him the story. Then he stands at the microphone, looks at a line about Humphrey Bogart and decides he has put quite enough film stars in his songs. He swaps the actor for a piña colada, a drink he has never had in his life. He sings it once. Later he tries again, properly, and cannot get the same spirit, so the first take stays. The song is called „Escape“, but people keep asking for the one with the cocktail, and the record company adds it in brackets. In December 1979 it is number 1 in America.
+
+In K'Town the kiosk serves filter coffee, black or with milk. No umbrellas. Henry has a bowl of water and looks quite content with it.
+
+**Emmy asks:** What did you change at the very last minute?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It nearly was a song about Humphrey Bogart. |
+| **The studio · 1979** | Sixteen good bars of tape, copied into five minutes. |
+| **At the microphone** | One film star too many. Out goes Bogart. |
+| **Seconds later** | In comes a cocktail he has never tasted. |
+| **K'Town · 6:45** | The kiosk has filter coffee. Henry has water. |
+| **Emmy's question** | What did you change at the very last minute? |
+
+### Auf Deutsch
+
+1979 stand Rupert Holmes schon am Mikrofon, als er Humphrey Bogart aus seinem Text strich und eine Piña Colada einsetzte, die er noch nie getrunken hatte. Er sang es einmal, und diese Aufnahme blieb. „Escape“ wurde im Dezember Nummer 1 in den USA, der Cocktail kam in Klammern dazu, weil alle danach fragten. In K'Town gibt es Filterkaffee, Henry nimmt Wasser.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Escape (The Piña Colada Song) |
+| **Band** | Rupert Holmes |
+| **Album** | Partners in Crime |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | It nearly was a song about Humphrey Bogart. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Doctor Who Theme
+
+**Delia Derbyshire** · *1963 · Decca*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> No band. No synthesizer. Just tape and patience.
+
+### The story · Die Geschichte
+
+London, 1963. The BBC needs a tune for a new programme about a traveller in time, and Ron Grainer writes one. At the BBC Radiophonic Workshop, Delia Derbyshire turns it into sound, with Dick Mills assisting. There is no band and no synthesizer. There is a plucked string, there are oscillators and filtered noise, all recorded on tape, sped up, slowed down, cut and spliced. In the end there are three tapes on three machines, and all the start buttons are pressed at once. The story goes that Grainer asked whether he had really written this. He wanted her to share the credit, but the BBC did not allow it. Her name appeared on the screen in 2013, for the fiftieth anniversary, twelve years after her death.
+
+In K'Town something hums on platform 1 this morning. It may be the lamp. Henry tilts his head and waits for a blue box, or a train.
+
+**Emmy asks:** Who did the work and wasn't on the label?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | No band. No synthesizer. Just tape and patience. |
+| **BBC · 1963** | Ron Grainer writes a tune for a new programme. |
+| **The workshop** | Delia Derbyshire builds it from a string and some noise. |
+| **Three machines** | Three tapes, three start buttons, all pressed at once. |
+| **K'Town · 6:45** | A strange hum on platform 1. Henry tilts his head. |
+| **Emmy's question** | Who did the work and wasn't on the label? |
+
+### Auf Deutsch
+
+1963 baute Delia Derbyshire bei der BBC die Titelmusik von „Doctor Who“, ohne Band und ohne Synthesizer: eine gezupfte Saite, Oszillatoren, Rauschen und viel geschnittenes Tonband. Der Komponist Ron Grainer wollte sie als Miturheberin nennen, die BBC ließ es nicht zu. Auf dem Bildschirm stand ihr Name erst 2013. In K'Town summt etwas auf Gleis 1, Henry legt den Kopf schief.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Doctor Who Theme |
+| **Band** | Delia Derbyshire |
+| **Released · Erschienen** | 1963 |
+| **In short · Kurz** | No band. No synthesizer. Just tape and patience. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Always on My Mind
+
+**Pet Shop Boys** · *1987 · Parlophone · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It was only meant for one evening.
+
+### The story · Die Geschichte
+
+Britain, August 1987. Elvis Presley has been dead for ten years, and ITV puts on a big evening of other people singing his songs. The Pet Shop Boys are invited. They sift through some Elvis cassettes for homework and settle on „Always on My Mind“, which others had recorded in 1972 as well. It is meant for one evening, with no plan to release it. People like it so much that the two of them go into a studio after all. The single comes out on 30 November and is the British Christmas number 1, where it stays for four weeks.
+
+In K'Town there is a shoebox of cassettes under the bench, labelled in three kinds of ballpoint. Nobody has a machine with them. Henry lies down next to it, just in case.
+
+**Emmy asks:** Which one-off did you end up keeping?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It was only meant for one evening. |
+| **Britain · summer 1987** | A television show for Elvis, ten years after his death. |
+| **The homework** | The Pet Shop Boys go through a pile of Elvis cassettes. |
+| **August 1987** | They play one song on TV. No single is planned. |
+| **K'Town · 6:45** | A shoebox of old cassettes. Henry guards it. |
+| **Emmy's question** | Which one-off did you end up keeping? |
+
+### Auf Deutsch
+
+Im August 1987 sollten die Pet Shop Boys für eine Fernsehsendung zum zehnten Todestag von Elvis ein einziges Lied spielen. Sie hörten sich durch ein paar Kassetten und nahmen „Always on My Mind“, eine Single war nicht geplant. An Weihnachten stand sie in Großbritannien auf Platz 1, vier Wochen lang. In K'Town steht ein Schuhkarton voller Kassetten unter der Bank, Henry legt sich daneben.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Always on My Mind |
+| **Band** | Pet Shop Boys |
+| **Released · Erschienen** | 1987 |
+| **In short · Kurz** | It was only meant for one evening. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ You Really Got Me
 
 **The Kinks** · *1964 · Pye · UK #1*

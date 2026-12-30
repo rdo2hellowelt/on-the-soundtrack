@@ -53,6 +53,7 @@
 | **David Bowie** | [Space Oddity](../stories/space-oddity-david-bowie.md) · [Heroes](../stories/heroes-david-bowie.md) |
 | **David Bowie & Bing Crosby** | [Peace on Earth / Little Drummer Boy](../stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md) |
 | **Deep Purple** | [Smoke on the Water](../stories/smoke-on-the-water-deep-purple.md) |
+| **Delia Derbyshire** | [Doctor Who Theme](../stories/doctor-who-theme-delia-derbyshire.md) |
 | **Depeche Mode** | [Enjoy the Silence](../stories/enjoy-the-silence-depeche-mode.md) |
 | **Derek and the Dominos** | [Layla](../stories/layla-derek-and-the-dominos.md) |
 | **Desmond Dekker** | [Israelites](../stories/israelites-desmond-dekker.md) |
@@ -100,6 +101,7 @@
 | **The Kinks** | [Lola](../stories/lola-the-kinks.md) · [You Really Got Me](../stories/you-really-got-me-the-kinks.md) |
 | **Kraftwerk** | [Trans-Europa Express](../stories/trans-europa-express-kraftwerk.md) |
 | **Kyu Sakamoto** | [Sukiyaki](../stories/sukiyaki-kyu-sakamoto.md) |
+| **Laurie Anderson** | [O Superman](../stories/o-superman-laurie-anderson.md) |
 | **Led Zeppelin** | [When the Levee Breaks](../stories/when-the-levee-breaks-led-zeppelin.md) |
 | **Lee Hazlewood** | [If It's Monday Morning](../episodes/2026-11/2026-11-23_00_if-it-s-monday-morning.md) |
 | **The Lemonheads** | [Mrs. Robinson](../stories/mrs-robinson-the-lemonheads.md) |
@@ -136,6 +138,7 @@
 | **OutKast** | [Hey Ya!](../stories/hey-ya-outkast.md) |
 | **Patsy Cline** | [Crazy](../stories/crazy-patsy-cline.md) |
 | **Patti Smith Group** | [Because the Night](../stories/because-the-night-patti-smith-group.md) |
+| **Pet Shop Boys** | [Always on My Mind](../stories/always-on-my-mind-pet-shop-boys.md) |
 | **Peter Gabriel** | [Sledgehammer](../stories/sledgehammer-peter-gabriel.md) |
 | **Phil Collins** | [In the Air Tonight](../stories/in-the-air-tonight-phil-collins.md) |
 | **Piero Umiliani** | [Mah Nà Mah Nà](../stories/mah-na-mah-na-piero-umiliani.md) |
@@ -148,12 +151,14 @@
 | **Queen** | [Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
 | **Radiohead** | [Creep](../stories/creep-radiohead.md) |
+| **Ray Charles** | [What'd I Say](../stories/what-d-i-say-ray-charles.md) |
 | **Ray Parker Jr.** | [Ghostbusters](../stories/ghostbusters-ray-parker-jr.md) |
 | **The Righteous Brothers** | [Unchained Melody](../stories/unchained-melody-the-righteous-brothers.md) |
 | **Rod Stewart** | [Maggie May](../stories/maggie-may-rod-stewart.md) |
 | **Rodriguez** | [Sugar Man](../stories/sugar-man-rodriguez.md) |
 | **The Rolling Stones** | [(I Can't Get No) Satisfaction](../stories/i-can-t-get-no-satisfaction-the-rolling-stones.md) |
 | **Run-DMC** | [Walk This Way](../stories/walk-this-way-run-dmc.md) |
+| **Rupert Holmes** | [Escape (The Piña Colada Song)](../stories/escape-the-pina-colada-song-rupert-holmes.md) |
 | **Scorpions** | [Wind of Change](../stories/wind-of-change-scorpions.md) |
 | **Shirley Bassey** | [Goldfinger](../stories/goldfinger-shirley-bassey.md) |
 | **Simon & Garfunkel** | [Homeward Bound](../stories/homeward-bound-simon-garfunkel.md) · [The Sound of Silence](../stories/the-sound-of-silence-simon-garfunkel.md) |
