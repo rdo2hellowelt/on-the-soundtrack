@@ -262,4 +262,4 @@ Texts: [CC BY 4.0](https://github.com/rdo2hellowelt/on-the-soundtrack/blob/main/
 
 ## 🍎🍐 Also from K'Town · Auch aus K'Town
 
-[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) · [apfelkern](https://github.com/rdo2hellowelt/apfelkern) · [birnenkern](https://github.com/rdo2hellowelt/birnenkern)
+[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · [Ruby Tuesday](https://rdo2hellowelt.github.io/ruby-tuesday/) · [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) · [apfelkern](https://github.com/rdo2hellowelt/apfelkern) · [birnenkern](https://github.com/rdo2hellowelt/birnenkern)
