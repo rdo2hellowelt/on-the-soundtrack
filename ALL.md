@@ -2,6 +2,240 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Tusk
+
+**Fleetwood Mac** · *1979 · Warner Bros. · UK #6*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One rock band. Plus 112 people in uniform.
+
+### The story · Die Geschichte
+
+Barfleur, on the French coast. Mick Fleetwood is on holiday and would like to sleep, but the local brass band is passing under his window. He goes home with an idea: take the guitar riff Lindsey Buckingham always plays at soundcheck and give it to a marching band. He offers to pay for it himself. On 4 June 1979 the marching band of the University of Southern California, 112 strong, records in Dodger Stadium in Los Angeles. The other percussion experiments are more domestic: empty Kleenex boxes, and Fleetwood with a spatula and a leg of lamb. „Tusk“ goes to number 6 in the UK and number 8 in the US.
+
+In K'Town the fire brigade band rehearses behind the depot, all nine of them. Henry marches along at the back, at his own tempo, and nobody corrects him.
+
+**Emmy asks:** Which noise outside your window turned out to be a good idea?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One rock band. Plus 112 people in uniform. |
+| **Barfleur · France** | A brass band wakes Mick Fleetwood on holiday. |
+| **4 June 1979** | Dodger Stadium, Los Angeles. The USC marching band plays. |
+| **Also tried as drums** | Empty Kleenex boxes. A spatula and a leg of lamb. |
+| **K'Town · 6:45** | The fire brigade band rehearses. Henry marches. Slowly. |
+| **Emmy's question** | Which noise outside your window turned out to be a good idea? |
+
+### Auf Deutsch
+
+Im Urlaub in Barfleur weckte eine Blaskapelle Mick Fleetwood, und er nahm die Idee mit nach Hause. Am 4. Juni 1979 spielte die Marschkapelle der Universität USC, 112 Leute, im Dodger Stadium für „Tusk“. Ausprobiert wurden auch leere Kleenex-Schachteln und ein Pfannenwender auf einer Lammkeule. In K'Town probt die Feuerwehrkapelle, Henry marschiert hinten mit, in seinem Tempo.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Tusk |
+| **Band** | Fleetwood Mac |
+| **Album** | Tusk |
+| **Released · Erschienen** | 1979 |
+| **In short · Kurz** | One rock band. Plus 112 people in uniform. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Sixteen Tons
+
+**Tennessee Ernie Ford** · *1955 · Capitol · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> The best instrument was two fingers.
+
+### The story · Die Geschichte
+
+Hollywood, September 1955. Tennessee Ernie Ford owes Capitol a new record and rehearses a coal miner's song that Merle Travis, whose family worked in the Kentucky mines, had recorded in 1946. To give the band the tempo, Ford snaps his fingers. The producer Lee Gillette hears it in the control room and wants it kept. So the cheapest instrument in the building ends up on the record. On 17 October „Sixteen Tons“ comes out as the B-side of „You Don't Have to Be a Baby to Cry“. The radio turns it over, 400,000 copies are gone in under two weeks, and it stays at number 1 in the US pop charts for eight weeks.
+
+In K'Town there is still a coal merchant's yard behind the station, and one bucket. Henry sits next to it and supervises. The bucket has not moved since Tuesday.
+
+**Emmy asks:** Which small habit of yours should have stayed in?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | The best instrument was two fingers. |
+| **Hollywood · 1955** | Ernie Ford rehearses. He snaps his fingers for the tempo. |
+| **The control room** | Producer Lee Gillette listens. The snapping stays in. |
+| **17 October** | It comes out as the B-side. The radio turns it over. |
+| **K'Town · 6:45** | The coal merchant's old yard. Henry supervises one bucket. |
+| **Emmy's question** | Which small habit of yours should have stayed in? |
+
+### Auf Deutsch
+
+1955 probte Tennessee Ernie Ford in Hollywood das Bergarbeiterlied „Sixteen Tons“ von Merle Travis und schnippte mit den Fingern, um das Tempo vorzugeben. Der Produzent Lee Gillette wollte das Schnippen behalten. Die Platte erschien als B-Seite, das Radio drehte sie um, und sie stand in den USA acht Wochen auf Platz 1. In K'Town beaufsichtigt Henry auf dem alten Kohlenhof einen Eimer.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Sixteen Tons |
+| **Band** | Tennessee Ernie Ford |
+| **Released · Erschienen** | 1955 |
+| **In short · Kurz** | The best instrument was two fingers. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ No Woman, No Cry
+
+**Bob Marley & the Wailers** · *1974 · Island · UK #8*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Look at the small print. There is soup in it.
+
+### The story · Die Geschichte
+
+Trenchtown, Kingston. Vincent Ford runs a soup kitchen, and Bob Marley is his friend. When „No Woman, No Cry“ appears on the album „Natty Dread“ in 1974, built on a drum machine, the writer's credit does not say Marley. It says Ford. How much of it Ford wrote has been argued about ever since. What the royalties did is simpler: they helped to keep the kitchen going. In July 1975 the band plays the Lyceum in London, the tape is running, and that live version becomes the one everyone knows. It reaches number 22 in the UK that year and number 8 in 1981.
+
+In K'Town there is pea soup at the parish hall today. The door opens at twelve. Henry has been first in the queue since a quarter to seven.
+
+**Emmy asks:** Who kept a pot warm for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Look at the small print. There is soup in it. |
+| **Trenchtown · Kingston** | Vincent Ford runs a soup kitchen. |
+| **1974** | His friend's new album. But the credit goes to Ford. |
+| **London · July 1975** | The Lyceum, live. This is the one everyone knows. |
+| **K'Town · 6:45** | Pea soup at the parish hall. Henry is first in the queue. |
+| **Emmy's question** | Who kept a pot warm for you? |
+
+### Auf Deutsch
+
+Als Autor von „No Woman, No Cry“ steht nicht Bob Marley auf der Platte, sondern sein Freund Vincent Ford, der in Trenchtown in Kingston eine Suppenküche betrieb. Wie viel er selbst geschrieben hat, ist umstritten. Die Tantiemen halfen jedenfalls, die Küche offen zu halten. Bekannt wurde die Live-Aufnahme aus dem Londoner Lyceum vom Juli 1975. In K'Town gibt es heute Erbsensuppe im Gemeindesaal, Henry steht als Erster an.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | No Woman, No Cry |
+| **Band** | Bob Marley & the Wailers |
+| **Album** | Natty Dread |
+| **Released · Erschienen** | 1974 |
+| **In short · Kurz** | Look at the small print. There is soup in it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ I'm Gonna Be (500 Miles)
+
+**The Proclaimers** · *1988 · Chrysalis · AU #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A song about walking, written while waiting.
+
+### The story · Die Geschichte
+
+A flat in Edinburgh. The twin brothers Craig and Charlie Reid have a gig in Aberdeen and nothing to do until they leave. So they write most of a song about walking a very long way, sitting down. In 1988 it goes to number 11 in the UK. Australia and New Zealand take it all the way to number 1. In America it is not a hit. Then, in 1993, the film „Benny & Joon“ with Johnny Depp and Mary Stuart Masterson opens with it. That August, five years after it came out, „I'm Gonna Be (500 Miles)“ is number 3 in the United States.
+
+In K'Town the bus is late again. Six people look at the timetable as if that would help. Henry sits down next to the pole. He has never been in a hurry in his life.
+
+**Emmy asks:** What did you start while waiting for a lift?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A song about walking, written while waiting. |
+| **Edinburgh** | Twin brothers sit in a flat. The gig is in Aberdeen. |
+| **1988** | Number 11 in the UK. Not a hit in America. Yet. |
+| **Five years later** | The film „Benny & Joon“ opens with the song. |
+| **K'Town · 6:45** | The bus is late again. Henry sits. He is in no hurry. |
+| **Emmy's question** | What did you start while waiting for a lift? |
+
+### Auf Deutsch
+
+Die Zwillinge Craig und Charlie Reid saßen in einer Wohnung in Edinburgh und warteten auf die Abfahrt zum Konzert in Aberdeen. Dabei entstand der größte Teil von „I'm Gonna Be (500 Miles)“, einem Lied übers Laufen, geschrieben im Sitzen. 1988 kam es in Großbritannien auf Platz 11. Fünf Jahre später begann der Film „Benny & Joon“ damit, und in den USA wurde es Platz 3. In K'Town kommt der Bus zu spät, Henry setzt sich neben das Schild.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | I'm Gonna Be (500 Miles) |
+| **Band** | The Proclaimers |
+| **Album** | Sunshine on Leith |
+| **Released · Erschienen** | 1988 |
+| **In short · Kurz** | A song about walking, written while waiting. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Apache
+
+**Incredible Bongo Band** · *1973 · Pride (MGM)*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> It was not a hit. It was only the beginning.
+
+### The story · Die Geschichte
+
+1972. The B-film „The Thing with Two Heads“ needs more music, and Michael Viner of MGM rounds up studio musicians to supply it. He calls them the Incredible Bongo Band. A year later they make an album and cover „Apache“, a tune by Jerry Lordan that The Shadows had kept at number 1 in Britain for five weeks in 1960. The new version has a very long drum break and is not a hit. But in the Bronx DJ Kool Herc puts two copies on two turntables, goes from one to the other, and the break does not have to end. Today people call the record hip-hop's national anthem.
+
+In K'Town somebody is drumming on a bin lid behind the bakery. It goes on for quite a while. Henry sits down and stays for the long part.
+
+**Emmy asks:** Which part of a song should simply never stop?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | It was not a hit. It was only the beginning. |
+| **1972** | A B-film needs music. Michael Viner hires a studio crew. |
+| **1973** | They cover an old guitar tune. With a great deal of bongo. |
+| **The Bronx** | DJ Kool Herc takes two copies and lets the drums go on. |
+| **K'Town · 6:45** | Somebody drums on a bin lid. Henry stays for the long part. |
+| **Emmy's question** | Which part of a song should simply never stop? |
+
+### Auf Deutsch
+
+Für den B-Film „The Thing with Two Heads“ holte Michael Viner von MGM 1972 Studiomusiker zusammen und nannte sie Incredible Bongo Band. 1973 nahmen sie „Apache“ auf, das alte Gitarrenstück, mit dem The Shadows 1960 in Großbritannien fünf Wochen auf Platz 1 standen. Ein Hit wurde es nicht. Dann legte DJ Kool Herc in der Bronx zwei Exemplare auf und ließ das Trommelstück einfach weiterlaufen. In K'Town trommelt jemand auf einem Tonnendeckel, Henry bleibt sitzen.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Apache |
+| **Band** | Incredible Bongo Band |
+| **Album** | Bongo Rock |
+| **Released · Erschienen** | 1973 |
+| **In short · Kurz** | It was not a hit. It was only the beginning. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ What'd I Say
 
 **Ray Charles** · *1959 · Atlantic · US #6*

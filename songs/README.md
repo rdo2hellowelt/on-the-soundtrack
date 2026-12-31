@@ -29,6 +29,7 @@
 | **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
 | **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
 | **Blur** | [Song 2](../stories/song-2-blur.md) |
+| **Bob Marley & the Wailers** | [No Woman, No Cry](../stories/no-woman-no-cry-bob-marley-the-wailers.md) |
 | **Bobbie Gentry** | [Ode to Billie Joe](../stories/ode-to-billie-joe-bobbie-gentry.md) |
 | **Bobby Darin** | [Mack the Knife](../stories/mack-the-knife-bobby-darin.md) |
 | **Bobby McFerrin** | [Don't Worry, Be Happy](../stories/don-t-worry-be-happy-bobby-mcferrin.md) |
@@ -72,7 +73,7 @@
 | **Eurythmics** | [Sweet Dreams (Are Made of This)](../stories/sweet-dreams-are-made-of-this-eurythmics.md) |
 | **Falco** | [Rock Me Amadeus](../stories/rock-me-amadeus-falco.md) |
 | **Fats Domino** | [Blueberry Hill](../stories/blueberry-hill-fats-domino.md) |
-| **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) |
+| **Fleetwood Mac** | [The Chain](../stories/the-chain-fleetwood-mac.md) · [Tusk](../stories/tusk-fleetwood-mac.md) |
 | **Frank Sinatra** | [Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md) · [My Way](../stories/my-way-frank-sinatra.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gary Numan** | [Cars](../stories/cars-gary-numan.md) |
@@ -89,6 +90,7 @@
 | **Henry Mancini** | [Moon River](../stories/moon-river-henry-mancini.md) |
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Iggy Pop** | [Lust for Life](../stories/lust-for-life-iggy-pop.md) |
+| **Incredible Bongo Band** | [Apache](../stories/apache-incredible-bongo-band.md) |
 | **Jefferson Airplane** | [White Rabbit](../stories/white-rabbit-jefferson-airplane.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
 | **Joan Jett & the Blackhearts** | [I Love Rock 'n' Roll](../stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md) |
@@ -147,6 +149,7 @@
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
 | **Prince and the Revolution** | [Kiss](../stories/kiss-prince-and-the-revolution.md) |
+| **The Proclaimers** | [I'm Gonna Be (500 Miles)](../stories/i-m-gonna-be-500-miles-the-proclaimers.md) |
 | **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
 | **Queen** | [Bohemian Rhapsody](../stories/bohemian-rhapsody-queen.md) |
 | **Queen & David Bowie** | [Under Pressure](../stories/under-pressure-queen-david-bowie.md) |
@@ -174,6 +177,7 @@
 | **Survivor** | [Eye of the Tiger](../stories/eye-of-the-tiger-survivor.md) |
 | **Suzanne Vega** | [Tom's Diner](../stories/tom-s-diner-suzanne-vega.md) |
 | **Talking Heads** | [Once in a Lifetime](../stories/once-in-a-lifetime-talking-heads.md) |
+| **Tennessee Ernie Ford** | [Sixteen Tons](../stories/sixteen-tons-tennessee-ernie-ford.md) |
 | **Terry Jacks** | [Seasons in the Sun](../stories/seasons-in-the-sun-terry-jacks.md) |
 | **The Tokens** | [The Lion Sleeps Tonight](../stories/the-lion-sleeps-tonight-the-tokens.md) |
 | **Tom Waits** | [Downtown Train](../stories/downtown-train-tom-waits.md) |

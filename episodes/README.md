@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Thursday 31 December 2026 | **[Tusk](../stories/tusk-fleetwood-mac.md)** | Fleetwood Mac | One rock band. Plus 112 people in uniform. |
+| Thursday 31 December 2026 | **[Sixteen Tons](../stories/sixteen-tons-tennessee-ernie-ford.md)** | Tennessee Ernie Ford | The best instrument was two fingers. |
+| Thursday 31 December 2026 | **[No Woman, No Cry](../stories/no-woman-no-cry-bob-marley-the-wailers.md)** | Bob Marley & the Wailers | Look at the small print. There is soup in it. |
+| Thursday 31 December 2026 | **[I'm Gonna Be (500 Miles)](../stories/i-m-gonna-be-500-miles-the-proclaimers.md)** | The Proclaimers | A song about walking, written while waiting. |
+| Thursday 31 December 2026 | **[Apache](../stories/apache-incredible-bongo-band.md)** | Incredible Bongo Band | It was not a hit. It was only the beginning. |
 | Wednesday 30 December 2026 | **[What'd I Say](../stories/what-d-i-say-ray-charles.md)** | Ray Charles | No songs left. Twelve minutes to go. |
 | Wednesday 30 December 2026 | **[O Superman](../stories/o-superman-laurie-anderson.md)** | Laurie Anderson | Eight minutes long. Made in a hallway. |
 | Wednesday 30 December 2026 | **[Escape (The Piña Colada Song)](../stories/escape-the-pina-colada-song-rupert-holmes.md)** | Rupert Holmes | It nearly was a song about Humphrey Bogart. |

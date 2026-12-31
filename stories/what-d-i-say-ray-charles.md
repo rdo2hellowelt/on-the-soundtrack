@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [O Superman · Laurie Anderson](o-superman-laurie-anderson.md) →
+**Read on · Weiterlesen:** ← [Apache · Incredible Bongo Band](apache-incredible-bongo-band.md) · [📖 Contents · Inhalt](../README.md) · [O Superman · Laurie Anderson](o-superman-laurie-anderson.md) →

@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Tusk · Fleetwood Mac](stories/tusk-fleetwood-mac.md) · *1979 · Warner Bros. · UK #6*
+- [Sixteen Tons · Tennessee Ernie Ford](stories/sixteen-tons-tennessee-ernie-ford.md) · *1955 · Capitol · US #1*
+- [No Woman, No Cry · Bob Marley & the Wailers](stories/no-woman-no-cry-bob-marley-the-wailers.md) · *1974 · Island · UK #8*
+- [I'm Gonna Be (500 Miles) · The Proclaimers](stories/i-m-gonna-be-500-miles-the-proclaimers.md) · *1988 · Chrysalis · AU #1*
+- [Apache · Incredible Bongo Band](stories/apache-incredible-bongo-band.md) · *1973 · Pride (MGM)*
 - [What'd I Say · Ray Charles](stories/what-d-i-say-ray-charles.md) · *1959 · Atlantic · US #6*
 - [O Superman · Laurie Anderson](stories/o-superman-laurie-anderson.md) · *1981 · One Ten Records · UK #2*
 - [Escape (The Piña Colada Song) · Rupert Holmes](stories/escape-the-pina-colada-song-rupert-holmes.md) · *1979 · Infinity · US #1*
