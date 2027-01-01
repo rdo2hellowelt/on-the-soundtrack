@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Sixteen Tons · Tennessee Ernie Ford](sixteen-tons-tennessee-ernie-ford.md) →
+**Read on · Weiterlesen:** ← [Dancing in the Street · Martha and the Vandellas](dancing-in-the-street-martha-and-the-vandellas.md) · [📖 Contents · Inhalt](../README.md) · [Sixteen Tons · Tennessee Ernie Ford](sixteen-tons-tennessee-ernie-ford.md) →

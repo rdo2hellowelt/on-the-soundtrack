@@ -63,8 +63,10 @@
 | **Dire Straits** | [Sultans of Swing](../stories/sultans-of-swing-dire-straits.md) |
 | **Dolly Parton** | [I Will Always Love You](../stories/i-will-always-love-you-dolly-parton.md) · [Jolene](../stories/jolene-dolly-parton.md) |
 | **Donna Summer** | [I Feel Love](../stories/i-feel-love-donna-summer.md) |
+| **Doris Day** | [Que Sera, Sera](../stories/que-sera-sera-doris-day.md) |
 | **Duke Ellington** | [Take the 'A' Train](../stories/take-the-a-train-duke-ellington.md) |
 | **Eddy Grant** | [Electric Avenue](../stories/electric-avenue-eddy-grant.md) |
+| **The Edgar Winter Group** | [Frankenstein](../stories/frankenstein-the-edgar-winter-group.md) |
 | **Édith Piaf** | [La Vie en rose](../stories/la-vie-en-rose-edith-piaf.md) |
 | **Electric Light Orchestra** | [Mr. Blue Sky](../stories/mr-blue-sky-electric-light-orchestra.md) |
 | **Eminem** | [Lose Yourself](../stories/lose-yourself-eminem.md) |
@@ -77,6 +79,7 @@
 | **Frank Sinatra** | [Fly Me to the Moon](../stories/fly-me-to-the-moon-frank-sinatra.md) · [My Way](../stories/my-way-frank-sinatra.md) |
 | **Gary Jules** | [Mad World](../stories/mad-world-gary-jules.md) |
 | **Gary Numan** | [Cars](../stories/cars-gary-numan.md) |
+| **George Gershwin** | [Rhapsody in Blue](../stories/rhapsody-in-blue-george-gershwin.md) |
 | **George Jones** | [He Stopped Loving Her Today](../stories/he-stopped-loving-her-today-george-jones.md) |
 | **Gerry Rafferty** | [Baker Street](../stories/baker-street-gerry-rafferty.md) |
 | **Gladys Knight & the Pips** | [Midnight Train to Georgia](../episodes/2026-11/2026-11-24_01_midnight-train-to-georgia.md) |
@@ -120,6 +123,7 @@
 | **Louis Armstrong** | [What a Wonderful World](../stories/what-a-wonderful-world-louis-armstrong.md) |
 | **M/A/R/R/S** | [Pump Up the Volume](../stories/pump-up-the-volume-m-a-r-r-s.md) |
 | **Manu Dibango** | [Soul Makossa](../stories/soul-makossa-manu-dibango.md) |
+| **Martha and the Vandellas** | [Dancing in the Street](../stories/dancing-in-the-street-martha-and-the-vandellas.md) |
 | **Men at Work** | [Down Under](../stories/down-under-men-at-work.md) |
 | **Men Without Hats** | [The Safety Dance](../stories/the-safety-dance-men-without-hats.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
@@ -198,6 +202,7 @@
 | **Warren Zevon** | [Werewolves of London](../stories/werewolves-of-london-warren-zevon.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
+| **White Town** | [Your Woman](../stories/your-woman-white-town.md) |
 | **Willie Nelson** | [On the Road Again](../stories/on-the-road-again-willie-nelson.md) |
 | **The Winstons** | [Amen, Brother](../stories/amen-brother-the-winstons.md) |
 | **Yello** | [Oh Yeah](../stories/oh-yeah-yello.md) |

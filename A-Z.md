@@ -2,7 +2,7 @@
 
 [📖 Contents · Inhalt](README.md)
 
-[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
+[#](##) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
 
 ## #
 
@@ -55,6 +55,7 @@
 ## D
 
 - **[Da Da Da](stories/da-da-da-trio.md)** · Trio · *Emmy's 6:45*
+- **[Dancing in the Street](stories/dancing-in-the-street-martha-and-the-vandellas.md)** · Martha and the Vandellas · *Emmy's 6:45*
 - **[Doctor Who Theme](stories/doctor-who-theme-delia-derbyshire.md)** · Delia Derbyshire · *Emmy's 6:45*
 - **[Dominique](stories/dominique-the-singing-nun.md)** · The Singing Nun · *Emmy's 6:45*
 - **[Don't Stop Believin'](stories/don-t-stop-believin-journey.md)** · Journey · *Emmy's 6:45*
@@ -78,6 +79,7 @@
 - **[Fairytale of New York](stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md)** · The Pogues & Kirsty MacColl · *Emmy's 6:45*
 - **[Fly Me to the Moon](stories/fly-me-to-the-moon-frank-sinatra.md)** · Frank Sinatra · *Emmy's 6:45*
 - **[Folsom Prison Blues](episodes/2026-11/2026-11-27_04_folsom-prison-blues.md)** · Johnny Cash · *Emmy's 6:45*
+- **[Frankenstein](stories/frankenstein-the-edgar-winter-group.md)** · The Edgar Winter Group · *Emmy's 6:45*
 
 ## G
 
@@ -191,12 +193,17 @@
 - **[Prince’s ‘Purple Rain’ Solo: How He Made His Guitar Weep](features/2026-01-18_princes-purple-rain-solo-how-he-made-his-guitar-weep.md)** · *Long read*
 - **[Pump Up the Volume](stories/pump-up-the-volume-m-a-r-r-s.md)** · M/A/R/R/S · *Emmy's 6:45*
 
+## Q
+
+- **[Que Sera, Sera](stories/que-sera-sera-doris-day.md)** · Doris Day · *Emmy's 6:45*
+
 ## R
 
 - **[Raindrops Keep Fallin' on My Head](stories/raindrops-keep-fallin-on-my-head-b-j-thomas.md)** · B.J. Thomas · *Emmy's 6:45*
 - **[Rapper's Delight](stories/rapper-s-delight-the-sugarhill-gang.md)** · The Sugarhill Gang · *Emmy's 6:45*
 - **[Red Red Wine](stories/red-red-wine-ub40.md)** · UB40 · *Emmy's 6:45*
 - **[Respect](stories/respect-aretha-franklin.md)** · Aretha Franklin · *Emmy's 6:45*
+- **[Rhapsody in Blue](stories/rhapsody-in-blue-george-gershwin.md)** · George Gershwin · *Emmy's 6:45*
 - **[Ring of Fire](stories/ring-of-fire-johnny-cash.md)** · Johnny Cash · *Emmy's 6:45*
 - **[Rock Around the Clock](stories/rock-around-the-clock-bill-haley-his-comets.md)** · Bill Haley & His Comets · *Emmy's 6:45*
 - **[Rock Lobster](stories/rock-lobster-the-b-52-s.md)** · The B-52's · *Emmy's 6:45*
@@ -292,3 +299,4 @@
 
 - **[Yesterday](stories/yesterday-the-beatles.md)** · The Beatles · *Emmy's 6:45*
 - **[You Really Got Me](stories/you-really-got-me-the-kinks.md)** · The Kinks · *Emmy's 6:45*
+- **[Your Woman](stories/your-woman-white-town.md)** · White Town · *Emmy's 6:45*

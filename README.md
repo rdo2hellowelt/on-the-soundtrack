@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Your Woman · White Town](stories/your-woman-white-town.md) · *1996 · Parasol · UK #1*
+- [Rhapsody in Blue · George Gershwin](stories/rhapsody-in-blue-george-gershwin.md) · *1924 · Victor*
+- [Que Sera, Sera · Doris Day](stories/que-sera-sera-doris-day.md) · *1956 · Columbia · UK #1*
+- [Frankenstein · The Edgar Winter Group](stories/frankenstein-the-edgar-winter-group.md) · *1972 · Epic · US #1*
+- [Dancing in the Street · Martha and the Vandellas](stories/dancing-in-the-street-martha-and-the-vandellas.md) · *1964 · Gordy · US #2*
 - [Tusk · Fleetwood Mac](stories/tusk-fleetwood-mac.md) · *1979 · Warner Bros. · UK #6*
 - [Sixteen Tons · Tennessee Ernie Ford](stories/sixteen-tons-tennessee-ernie-ford.md) · *1955 · Capitol · US #1*
 - [No Woman, No Cry · Bob Marley & the Wailers](stories/no-woman-no-cry-bob-marley-the-wailers.md) · *1974 · Island · UK #8*

@@ -2,6 +2,238 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Your Woman
+
+**White Town** · *1996 · Parasol · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A trumpet from 1932. A number one in 1997.
+
+### The story · Die Geschichte
+
+1932. Lew Stone and the Monseigneur Band record „My Woman“, with Al Bowlly at the microphone and a trumpet line that will not be forgotten. Decades later Jyoti Mishra, who is the whole of White Town, comes across it through the BBC series Pennies From Heaven. He takes the trumpet and builds a new song around it at home, with an Atari computer, sequencing software that cost nothing and a multitrack machine that runs on cassettes. A small American label, Parasol, puts it out in 1996 on an EP named after a computer error message. Mark Radcliffe plays it on BBC Radio 1, and in January 1997 „Your Woman“ is number one in the UK.
+
+In K'Town there is a trumpet in the attic that nobody admits to owning. I blow the dust off. Henry sneezes, more or less in tune.
+
+**Emmy asks:** Which old sound would you bring back tomorrow?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A trumpet from 1932. A number one in 1997. |
+| **1932** | Lew Stone records „My Woman“. Al Bowlly sings. |
+| **Decades later** | Jyoti Mishra hears it thanks to a BBC drama. |
+| **Recorded at home** | An Atari, free software, a cassette multitrack. |
+| **K'Town · 6:45** | An old trumpet in the attic. Henry sneezes at the dust. |
+| **Emmy's question** | Which old sound would you bring back tomorrow? |
+
+### Auf Deutsch
+
+Die Trompete in „Your Woman“ stammt aus dem Jahr 1932, aus „My Woman“ von Lew Stone mit dem Sänger Al Bowlly. Jyoti Mishra alias White Town stieß über eine BBC-Serie darauf und baute zu Hause ein neues Lied daraus, mit Atari, kostenloser Software und Kassetten-Mehrspurgerät. Im Januar 1997 stand es in Großbritannien auf Platz eins. In K'Town liegt eine Trompete auf dem Dachboden, Henry niest vom Staub.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Your Woman |
+| **Band** | White Town |
+| **Album** | >Abort, Retry, Fail?_ (EP) |
+| **Released · Erschienen** | 1996 |
+| **In short · Kurz** | A trumpet from 1932. A number one in 1997. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Rhapsody in Blue
+
+**George Gershwin** · *1924 · Victor*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He read in the paper what he was working on.
+
+### The story · Die Geschichte
+
+New York, early January 1924. George Gershwin is playing billiards on Broadway when his brother Ira reads aloud from the New York Tribune: George Gershwin is at work on a jazz concerto for Paul Whiteman's next concert. George has not written a note of it. Soon afterwards he is on the train to Boston, and in the noise of the wheels the piece begins to take shape. In rehearsal the clarinettist Ross Gorman slides up the opening run as a joke, and Gershwin asks him to keep it in. On 12 February, about five weeks after the newspaper, „Rhapsody in Blue“ has its premiere at the Aeolian Hall, with Gershwin at the piano.
+
+In K'Town the early train rattles into platform 1. Henry tilts his head and listens to the wheels until they stop. He has not announced anything.
+
+**Emmy asks:** What did you only start because someone announced it?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He read in the paper what he was working on. |
+| **New York · January 1924** | Gershwin plays billiards. His brother reads the paper. |
+| **The news** | George is writing a jazz concerto. Not a note exists yet. |
+| **The train to Boston** | Steel, rails, rattle. The piece begins to form. |
+| **K'Town · 6:45** | The regional train rattles in. Henry listens to the wheels. |
+| **Emmy's question** | What did you only start because someone announced it? |
+
+### Auf Deutsch
+
+Anfang Januar 1924 spielte George Gershwin in New York Billard, als sein Bruder Ira ihm aus der Zeitung vorlas, George arbeite an einem Jazzkonzert. Geschrieben war davon noch keine Note. Im Zug nach Boston, im Rattern der Räder, nahm das Stück Gestalt an, rund fünf Wochen nach der Meldung war Premiere. Das berühmte Klarinetten-Glissando am Anfang war in der Probe als Scherz gemeint. In K'Town rattert der Frühzug auf Gleis 1 ein, Henry hört den Rädern zu.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Rhapsody in Blue |
+| **Band** | George Gershwin |
+| **Released · Erschienen** | 1924 |
+| **In short · Kurz** | He read in the paper what he was working on. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Que Sera, Sera
+
+**Doris Day** · *1956 · Columbia · UK #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One take, and she thought that was the end of it.
+
+### The story · Die Geschichte
+
+The songwriters Jay Livingston and Ray Evans find their title at the cinema, in the 1954 film „The Barefoot Contessa“. Then Alfred Hitchcock needs a song for „The Man Who Knew Too Much“, because his leading lady is Doris Day, and she is to sing it to her little boy. Day does not want to make a record of it. To her it is a children's song. In the end she sings it in a single take and remarks that this is the last anyone will hear of it. „Que Sera, Sera“ wins the Oscar for 1956, goes to number one in the UK, and from 1968 to 1973 it is the theme of her own television show.
+
+In K'Town the baker hums it while he puts out the rolls. He has been humming it for years and thinks nobody has noticed. Henry sits below the counter and waits for the crumbs.
+
+**Emmy asks:** What did you do just once that never went away?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One take, and she thought that was the end of it. |
+| **At the pictures · 1954** | A phrase in a film. A songwriter writes it down. |
+| **Hitchcock needs a song** | Doris Day will sing it to her little boy. |
+| **Doris Day** | thinks it is for children. She sings it once. |
+| **K'Town · 6:45** | The baker hums it. Henry waits for the crumbs. |
+| **Emmy's question** | What did you do just once that never went away? |
+
+### Auf Deutsch
+
+Hitchcock brauchte für „Der Mann, der zuviel wußte“ ein Lied für Doris Day. Sie hielt „Que Sera, Sera“ für ein Kinderlied und wollte es nicht aufnehmen. Dann sang sie es in einem einzigen Durchgang und meinte, davon werde man nie wieder hören. Es gewann den Oscar und wurde später die Titelmelodie ihrer eigenen Fernsehserie. In K'Town summt es der Bäcker, und Henry wartet unter der Theke auf Krümel.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Que Sera, Sera |
+| **Band** | Doris Day |
+| **Released · Erschienen** | 1956 |
+| **In short · Kurz** | One take, and she thought that was the end of it. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Frankenstein
+
+**The Edgar Winter Group** · *1972 · Epic · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Cut into pieces. Stitched back together.
+
+### The story · Die Geschichte
+
+1972. The Edgar Winter Group has an instrumental that the band used to call „The Double Drum Song“, and it runs for more than fifteen minutes. To get it onto a record, the tape has to be cut by hand and spliced back together. As Winter tells it, there were strips of it all over the control room, over the backs of the chairs and over the couch. Drummer Chuck Ruff looks at the mess and says it is like Frankenstein. Now it has a title. It is first put on the back of a single called „Hangin' Around“, the disc jockeys turn the record over, and in May 1973 the B-side is number one in the US.
+
+In K'Town I am mending a cassette at the kitchen table, with sticky tape and a pencil. Henry walks through the room and leaves with about ten centimetres of it on his back. He says nothing.
+
+**Emmy asks:** What did you patch together that runs to this day?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Cut into pieces. Stitched back together. |
+| **The problem** | An instrumental, over fifteen minutes long. |
+| **The control room** | Tape over the chairs, tape over the couch. |
+| **The drummer looks around** | and says it is like Frankenstein. |
+| **K'Town · 6:45** | Sticky tape on the kitchen floor. Some of it is on Henry. |
+| **Emmy's question** | What did you patch together that runs to this day? |
+
+### Auf Deutsch
+
+Das Instrumentalstück der Edgar Winter Group war über eine Viertelstunde lang, also wurde das Band von Hand zerschnitten und neu zusammengeklebt. Die Streifen hingen über Stühlen und Sofa, und Schlagzeuger Chuck Ruff meinte, das sei ja wie Frankenstein. Aus der B-Seite wurde im Mai 1973 die Nummer eins in den USA. In K'Town flicke ich am Küchentisch eine Kassette, und Henry geht mit einem Stück Klebeband auf dem Rücken davon.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Frankenstein |
+| **Band** | The Edgar Winter Group |
+| **Album** | They Only Come Out at Night |
+| **Released · Erschienen** | 1972 |
+| **In short · Kurz** | Cut into pieces. Stitched back together. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Dancing in the Street
+
+**Martha and the Vandellas** · *1964 · Gordy · US #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A perfect take. Nobody had pressed record.
+
+### The story · Die Geschichte
+
+Detroit, June 1964. At Motown, Martha Reeves hears a new song sung by Marvin Gaye, who helped to write it, and asks whether she may sing it the way she feels it. She may. She gives it everything, and then a voice from the control room explains that the tape machine had not been switched on. So she sings it again, and that is the one on the record. For the beat, co-writer Ivy Jo Hunter is hitting something metal. Some say a crowbar, some say tyre chains, and the sources have never agreed. By October „Dancing in the Street“ is number two in the US.
+
+In K'Town I read a whole story into my tape recorder this morning, with feeling. Henry looked at me, then at the plug, which was lying on the floor beside him. He had known the entire time.
+
+**Emmy asks:** What came out better because you had to do it again?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A perfect take. Nobody had pressed record. |
+| **Detroit · June 1964** | Marvin Gaye sang it first. Martha Reeves listens. |
+| **Her way** | She sings it once, as she feels it. |
+| **The control room** | The machine was not on. Once more, please. |
+| **K'Town · 6:45** | I talk to my tape recorder. Henry looks at the plug. |
+| **Emmy's question** | What came out better because you had to do it again? |
+
+### Auf Deutsch
+
+Im Juni 1964 hörte Martha Reeves bei Motown in Detroit ein Lied, das Marvin Gaye eingesungen hatte, und wollte es auf ihre Art singen. Danach kam aus dem Regieraum die Nachricht, dass die Bandmaschine nicht eingeschaltet war. Also sang sie „Dancing in the Street“ noch einmal, und diese Aufnahme kam in den USA auf Platz zwei. In K'Town spreche ich eine ganze Geschichte auf Band, und Henry schaut auf den Stecker, der neben ihm liegt.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Dancing in the Street |
+| **Band** | Martha and the Vandellas |
+| **Released · Erschienen** | 1964 |
+| **In short · Kurz** | A perfect take. Nobody had pressed record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Tusk
 
 **Fleetwood Mac** · *1979 · Warner Bros. · UK #6*

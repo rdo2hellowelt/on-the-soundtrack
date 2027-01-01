@@ -2,6 +2,16 @@
 
 [📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
 
+## January 2027
+
+| Date | Song | Artist | The hook |
+| :-- | :-- | :-- | :-- |
+| Friday 1 January 2027 | **[Your Woman](../stories/your-woman-white-town.md)** | White Town | A trumpet from 1932. A number one in 1997. |
+| Friday 1 January 2027 | **[Rhapsody in Blue](../stories/rhapsody-in-blue-george-gershwin.md)** | George Gershwin | He read in the paper what he was working on. |
+| Friday 1 January 2027 | **[Que Sera, Sera](../stories/que-sera-sera-doris-day.md)** | Doris Day | One take, and she thought that was the end of it. |
+| Friday 1 January 2027 | **[Frankenstein](../stories/frankenstein-the-edgar-winter-group.md)** | The Edgar Winter Group | Cut into pieces. Stitched back together. |
+| Friday 1 January 2027 | **[Dancing in the Street](../stories/dancing-in-the-street-martha-and-the-vandellas.md)** | Martha and the Vandellas | A perfect take. Nobody had pressed record. |
+
 ## December 2026
 
 | Date | Song | Artist | The hook |
