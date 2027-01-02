@@ -6,6 +6,11 @@
 
 | Date | Song | Artist | The hook |
 | :-- | :-- | :-- | :-- |
+| Saturday 2 January 2027 | **[Theme from Shaft](../stories/theme-from-shaft-isaac-hayes.md)** | Isaac Hayes | He wanted to play the detective. He got the music instead. |
+| Saturday 2 January 2027 | **[Roxanne](../stories/roxanne-the-police.md)** | The Police | One wrong chord, one laugh. Both stayed on the record. |
+| Saturday 2 January 2027 | **[Pata Pata](../stories/pata-pata-miriam-makeba.md)** | Miriam Makeba | Her most famous song. She never understood why. |
+| Saturday 2 January 2027 | **[It's Raining Men](../stories/it-s-raining-men-the-weather-girls.md)** | The Weather Girls | Four stars said no. Then two friends said no. |
+| Saturday 2 January 2027 | **[Hanging on the Telephone](../stories/hanging-on-the-telephone-blondie.md)** | Blondie | A taxi driver in Tokyo taps on his steering wheel. |
 | Friday 1 January 2027 | **[Your Woman](../stories/your-woman-white-town.md)** | White Town | A trumpet from 1932. A number one in 1997. |
 | Friday 1 January 2027 | **[Rhapsody in Blue](../stories/rhapsody-in-blue-george-gershwin.md)** | George Gershwin | He read in the paper what he was working on. |
 | Friday 1 January 2027 | **[Que Sera, Sera](../stories/que-sera-sera-doris-day.md)** | Doris Day | One take, and she thought that was the end of it. |

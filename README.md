@@ -27,6 +27,11 @@
 
 ### 🎙️ [Behind the Song](https://rdo2hellowelt.github.io/on-the-soundtrack/behind.html)
 
+- [Theme from Shaft · Isaac Hayes](stories/theme-from-shaft-isaac-hayes.md) · *1971 · Enterprise · US #1*
+- [Roxanne · The Police](stories/roxanne-the-police.md) · *1978 · A&M · UK #12*
+- [Pata Pata · Miriam Makeba](stories/pata-pata-miriam-makeba.md) · *1967 · Reprise · US #12*
+- [It's Raining Men · The Weather Girls](stories/it-s-raining-men-the-weather-girls.md) · *1982 · Columbia · UK #2*
+- [Hanging on the Telephone · Blondie](stories/hanging-on-the-telephone-blondie.md) · *1978 · Chrysalis · UK #5*
 - [Your Woman · White Town](stories/your-woman-white-town.md) · *1996 · Parasol · UK #1*
 - [Rhapsody in Blue · George Gershwin](stories/rhapsody-in-blue-george-gershwin.md) · *1924 · Victor*
 - [Que Sera, Sera · Doris Day](stories/que-sera-sera-doris-day.md) · *1956 · Columbia · UK #1*

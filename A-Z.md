@@ -96,6 +96,7 @@
 ## H
 
 - **[Hallelujah](stories/hallelujah-leonard-cohen.md)** · Leonard Cohen · *Emmy's 6:45*
+- **[Hanging on the Telephone](stories/hanging-on-the-telephone-blondie.md)** · Blondie · *Emmy's 6:45*
 - **[He Stopped Loving Her Today](stories/he-stopped-loving-her-today-george-jones.md)** · George Jones · *Emmy's 6:45*
 - **[Heart of Gold](stories/heart-of-gold-neil-young.md)** · Neil Young · *Emmy's 6:45*
 - **[Heroes](stories/heroes-david-bowie.md)** · David Bowie · *Emmy's 6:45*
@@ -123,6 +124,7 @@
 - **[In the Year 2525](stories/in-the-year-2525-zager-and-evans.md)** · Zager and Evans · *Emmy's 6:45*
 - **[Into My Arms](stories/into-my-arms-nick-cave-the-bad-seeds.md)** · Nick Cave & the Bad Seeds · *Emmy's 6:45*
 - **[Israelites](stories/israelites-desmond-dekker.md)** · Desmond Dekker · *Emmy's 6:45*
+- **[It's Raining Men](stories/it-s-raining-men-the-weather-girls.md)** · The Weather Girls · *Emmy's 6:45*
 
 ## J
 
@@ -187,6 +189,7 @@
 
 - **[Paranoid](stories/paranoid-black-sabbath.md)** · Black Sabbath · *Emmy's 6:45*
 - **[Pass the Dutchie](stories/pass-the-dutchie-musical-youth.md)** · Musical Youth · *Emmy's 6:45*
+- **[Pata Pata](stories/pata-pata-miriam-makeba.md)** · Miriam Makeba · *Emmy's 6:45*
 - **[Peace on Earth / Little Drummer Boy](stories/peace-on-earth-little-drummer-boy-david-bowie-bing-crosby.md)** · David Bowie & Bing Crosby · *Emmy's 6:45*
 - **[Ça plane pour moi](stories/ca-plane-pour-moi-plastic-bertrand.md)** · Plastic Bertrand · *Emmy's 6:45*
 - **[Popcorn](stories/popcorn-hot-butter.md)** · Hot Butter · *Emmy's 6:45*
@@ -210,6 +213,7 @@
 - **[Rock Me Amadeus](stories/rock-me-amadeus-falco.md)** · Falco · *Emmy's 6:45*
 - **[Rock the Casbah](stories/rock-the-casbah-the-clash.md)** · The Clash · *Emmy's 6:45*
 - **[Rockin' Around the Christmas Tree](stories/rockin-around-the-christmas-tree-brenda-lee.md)** · Brenda Lee · *Emmy's 6:45*
+- **[Roxanne](stories/roxanne-the-police.md)** · The Police · *Emmy's 6:45*
 - **[Rumble](stories/rumble-link-wray.md)** · Link Wray · *Emmy's 6:45*
 - **[Running Up That Hill](stories/running-up-that-hill-kate-bush.md)** · Kate Bush · *Emmy's 6:45*
 
@@ -253,6 +257,7 @@
 - **[Telstar](stories/telstar-the-tornados.md)** · The Tornados · *Emmy's 6:45*
 - **[Tequila](stories/tequila-the-champs.md)** · The Champs · *Emmy's 6:45*
 - **[Theme from New York, New York](stories/theme-from-new-york-new-york-liza-minnelli.md)** · Liza Minnelli · *Emmy's 6:45*
+- **[Theme from Shaft](stories/theme-from-shaft-isaac-hayes.md)** · Isaac Hayes · *Emmy's 6:45*
 - **[The Third Man Theme](stories/the-third-man-theme-anton-karas.md)** · Anton Karas · *Emmy's 6:45*
 - **[Time of the Season](stories/time-of-the-season-the-zombies.md)** · The Zombies · *Emmy's 6:45*
 - **[Tom's Diner](stories/tom-s-diner-suzanne-vega.md)** · Suzanne Vega · *Emmy's 6:45*

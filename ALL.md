@@ -2,6 +2,241 @@
 
 [📖 Contents · Inhalt](README.md)
 
+## 🎙️ Theme from Shaft
+
+**Isaac Hayes** · *1971 · Enterprise · US #1*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> He wanted to play the detective. He got the music instead.
+
+### The story · Die Geschichte
+
+1971. Isaac Hayes is asked to write the music for a film about a New York detective called John Shaft. He says yes, on the understanding that he may audition for the lead. The part goes to Richard Roundtree. Hayes writes the score anyway. Director Gordon Parks tells him the theme has to introduce the man himself, somebody who is always on the move. So Hayes reaches for two things he already has: the restless hi-hat from Otis Redding's „Try a Little Tenderness“, a record he had worked on in 1966, and a wah-wah guitar lick by Charles Pitts from a tape that never became a song. In November „Theme from Shaft“ is number one in America. In April 1972 it wins the Oscar for Best Original Song, the first time that award goes to a Black artist.
+
+In K'Town Henry patrols the garden fence at first light. Nobody gave him the part. He is taking it very seriously.
+
+**Emmy asks:** What did you get instead of the part you wanted?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | He wanted to play the detective. He got the music instead. |
+| **The deal** | Isaac Hayes will write the score if he may audition for Shaft. |
+| **The part** | goes to Richard Roundtree. Hayes writes the music anyway. |
+| **From the shelf** | A hi-hat idea from 1966, a guitar lick nobody had used. |
+| **K'Town · 6:45** | Henry patrols the garden fence. Nobody gave him the part. |
+| **Emmy's question** | What did you get instead of the part you wanted? |
+
+### Auf Deutsch
+
+Isaac Hayes sagte für die Filmmusik zu „Shaft“ zu, weil er für die Hauptrolle vorsprechen wollte. Die Rolle bekam Richard Roundtree, Hayes schrieb die Musik trotzdem: mit einer Hi-Hat-Idee von einer Otis-Redding-Aufnahme und einem Gitarrenlauf von einem liegen gebliebenen Band. Das Stück kam in den USA auf Platz eins und gewann 1972 den Oscar als bester Song. In K'Town geht Henry am Gartenzaun Streife, ganz ohne Rolle.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Theme from Shaft |
+| **Band** | Isaac Hayes |
+| **Album** | Shaft (Soundtrack) |
+| **Released · Erschienen** | 1971 |
+| **In short · Kurz** | He wanted to play the detective. He got the music instead. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Roxanne
+
+**The Police** · *1978 · A&M · UK #12*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> One wrong chord, one laugh. Both stayed on the record.
+
+### The story · Die Geschichte
+
+Paris, October 1977. The Police are staying in a shabby hotel, and in the foyer hangs an old poster for Cyrano de Bergerac. Sting borrows the name of its heroine and writes „Roxanne“ as a bossa nova; drummer Stewart Copeland suggests something closer to a tango. In the studio in Leatherhead, Surrey, Sting lands on the piano keys with his backside and laughs. The chord and the laugh are still there, right at the start of the record. The band were a little embarrassed to play the song to their manager Miles Copeland, who thought it was great and took it to A&M. It missed the charts in April 1978. Reissued a year later, it reached number 12 in the UK.
+
+In K'Town Henry walks across the piano on his way to the window. Four notes, none of them planned. He doesn't look back. We are keeping it.
+
+**Emmy asks:** Which mistake of yours was worth keeping?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | One wrong chord, one laugh. Both stayed on the record. |
+| **Paris · October 1977** | A shabby hotel, and in the foyer a poster for Cyrano de Bergerac. |
+| **The rhythm** | Sting brings a bossa nova. Stewart Copeland hears a tango. |
+| **Surrey, 1978** | Sting lands on the piano keys and laughs. The tape is running. |
+| **K'Town · 6:45** | Henry walks across the piano. We are keeping it. |
+| **Emmy's question** | Which mistake of yours was worth keeping? |
+
+### Auf Deutsch
+
+Ganz am Anfang von „Roxanne“ hört man einen schiefen Klavierakkord und ein Lachen: Sting war im Studio mit dem Hintern auf den Tasten gelandet, und The Police ließen es drauf. Den Namen hatte er von einem alten Cyrano-Plakat in einem Pariser Hotel. 1978 wurde die Single kein Hit, 1979 kam sie in Großbritannien auf Platz 12. In K'Town läuft Henry über das Klavier, und wir lassen es so.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Roxanne |
+| **Band** | The Police |
+| **Album** | Outlandos d'Amour |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | One wrong chord, one laugh. Both stayed on the record. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Pata Pata
+
+**Miriam Makeba** · *1967 · Reprise · US #12*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Her most famous song. She never understood why.
+
+### The story · Die Geschichte
+
+Johannesburg, the 1950s. There is a dance called pata pata, from the Xhosa word for touch, and Miriam Makeba records a song about it with her girl group, the Skylarks. By 1967 she has been living in America for years, because South Africa will not let her come home. She records the song again with the producer Jerry Ragovoy, adds a few spoken words of English, and it climbs to number 12 in the US. Makeba was puzzled by that. In her autobiography she called it one of her most insignificant songs. In an interview in 2000 she said it was just about a dance, and asked why her songs about trouble couldn't be popular too.
+
+In K'Town I dance from the kettle to the window and back. Henry does not join in. He is guarding the toast.
+
+**Emmy asks:** Which small thing of yours does everyone remember?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Her most famous song. She never understood why. |
+| **Johannesburg · 1950s** | „Pata“ means touch. It is also a dance. |
+| **The Skylarks** | Miriam Makeba sings it first with her own girl group. |
+| **America · 1967** | She may not go home. She records it once more. |
+| **K'Town · 6:45** | I dance across the kitchen. Henry guards the toast. |
+| **Emmy's question** | Which small thing of yours does everyone remember? |
+
+### Auf Deutsch
+
+„Pata“ heißt auf Xhosa berühren, und Pata Pata war ein Tanz im Johannesburg der fünfziger Jahre. Miriam Makeba sang das Lied zuerst mit den Skylarks. 1967, als sie längst nicht mehr nach Südafrika zurückdurfte, nahm sie es neu auf und kam damit in den USA auf Platz 12. Sie selbst hielt es für eines ihrer unbedeutendsten Lieder. In K'Town tanze ich durch die Küche, Henry bewacht den Toast.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Pata Pata |
+| **Band** | Miriam Makeba |
+| **Album** | Pata Pata |
+| **Released · Erschienen** | 1967 |
+| **In short · Kurz** | Her most famous song. She never understood why. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ It's Raining Men
+
+**The Weather Girls** · *1982 · Columbia · UK #2*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> Four stars said no. Then two friends said no.
+
+### The story · Die Geschichte
+
+1979. Paul Jabara and Paul Shaffer write „It's Raining Men“ and then cannot give it away. Donna Summer passes. So do Diana Ross, Barbra Streisand and Cher. In the end Jabara takes it to Martha Wash and Izora Armstead, who used to sing behind Sylvester and now perform as Two Tons O' Fun. Wash thinks the song is too crazy to record and keeps saying no. Jabara keeps pleading. They give in, and the duo takes a new name to go with the song: The Weather Girls. The single comes out in 1982, tops the US dance chart and later climbs to number two in the UK.
+
+In K'Town the forecast says drizzle, possibly more. I hold out an umbrella. Henry studies the sky from under the porch and stays exactly where he is.
+
+**Emmy asks:** What did you turn down before you said yes?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | Four stars said no. Then two friends said no. |
+| **1979** | Paul Jabara and Paul Shaffer write a very odd weather report. |
+| **No, thank you** | Donna Summer. Diana Ross. Barbra Streisand. Cher. |
+| **Two Tons O' Fun** | Martha Wash finds it too crazy. Jabara keeps pleading. |
+| **K'Town · 6:45** | The forecast says drizzle. Henry stays under the porch. |
+| **Emmy's question** | What did you turn down before you said yes? |
+
+### Auf Deutsch
+
+„It's Raining Men“ wollte erst niemand singen: Donna Summer, Diana Ross, Barbra Streisand und Cher lehnten ab. Auch Martha Wash und Izora Armstead fanden das Lied zu verrückt, bis Paul Jabara lange genug gebettelt hatte. Aus Two Tons O' Fun wurden The Weather Girls, und das Lied kam in den USA auf Platz eins der Dance-Charts und in Großbritannien auf Platz zwei. In K'Town nieselt es, Henry bleibt unter dem Vordach.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | It's Raining Men |
+| **Band** | The Weather Girls |
+| **Album** | Success |
+| **Released · Erschienen** | 1982 |
+| **In short · Kurz** | Four stars said no. Then two friends said no. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
+## 🎙️ Hanging on the Telephone
+
+**Blondie** · *1978 · Chrysalis · UK #5*
+
+[📖 Contents · Inhalt](../README.md) · [🔎 Everything on one page · Alles auf einer Seite](../ALL.md)
+
+> A taxi driver in Tokyo taps on his steering wheel.
+
+### The story · Die Geschichte
+
+California, 1976. Jack Lee's band The Nerves put out their only EP, and „Hanging on the Telephone“ is on it. Not many people notice. One who does is Jeffrey Lee Pierce, later of The Gun Club, who puts the song on a cassette for Debbie Harry and Chris Stein of Blondie. They play it in the back of a taxi in Tokyo, and the driver starts tapping along on the steering wheel. So they ask Jack Lee whether they may record it. He remembered that day well: the electricity was going to be cut off at six o'clock, and the phone too. Producer Mike Chapman insisted that the record begin with a ringing telephone. In 1978 it reached number five in the UK.
+
+In K'Town the old telephone in the hall rings at a quarter to seven. Henry looks at it, then at me. He has never once picked up.
+
+**Emmy asks:** Which call came just in time for you?
+
+### In frames · In Bildern
+
+| | |
+| :-- | :-- |
+| **6:45 am** | A taxi driver in Tokyo taps on his steering wheel. |
+| **California · 1976** | The Nerves make one EP. Hardly anyone hears it. |
+| **Tokyo, in a taxi** | Blondie play a friend's mixtape. The driver taps along. |
+| **Jack Lee's phone** | is to be cut off at six. Then Blondie ring. |
+| **K'Town · 6:45** | The hall telephone rings. Henry lets it ring. |
+| **Emmy's question** | Which call came just in time for you? |
+
+### Auf Deutsch
+
+„Hanging on the Telephone“ stammt von The Nerves aus Kalifornien. Blondie hörten es auf einer Mixkassette im Taxi in Tokio, und der Fahrer klopfte auf dem Lenkrad mit. Als sie den Komponisten Jack Lee um Erlaubnis baten, sollten ihm am selben Abend Strom und Telefon abgestellt werden. 1978 kam ihre Fassung in Großbritannien auf Platz fünf. In K'Town klingelt das alte Telefon im Flur, Henry geht nicht ran.
+This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
+Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
+
+### The song · Das Lied
+
+| | |
+| :-- | :-- |
+| **Song** | Hanging on the Telephone |
+| **Band** | Blondie |
+| **Album** | Parallel Lines |
+| **Released · Erschienen** | 1978 |
+| **In short · Kurz** | A taxi driver in Tokyo taps on his steering wheel. |
+| **Host** | Emmy |
+| **Guests · Gäste** | Sir Henry |
+
+---
+
 ## 🎙️ Your Woman
 
 **White Town** · *1996 · Parasol · UK #1*

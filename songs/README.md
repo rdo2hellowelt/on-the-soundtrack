@@ -27,6 +27,7 @@
 | **Billie Eilish** | [bad guy](../stories/bad-guy-billie-eilish.md) |
 | **Bing Crosby** | [White Christmas](../stories/white-christmas-bing-crosby.md) |
 | **Black Sabbath** | [Paranoid](../stories/paranoid-black-sabbath.md) |
+| **Blondie** | [Hanging on the Telephone](../stories/hanging-on-the-telephone-blondie.md) |
 | **Blue Swede** | [Hooked on a Feeling](../stories/hooked-on-a-feeling-blue-swede.md) |
 | **Blur** | [Song 2](../stories/song-2-blur.md) |
 | **Bob Marley & the Wailers** | [No Woman, No Cry](../stories/no-woman-no-cry-bob-marley-the-wailers.md) |
@@ -94,6 +95,7 @@
 | **Hot Butter** | [Popcorn](../stories/popcorn-hot-butter.md) |
 | **Iggy Pop** | [Lust for Life](../stories/lust-for-life-iggy-pop.md) |
 | **Incredible Bongo Band** | [Apache](../stories/apache-incredible-bongo-band.md) |
+| **Isaac Hayes** | [Theme from Shaft](../stories/theme-from-shaft-isaac-hayes.md) |
 | **Jefferson Airplane** | [White Rabbit](../stories/white-rabbit-jefferson-airplane.md) |
 | **Jimi Hendrix** | [All Along the Watchtower](../stories/all-along-the-watchtower-jimi-hendrix.md) |
 | **Joan Jett & the Blackhearts** | [I Love Rock 'n' Roll](../stories/i-love-rock-n-roll-joan-jett-the-blackhearts.md) |
@@ -128,6 +130,7 @@
 | **Men Without Hats** | [The Safety Dance](../stories/the-safety-dance-men-without-hats.md) |
 | **Michael Jackson** | [Billie Jean](../stories/billie-jean-michael-jackson.md) |
 | **Mike Oldfield** | [Tubular Bells](../stories/tubular-bells-mike-oldfield.md) |
+| **Miriam Makeba** | [Pata Pata](../stories/pata-pata-miriam-makeba.md) |
 | **Monty Python** | [Always Look on the Bright Side of Life](../stories/always-look-on-the-bright-side-of-life-monty-python.md) |
 | **Musical Youth** | [Pass the Dutchie](../stories/pass-the-dutchie-musical-youth.md) |
 | **Nat King Cole** | [The Christmas Song](../stories/the-christmas-song-nat-king-cole.md) |
@@ -152,6 +155,7 @@
 | **Pixies** | [Where Is My Mind?](../stories/where-is-my-mind-pixies.md) |
 | **Plastic Bertrand** | [Ça plane pour moi](../stories/ca-plane-pour-moi-plastic-bertrand.md) |
 | **The Pogues & Kirsty MacColl** | [Fairytale of New York](../stories/fairytale-of-new-york-the-pogues-kirsty-maccoll.md) |
+| **The Police** | [Roxanne](../stories/roxanne-the-police.md) |
 | **Prince and the Revolution** | [Kiss](../stories/kiss-prince-and-the-revolution.md) |
 | **The Proclaimers** | [I'm Gonna Be (500 Miles)](../stories/i-m-gonna-be-500-miles-the-proclaimers.md) |
 | **Procol Harum** | [A Whiter Shade of Pale](../stories/a-whiter-shade-of-pale-procol-harum.md) |
@@ -200,6 +204,7 @@
 | **Vaughn Monroe** | [Let It Snow! Let It Snow! Let It Snow!](../stories/let-it-snow-let-it-snow-let-it-snow-vaughn-monroe.md) |
 | **The Verve** | [Bitter Sweet Symphony](../stories/bitter-sweet-symphony-the-verve.md) |
 | **Warren Zevon** | [Werewolves of London](../stories/werewolves-of-london-warren-zevon.md) |
+| **The Weather Girls** | [It's Raining Men](../stories/it-s-raining-men-the-weather-girls.md) |
 | **Wham!** | [Last Christmas](../stories/last-christmas-wham.md) |
 | **The White Stripes** | [Seven Nation Army](../stories/seven-nation-army-the-white-stripes.md) |
 | **White Town** | [Your Woman](../stories/your-woman-white-town.md) |

@@ -60,4 +60,4 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 <!-- weiterlesen -->
 ---
 
-**Read on · Weiterlesen:** [📖 Contents · Inhalt](../README.md) · [Rhapsody in Blue · George Gershwin](rhapsody-in-blue-george-gershwin.md) →
+**Read on · Weiterlesen:** ← [Hanging on the Telephone · Blondie](hanging-on-the-telephone-blondie.md) · [📖 Contents · Inhalt](../README.md) · [Rhapsody in Blue · George Gershwin](rhapsody-in-blue-george-gershwin.md) →
