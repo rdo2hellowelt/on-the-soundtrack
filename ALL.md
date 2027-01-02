@@ -200,7 +200,7 @@ Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten St
 
 ### The story · Die Geschichte
 
-California, 1976. Jack Lee's band The Nerves put out their only EP, and „Hanging on the Telephone“ is on it. Not many people notice. One who does is Jeffrey Lee Pierce, later of The Gun Club, who puts the song on a cassette for Debbie Harry and Chris Stein of Blondie. They play it in the back of a taxi in Tokyo, and the driver starts tapping along on the steering wheel. So they ask Jack Lee whether they may record it. He remembered that day well: the electricity was going to be cut off at six o'clock, and the phone too. Producer Mike Chapman insisted that the record begin with a ringing telephone. In 1978 it reached number five in the UK.
+California, 1976. Jack Lee's band The Nerves put out their only EP, and „Hanging on the Telephone“ is on it. Not many people notice. One who does is Jeffrey Lee Pierce, later of The Gun Club, who puts the song on a cassette for Debbie Harry and Chris Stein of Blondie. They play it in the back of a taxi in Tokyo, and the driver starts tapping along on the steering wheel. So they ask Jack Lee whether they may record it. The way Jack Lee tells it himself, his electricity was going to be cut off at six o'clock that day, and the phone too. Producer Mike Chapman insisted that the record begin with a ringing telephone. In 1978 it reached number five in the UK.
 
 In K'Town the old telephone in the hall rings at a quarter to seven. Henry looks at it, then at me. He has never once picked up.
 
@@ -219,7 +219,7 @@ In K'Town the old telephone in the hall rings at a quarter to seven. Henry looks
 
 ### Auf Deutsch
 
-„Hanging on the Telephone“ stammt von The Nerves aus Kalifornien. Blondie hörten es auf einer Mixkassette im Taxi in Tokio, und der Fahrer klopfte auf dem Lenkrad mit. Als sie den Komponisten Jack Lee um Erlaubnis baten, sollten ihm am selben Abend Strom und Telefon abgestellt werden. 1978 kam ihre Fassung in Großbritannien auf Platz fünf. In K'Town klingelt das alte Telefon im Flur, Henry geht nicht ran.
+„Hanging on the Telephone“ stammt von The Nerves aus Kalifornien. Blondie hörten es auf einer Mixkassette im Taxi in Tokio, und der Fahrer klopfte auf dem Lenkrad mit. Als sie den Komponisten Jack Lee um Erlaubnis baten, sollten ihm am selben Abend Strom und Telefon abgestellt werden, so erzählt er es selbst. 1978 kam ihre Fassung in Großbritannien auf Platz fünf. In K'Town klingelt das alte Telefon im Flur, Henry geht nicht ran.
 This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a good start.
 Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
 
